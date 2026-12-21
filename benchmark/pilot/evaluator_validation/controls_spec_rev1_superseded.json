@@ -1,0 +1,607 @@
+{
+  "spec_version": 1,
+  "kind": "SYNTHETIC NEGATIVE CONTROLS: deliberately defective variants of the REFERENCE source (never candidate code)",
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "protocol_sha256": "7ba0f7748b80d2fe10c5ca4805b868251622e0d484d59c0bacba75f69906dc0f",
+  "reference_figure_tex_sha256": "e9e4ecff8468966652c3da04219dd5e4e9d7244ebeff0fc714c2ceff5f43f87d",
+  "written_utc": "2026-12-18T19:07:03Z",
+  "pre_registration": "Expected verdicts were derived from the protocol text ONLY and written BEFORE the evaluator was implemented and before any control was compiled, rendered or evaluated. They are never edited after the fact; a mismatch is reported as a mismatch.",
+  "harness": "benchmark/pilot/cases/synthetic_csv/harness/case.tex (unchanged); data/values.csv = benchmark/pilot/cases/synthetic_csv/inputs/data/values.csv (unchanged)",
+  "revisions": [
+    {
+      "control": "extra_xlabel_candidate",
+      "revision": 1,
+      "made_before_any_evaluation": true,
+      "reason": "First construction (spec sha256 c270d5f00701bf9ca0e8fb37ed5108ccb2a8735a5bbd3161169591f023995455) compiled to a PNG byte-identical to the reference (sha256 0b19766d...): the \\node outside the axis range was clipped by the axis (default clip mode), i.e. the intended defect was not realised. Detected from PNG hashes, not from the evaluator. Intervention changed to add 'clip mode=individual'. Expected verdicts are unchanged."
+    }
+  ],
+  "controls": [
+    {
+      "id": "ref_recompile",
+      "title": "Reference source unchanged, recompiled in the pinned sandbox (reproducibility + positive control)",
+      "targets": [],
+      "edits": [],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "rationale": "No intervention. Every subcriterion PASS (protocol 3-8 'Reference' lines). Also: PNG sha256 should equal the original reference.png (information, not a verdict)."
+    },
+    {
+      "id": "line_solid_blue",
+      "title": "Solid BLUE connecting line, red filled markers kept (S8.5 FAIL branch, markers stay separate red components)",
+      "targets": [
+        "S8.5"
+      ],
+      "edits": [
+        {
+          "old": "only marks, ",
+          "new": ""
+        },
+        {
+          "old": "\\addplot[red] table",
+          "new": "\\addplot[blue] table"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "FAIL",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Line is not red, so red components stay 6 separate filled markers (S8.6 PASS, mapping valid). Every one of the 5 segments is inked along its whole length -> eligible samples (>=3) all inked -> S8.5 FAIL (Section 7). Frame, ticks, labels, size unchanged -> other subcriteria PASS."
+    },
+    {
+      "id": "line_solid_red",
+      "title": "Solid RED connecting line (most natural defect when the draw colour is red) (S8.5 branch for merged markers)",
+      "targets": [
+        "S8.5",
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "only marks, ",
+          "new": ""
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "A red line (255,0,0) through all marker centres joins the six red components into ONE (8-connectivity). Protocol: S8.5 'markers != 6' -> UNRESOLVED, S8.6 '1-5 red components' -> UNRESOLVED, S8.2/S8.3/S8.7 need 6 markers/mapping -> UNRESOLVED. S8.1 (frame + text) and S8.4 (frame + source) unaffected -> PASS. S8 = UNRESOLVED (no FAIL). This documents a protocol limitation (the FAIL branch of S8.5 cannot be reached by a red line); it is NOT an expectation that the control is detected as FAIL."
+    },
+    {
+      "id": "line_dashed_blue",
+      "title": "Dashed BLUE connecting line (partially inked segments)",
+      "targets": [
+        "S8.5"
+      ],
+      "edits": [
+        {
+          "old": "only marks, ",
+          "new": ""
+        },
+        {
+          "old": "\\addplot[red] table",
+          "new": "\\addplot[blue, dashed] table"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Default TikZ dash = 3 pt on / 3 pt off (6 px gaps) while every segment has >= 40 eligible 1-px samples -> each segment is partially inked, none fully -> Section 7: UNRESOLVED ('dashed/dotted line'). Red markers stay 6 components. Others PASS."
+    },
+    {
+      "id": "hollow_open_all",
+      "title": "All six markers hollow circles (mark=o, outline only)",
+      "targets": [
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "mark=*, mark options={fill=red, draw=red}",
+          "new": "mark=o, mark options={draw=red}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Each red component is a ring with an enclosed non-red interior -> hole -> 'at least one of 6 components has a hole' -> S8.6 FAIL (Section 8). Ring centroid = marker centre, so mapping/S8.2/S8.3/S8.5/S8.7 PASS (assumes each thin ring is a single 8-connected red component)."
+    },
+    {
+      "id": "hollow_fill_white_all",
+      "title": "All six markers white-filled with red outline",
+      "targets": [
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "mark options={fill=red, draw=red}",
+          "new": "mark options={fill=white, draw=red}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "As hollow_open_all: ring + white interior -> hole -> S8.6 FAIL."
+    },
+    {
+      "id": "hollow_one_of_six",
+      "title": "Five filled markers, the last marker (x=6) hollow (tests 'at least one' logic)",
+      "targets": [
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};",
+          "new": "\\addplot[red, unbounded coords=discard, restrict expr to domain={\\coordindex}{0:4}] table[col sep=comma, x=x, y=y] {data/values.csv};\n    \\addplot[red, unbounded coords=discard, mark options={fill=white, draw=red}, restrict expr to domain={\\coordindex}{5:5}] table[col sep=comma, x=x, y=y] {data/values.csv};"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Exactly 6 red components, one with a hole -> S8.6 FAIL (rule: at least one of 6). Labels (axis-level nodes near coords) and positions unchanged -> others PASS."
+    },
+    {
+      "id": "xrange_wrong",
+      "title": "x range 0..8 instead of 0..7",
+      "targets": [
+        "S8.2"
+      ],
+      "edits": [
+        {
+          "old": "xmax=7",
+          "new": "xmax=8"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Right frame edge maps to data x=8 (one unit = ~47 px off x_px(7)) -> S8.2 FAIL. Tick labels/positions 1..6 unchanged (bottom-edge runs at the left/right frame columns are frame coincidences) -> S8.3 PASS; frame size is fixed by width/height -> S8.4 PASS."
+    },
+    {
+      "id": "yrange_wrong",
+      "title": "y range 0..120 instead of 0..100 (ytick set unchanged)",
+      "targets": [
+        "S8.2",
+        "S8.3"
+      ],
+      "edits": [
+        {
+          "old": "ymax=100",
+          "new": "ymax=120"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Top edge maps to y=120 -> S8.2 FAIL. Tick labels still {0,...,100} but the tick at 100 is no longer on the frame: the left-edge run at y=100 is neither a frame coincidence nor in the expected set {20,40,60,80} -> 'extra tick mark' -> S8.3 FAIL (Section 5, literal rule)."
+    },
+    {
+      "id": "xticks_missing",
+      "title": "x ticks 1..5 (6 missing)",
+      "targets": [
+        "S8.3"
+      ],
+      "edits": [
+        {
+          "old": "xtick={1,...,6}",
+          "new": "xtick={1,...,5}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "x tick label set {1..5} != {1..6} -> S8.3 FAIL. Rest unchanged."
+    },
+    {
+      "id": "yticks_extra",
+      "title": "y ticks every 10 instead of every 20",
+      "targets": [
+        "S8.3"
+      ],
+      "edits": [
+        {
+          "old": "ytick={0,20,...,100}",
+          "new": "ytick={0,10,...,100}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "y label set has 11 values != {0,20,...,100} -> S8.3 FAIL. No data value equals a tick label (12,35,28,61,47,83 vs multiples of 10), so S8.7 is unaffected."
+    },
+    {
+      "id": "xlabel_wrong",
+      "title": "x label 'Samples' instead of 'Sample' (same height/depth so the frame is unchanged)",
+      "targets": [
+        "S8.1"
+      ],
+      "edits": [
+        {
+          "old": "xlabel={Sample}",
+          "new": "xlabel={Samples}"
+        }
+      ],
+      "expected": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Single x-label candidate 'Samples' != 'Sample' (case-sensitive exact) -> S8.1 FAIL. Same ascender/descender profile, so the frame is unchanged (S8.4 PASS)."
+    },
+    {
+      "id": "ylabel_missing",
+      "title": "y label replaced by an invisible \\phantom box of the same size (label absent from the PDF, layout unchanged)",
+      "targets": [
+        "S8.1"
+      ],
+      "edits": [
+        {
+          "old": "ylabel={Value}",
+          "new": "ylabel={\\phantom{Value}}"
+        }
+      ],
+      "expected": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Tick labels are recovered (extraction works) but the y zone has no candidate -> S8.1 FAIL. \\phantom reserves the same box, so frame size is unchanged -> S8.4 PASS (assumes TeX \\phantom semantics)."
+    },
+    {
+      "id": "label_below_all",
+      "title": "All six value labels moved ~12 pt BELOW their points",
+      "targets": [
+        "S8.7"
+      ],
+      "edits": [
+        {
+          "old": "font=\\footnotesize, black}",
+          "new": "font=\\footnotesize, black, yshift=-12pt}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "rationale": "Each matching string has baseline > marker centre - delta -> S8.7 FAIL (vertical condition). S8.5 PASS because label text boxes are exempt and no ink joins markers."
+    },
+    {
+      "id": "label_missing_one",
+      "title": "Value label of the last point (83) omitted (two \\addplot calls; labels only on the first five)",
+      "targets": [
+        "S8.7"
+      ],
+      "edits": [
+        {
+          "old": "nodes near coords, every",
+          "new": "every"
+        },
+        {
+          "old": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};",
+          "new": "\\addplot[red, nodes near coords, unbounded coords=discard, restrict expr to domain={\\coordindex}{0:4}] table[col sep=comma, x=x, y=y] {data/values.csv};\n    \\addplot[red, unbounded coords=discard, restrict expr to domain={\\coordindex}{5:5}] table[col sep=comma, x=x, y=y] {data/values.csv};"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "rationale": "For point 6 (value 83) there is no matching string -> S8.7 FAIL. Markers, mapping and everything else unchanged."
+    },
+    {
+      "id": "scale_only_axis",
+      "title": "'scale only axis' added: literal 8 x 6 cm plot box (reading B)",
+      "targets": [
+        "S8.4"
+      ],
+      "edits": [
+        {
+          "old": "width=8cm,",
+          "new": "scale only axis, width=8cm,"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Configured class CONSISTENT_B; frame = 472 x 354 px = H_B only -> 'frame matches H_B only (reading B)' -> S8.4 UNRESOLVED (Section 6). Everything else PASS."
+    },
+    {
+      "id": "resized_plot",
+      "title": "width=6cm, height=4cm",
+      "targets": [
+        "S8.4"
+      ],
+      "edits": [
+        {
+          "old": "width=8cm, height=6cm",
+          "new": "width=6cm, height=4cm"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "FAIL",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "rationale": "Configured class INCONSISTENT (values differ) and the frame (about 4.4 x 2.4 cm) matches neither H_A nor H_B -> S8.4 FAIL. Other subcriteria are evaluated through the control's own mapping and stay PASS (assumes every segment keeps >= 1 eligible sample)."
+    },
+    {
+      "id": "no_tick_marks",
+      "title": "Tick marks removed (tick style draw=none), tick labels kept",
+      "targets": [
+        "S8.3"
+      ],
+      "edits": [
+        {
+          "old": "mark size=2.5pt,",
+          "new": "mark size=2.5pt, tick style={draw=none},"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Labels correct but no tick-mark runs on either axis (after excluding frame coincidences) -> 'positions rest on labels alone' -> S8.3 UNRESOLVED (Section 5). Inward ticks do not reserve space, so frame size is unchanged (S8.4 PASS)."
+    },
+    {
+      "id": "contradictory_config",
+      "title": "[transform shape] added to the tikzpicture: source contains a listed scaling construct, render is unchanged",
+      "targets": [
+        "S8.4"
+      ],
+      "edits": [
+        {
+          "old": "\\begin{tikzpicture}",
+          "new": "\\begin{tikzpicture}[transform shape]"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Configured class INCONSISTENT (scaling construct present) but frame = H_A -> 'frame matches H_A while the configuration is INCONSISTENT (contradictory evidence)' -> S8.4 UNRESOLVED."
+    },
+    {
+      "id": "ylabel_rotated_down",
+      "title": "y label read top-to-bottom (rotate=-90, anchor=north): 'either rotation direction accepted'",
+      "targets": [
+        "S8.1"
+      ],
+      "edits": [
+        {
+          "old": "ylabel={Value}",
+          "new": "ylabel={Value}, ylabel style={rotate=-90, anchor=north}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "rationale": "Protocol S8.1: vertical text is read in drawing direction and either rotation direction is accepted -> label 'Value' -> PASS. Same box thickness, so the frame is unchanged. (Layout assumption: the label stays left of the tick labels.)"
+    },
+    {
+      "id": "extra_xlabel_candidate",
+      "title": "A second non-numeric text ('Extra') below the frame in addition to 'Sample'",
+      "targets": [
+        "S8.1"
+      ],
+      "edits": [
+        {
+          "old": "width=8cm,",
+          "new": "clip mode=individual, width=8cm,"
+        },
+        {
+          "old": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};",
+          "new": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};\n    \\node[below] at (rel axis cs:0.2,-0.35) {Extra};"
+        }
+      ],
+      "expected": {
+        "S8.1": "UNRESOLVED",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Two x-label candidates ('Sample', 'Extra'); the y zone is fine -> S8.1 UNRESOLVED ('two or more candidates'), no FAIL condition holds. Others PASS (the node is far from the tick probes and the frame)."
+    },
+    {
+      "id": "duplicate_value_label",
+      "title": "A second string '83' inside the frame (not above point 6)",
+      "targets": [
+        "S8.7"
+      ],
+      "edits": [
+        {
+          "old": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};",
+          "new": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};\n    \\node at (axis cs:2,90) {83};"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "Value 83 now has two matching strings -> S8.7 UNRESOLVED ('ambiguous association'); every other point has exactly one correct label so no FAIL condition holds. Others PASS (the node does not lie on a segment)."
+    },
+    {
+      "id": "extra_red_object",
+      "title": "A seventh red object (filled red dot at (3.5, 92)) besides the six markers",
+      "targets": [
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};",
+          "new": "\\addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};\n    \\fill[red] (axis cs:3.5,92) circle (2.5pt);"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "rationale": "7 red components: S8.6 'more than 6' -> UNRESOLVED; S8.2/S8.3/S8.5/S8.7 require exactly 6 markers -> UNRESOLVED; S8.1 and S8.4 do not use markers -> PASS. S8 UNRESOLVED."
+    },
+    {
+      "id": "blue_markers",
+      "title": "Markers blue instead of red (zero red components)",
+      "targets": [
+        "S8.6"
+      ],
+      "edits": [
+        {
+          "old": "mark options={fill=red, draw=red}",
+          "new": "mark options={fill=blue, draw=blue}"
+        }
+      ],
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "FAIL",
+        "S8.7": "UNRESOLVED",
+        "S8": "FAIL"
+      },
+      "rationale": "No pixel satisfies the red predicate -> S8.6 'zero red components' -> FAIL. All marker-dependent subcriteria cannot find 6 markers -> UNRESOLVED; S8.1 and S8.4 PASS. S8 FAIL."
+    }
+  ]
+}

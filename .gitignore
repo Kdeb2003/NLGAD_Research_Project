@@ -1,0 +1,62 @@
+# Upstream TikZilla clone (pinned SHA recorded in docs/upstream_audit.md; re-create with scripts/fetch_upstream.py)
+external/
+
+# Genuine downloaded data (arXiv sources etc.) is never committed. See data/README.md.
+data/*
+!data/README.md
+
+# Private/blinded evaluation material and identity-bearing metadata
+**/evaluation_private/
+**/raw_responses/
+**/evaluator_only/
+**/independent_review/
+**/run_records/
+**/runs/
+**/mapping.json
+**/unblinded_*
+**/synthetic_pilot_findings.md
+results/reviewer_handoff/
+
+# Maneage material held until the independent review and Stage 2 approval
+benchmark/real_world/maneage_v1/evaluation/
+benchmark/real_world/maneage_v1/evaluation_results/
+benchmark/real_world/maneage_v1/evaluation_visual_review/
+benchmark/real_world/maneage_v1/generation_package/
+benchmark/real_world/maneage_v1/model_tasks/
+
+# Handoff contains an already-unblinded provider/candidate mapping; keep it local in Stage 1
+docs/RESEARCH_HANDOFF_PHASE_6.md
+
+# Third-party inputs and references whose redistribution is not approved
+benchmark/pilot/cases/clima/inputs/
+benchmark/pilot/cases/clima/harness/
+benchmark/pilot/cases/maneage/inputs/
+benchmark/pilot/cases/maneage/harness/
+benchmark/pilot/reference/clima/
+benchmark/pilot/reference/maneage/
+
+# Review bundles and downloaded source archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
+*.tar.xz
+*.txz
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

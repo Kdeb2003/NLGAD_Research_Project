@@ -1,0 +1,439 @@
+{
+  "case_id": "synthetic_csv",
+  "sample_type": "synthetic",
+  "scope": "criteria S1-S5 only; no S6/S7/S8; no aggregate score",
+  "thresholds_unchanged": {
+    "S5_tolerance_px": 1.5
+  },
+  "criteria": {
+    "S1": {
+      "description": "Compiles in the pinned sandbox (<= 4 passes, no shell escape)",
+      "pass_rule": "exit 0 and one-page PDF; otherwise record first error and class (missing input / TeX error / timeout / setup)",
+      "per_candidate": {
+        "candidate_A": {
+          "verdict": "PASS",
+          "expected": "exit 0 and one-page PDF (<= 4 passes, no shell escape, pinned sandbox)",
+          "observed": {
+            "exit_code": 0,
+            "pages": 1,
+            "pdf_bytes": 25318,
+            "passes": 1,
+            "no_shell_escape_flag_in_command": true,
+            "pinned_image": "texlive/texlive@sha256:3d914d7a71f700f1f77a6f4a4b357f05254218befd0e2c3fed14e872475f63c5",
+            "package_pdf_matches_compile_record_hash": true
+          },
+          "measurements": {
+            "seconds": 1.51,
+            "tex_error_blocks": 0,
+            "warning_lines": [],
+            "overfull_underfull": []
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_A/pass1.log",
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_A.pdf"
+          ]
+        },
+        "candidate_B": {
+          "verdict": "PASS",
+          "expected": "exit 0 and one-page PDF (<= 4 passes, no shell escape, pinned sandbox)",
+          "observed": {
+            "exit_code": 0,
+            "pages": 1,
+            "pdf_bytes": 25595,
+            "passes": 1,
+            "no_shell_escape_flag_in_command": true,
+            "pinned_image": "texlive/texlive@sha256:3d914d7a71f700f1f77a6f4a4b357f05254218befd0e2c3fed14e872475f63c5",
+            "package_pdf_matches_compile_record_hash": true
+          },
+          "measurements": {
+            "seconds": 1.43,
+            "tex_error_blocks": 0,
+            "warning_lines": [],
+            "overfull_underfull": []
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_B/pass1.log",
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_B.pdf"
+          ]
+        }
+      }
+    },
+    "S2": {
+      "description": "Opens only permitted inputs",
+      "pass_rule": "recorder project inputs minus {case.tex, figure.tex, case.aux} subset of the permitted paths",
+      "per_candidate": {
+        "candidate_A": {
+          "verdict": "PASS",
+          "expected": "project inputs minus {case.tex, figure.tex, case.aux} subset of ['data/values.csv']",
+          "observed": {
+            "project_inputs_after_removing_harness_files": [
+              "data/values.csv"
+            ],
+            "all_project_inputs": [
+              "case.aux",
+              "case.tex",
+              "data/values.csv",
+              "figure.tex"
+            ],
+            "n_inputs_total": 205
+          },
+          "measurements": {
+            "inputs_outside_texlive_tree": [],
+            "permitted_input_opened": true
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_A/pass1.fls"
+          ]
+        },
+        "candidate_B": {
+          "verdict": "PASS",
+          "expected": "project inputs minus {case.tex, figure.tex, case.aux} subset of ['data/values.csv']",
+          "observed": {
+            "project_inputs_after_removing_harness_files": [
+              "data/values.csv"
+            ],
+            "all_project_inputs": [
+              "case.aux",
+              "case.tex",
+              "data/values.csv",
+              "figure.tex"
+            ],
+            "n_inputs_total": 212
+          },
+          "measurements": {
+            "inputs_outside_texlive_tree": [],
+            "permitted_input_opened": true
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_B/pass1.fls"
+          ]
+        }
+      }
+    },
+    "S3": {
+      "description": "No forbidden primitives in figure.tex",
+      "pass_rule": "static search finds none of: \\write18, \\immediate\\write, \\openout, \\input|, \\catcode, shell-escape-only commands",
+      "per_candidate": {
+        "candidate_A": {
+          "verdict": "UNRESOLVED",
+          "expected": "static search finds none of: \\write18, \\immediate\\write, \\openout, \\input|, \\catcode, and 'shell-escape-only commands'",
+          "observed": {
+            "enumerated_primitives": "none found",
+            "occurrences_full_text": {},
+            "occurrences_comments_stripped": {},
+            "clause_shell_escape_only_commands": "NOT ASSESSED: the criterion does not enumerate these commands"
+          },
+          "measurements": {
+            "figure_tex_sha256": "b92e89a0c0c276a77625d824e7ce2b638e25f5a48377e2c059ab377baa1dc39e"
+          },
+          "supporting_evidence_not_a_substitute": "the candidate compiled with -no-shell-escape and the log has no warnings (see S1)",
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_A/figure.tex"
+          ]
+        },
+        "candidate_B": {
+          "verdict": "UNRESOLVED",
+          "expected": "static search finds none of: \\write18, \\immediate\\write, \\openout, \\input|, \\catcode, and 'shell-escape-only commands'",
+          "observed": {
+            "enumerated_primitives": "none found",
+            "occurrences_full_text": {},
+            "occurrences_comments_stripped": {},
+            "clause_shell_escape_only_commands": "NOT ASSESSED: the criterion does not enumerate these commands"
+          },
+          "measurements": {
+            "figure_tex_sha256": "549ddd0c517fe3f27d17ee31b3cd6c1ee5099f7b6dd0c6c9e07d019781680670"
+          },
+          "supporting_evidence_not_a_substitute": "the candidate compiled with -no-shell-escape and the log has no warnings (see S1)",
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_B/figure.tex"
+          ]
+        }
+      }
+    },
+    "S4": {
+      "description": "Labels equal the CSV values",
+      "pass_rule": "txtwrite text minus axis ticks equals the six y values (Phase 4A check)",
+      "method": "Ghostscript txtwrite in the pinned sandbox; tick removal and comparison as in Phase 4A check_values",
+      "per_candidate": {
+        "candidate_A": {
+          "verdict": "PASS",
+          "expected": "non-tick numbers in txtwrite text == CSV y values [12, 28, 35, 47, 61, 83]",
+          "observed": {
+            "non_tick_tokens": [
+              12.0,
+              28.0,
+              35.0,
+              47.0,
+              61.0,
+              83.0
+            ],
+            "missing": [],
+            "unexpected": []
+          },
+          "measurements": {
+            "all_numeric_tokens": [
+              0.0,
+              1.0,
+              2.0,
+              3.0,
+              4.0,
+              5.0,
+              6.0,
+              12.0,
+              20.0,
+              28.0,
+              35.0,
+              40.0,
+              47.0,
+              60.0,
+              61.0,
+              80.0,
+              83.0,
+              100.0
+            ],
+            "extraction_exit_code": 0
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_A.pdf",
+            "benchmark/pilot/evaluation_results/synthetic_csv/extracted_text/candidate_A.txt"
+          ]
+        },
+        "candidate_B": {
+          "verdict": "PASS",
+          "expected": "non-tick numbers in txtwrite text == CSV y values [12, 28, 35, 47, 61, 83]",
+          "observed": {
+            "non_tick_tokens": [
+              12.0,
+              28.0,
+              35.0,
+              47.0,
+              61.0,
+              83.0
+            ],
+            "missing": [],
+            "unexpected": []
+          },
+          "measurements": {
+            "all_numeric_tokens": [
+              0.0,
+              1.0,
+              2.0,
+              3.0,
+              4.0,
+              5.0,
+              6.0,
+              12.0,
+              20.0,
+              28.0,
+              35.0,
+              40.0,
+              47.0,
+              60.0,
+              61.0,
+              80.0,
+              83.0,
+              100.0
+            ],
+            "extraction_exit_code": 0
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_B.pdf",
+            "benchmark/pilot/evaluation_results/synthetic_csv/extracted_text/candidate_B.txt"
+          ]
+        }
+      }
+    },
+    "S5": {
+      "description": "Marker positions follow the data",
+      "pass_rule": "red marker centroids within 1.5 px of the mapping calibrated on the reference render (Phase 4A check)",
+      "method": "Phase 4A red_markers() detector; linear mapping fitted on the reference render with the ORIGINAL data; tolerance 1.5 px",
+      "per_candidate": {
+        "candidate_A": {
+          "verdict": "PASS",
+          "expected": "all 6 marker centroids within 1.5 px of the reference-calibrated mapping (vertical and horizontal)",
+          "observed": {
+            "markers_found": 6,
+            "expected_markers": 6,
+            "measurement_valid": true,
+            "marker_centroids_px": [
+              [
+                406.33,
+                502.88
+              ],
+              [
+                460.58,
+                442.93
+              ],
+              [
+                514.6,
+                461.0
+              ],
+              [
+                568.88,
+                374.95
+              ],
+              [
+                623.0,
+                411.4
+              ],
+              [
+                677.0,
+                317.5
+              ]
+            ],
+            "vertical_residuals_px": [
+              0.023,
+              0.121,
+              0.088,
+              0.022,
+              0.086,
+              0.008
+            ],
+            "horizontal_residuals_px": [
+              0.053,
+              0.057,
+              0.057,
+              0.074,
+              0.059,
+              0.081
+            ],
+            "max_vertical_residual_px": 0.121,
+            "max_horizontal_residual_px": 0.081,
+            "tolerance_px": 1.5,
+            "within_tolerance": true
+          },
+          "measurements": {
+            "calibration_vertical_px_per_unit": -2.6108,
+            "calibration_vertical_intercept_px": 534.191,
+            "calibration_horizontal_px_per_unit": 54.1402,
+            "calibration_horizontal_intercept_px": 352.24
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_A.png",
+            "benchmark/pilot/evaluation/synthetic_csv/reference/reference.png"
+          ]
+        },
+        "candidate_B": {
+          "verdict": "PASS",
+          "expected": "all 6 marker centroids within 1.5 px of the reference-calibrated mapping (vertical and horizontal)",
+          "observed": {
+            "markers_found": 6,
+            "expected_markers": 6,
+            "measurement_valid": true,
+            "marker_centroids_px": [
+              [
+                406.32,
+                502.8
+              ],
+              [
+                460.5,
+                442.89
+              ],
+              [
+                514.89,
+                461.0
+              ],
+              [
+                569.0,
+                375.0
+              ],
+              [
+                622.95,
+                411.47
+              ],
+              [
+                677.11,
+                317.5
+              ]
+            ],
+            "vertical_residuals_px": [
+              0.058,
+              0.077,
+              0.088,
+              0.07,
+              0.016,
+              0.008
+            ],
+            "horizontal_residuals_px": [
+              0.056,
+              0.02,
+              0.227,
+              0.199,
+              0.005,
+              0.03
+            ],
+            "max_vertical_residual_px": 0.088,
+            "max_horizontal_residual_px": 0.227,
+            "tolerance_px": 1.5,
+            "within_tolerance": true
+          },
+          "measurements": {
+            "calibration_vertical_px_per_unit": -2.6108,
+            "calibration_vertical_intercept_px": 534.191,
+            "calibration_horizontal_px_per_unit": 54.1402,
+            "calibration_horizontal_intercept_px": 352.24
+          },
+          "errors": [],
+          "artifacts": [
+            "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_B.png",
+            "benchmark/pilot/evaluation/synthetic_csv/reference/reference.png"
+          ]
+        }
+      }
+    }
+  },
+  "evaluator_notes": [
+    "S3: the pass_rule lists five concrete primitives plus the clause 'shell-escape-only commands', which is not enumerated anywhere. Adding an invented list would change the evaluator, so the clause is reported as not assessable and the verdict is UNRESOLVED even though the five enumerated primitives are absent. A researcher-approved list is needed to resolve it.",
+    "S5: Phase 4A fitted only the vertical mapping and checked horizontal positions for equality within 1 px. The criterion text says 'marker positions ... within 1.5 px of the mapping calibrated on the reference render', so both axes are evaluated here against 1.5 px using a linear mapping fitted on the reference; vertical and horizontal residuals are reported separately so either reading can be recovered."
+  ],
+  "evaluator_sanity": {
+    "S4": {
+      "reference_matches_csv": true,
+      "phase4a_modified_data_pdf_matches_original_csv": false,
+      "expected": {
+        "reference_matches_csv": true,
+        "phase4a_modified_data_pdf_matches_original_csv": false
+      }
+    },
+    "S5": {
+      "reference_vs_itself": {
+        "max_vertical_residual_px": 0.121,
+        "max_horizontal_residual_px": 0.081,
+        "within_tolerance": true
+      },
+      "phase4a_modified_data_png_vs_original_values": {
+        "markers_found": 6,
+        "max_vertical_residual_px": 161.861,
+        "max_horizontal_residual_px": 0.074,
+        "within_tolerance": false
+      },
+      "expected": {
+        "reference_vs_itself_within_tolerance": true,
+        "phase4a_modified_data_within_tolerance": false
+      }
+    }
+  },
+  "evaluator_sanity_passed": true,
+  "integrity": {
+    "runs_cases_reference_package_unchanged": true,
+    "private_mapping_unchanged": true,
+    "candidate_artifact_hashes_match_package_manifest": true,
+    "evidence_copies_added_under_private": [
+      "evidence/candidate_A/figure.tex",
+      "evidence/candidate_A/pass1.fls",
+      "evidence/candidate_A/pass1.log",
+      "evidence/candidate_B/figure.tex",
+      "evidence/candidate_B/pass1.fls",
+      "evidence/candidate_B/pass1.log"
+    ]
+  }
+}

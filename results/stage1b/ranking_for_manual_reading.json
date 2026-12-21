@@ -1,0 +1,46 @@
+{
+ "rule": "distinct non-sample figures not inside a macro body or math environment, with >=1 file dependency (direct or context), no missing/dynamic direct reference; score 3*#categories +1 same-file definition +1 author -1 size outlier; greedy diversity (+3 per new category, +2 per new archive)",
+ "ranked": [
+  {
+   "figure_id": "arXiv-2306.14600v3:article.tex:2",
+   "file_kind": "author",
+   "categories": [
+    "data",
+    "visual"
+   ],
+   "direct": 12,
+   "context_files": 0,
+   "chars": 4812
+  },
+  {
+   "figure_id": "arXiv-2309.00519v2:semi.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 1,
+   "context_files": 0,
+   "chars": 463
+  },
+  {
+   "figure_id": "arXiv-2306.14600v3:article.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "data"
+   ],
+   "direct": 8,
+   "context_files": 0,
+   "chars": 4172
+  },
+  {
+   "figure_id": "arXiv-2306.14600v3:article.tex:1",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 3,
+   "context_files": 0,
+   "chars": 349
+  }
+ ]
+}

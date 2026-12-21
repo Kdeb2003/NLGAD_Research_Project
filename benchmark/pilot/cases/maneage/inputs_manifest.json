@@ -1,0 +1,19 @@
+{
+  "case_id": "maneage",
+  "inputs_root": "inputs/",
+  "note": "Paths are relative to the compile directory. Only this file may be read.",
+  "inputs": [
+    {
+      "path": "tex/build/to-publish/tools-per-year.txt",
+      "bytes": 1688,
+      "sha256": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+      "format": "txt (whitespace-separated table with # comments)",
+      "role": "structured_data",
+      "description": "Real data (Menke et al. 2020 reanalysis, produced by the Maneage pipeline; header states CC BY-SA 4.0): 18 comment lines starting with '#', then 31 rows x 3 columns: YEAR (1986-2019, not every year), WITH_TOOLS (percent of papers mentioning software tools), NUM_PAPERS (papers studied). Whitespace separated.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2006.03018v3.tar.gz:tex/build/to-publish/tools-per-year.txt",
+      "license": "CC BY-SA 4.0 (stated in file header)"
+    }
+  ]
+}

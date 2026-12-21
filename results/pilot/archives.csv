@@ -1,0 +1,5 @@
+archive_id,archive_file,sha256,status,reason,format,n_files,n_tex_files,n_figures,n_figures_unterminated,n_figures_with_external_refs,n_external_refs,refs_found,refs_missing,refs_outside_root,refs_dynamic,refs_table_ref,refs_unchecked,non_external_inline_data,non_external_empty,non_external_malformed
+arXiv-2310.00367v2,arXiv-2310.00367v2.tar.gz,14e73a9c8d228362d9e567231f15cc9e7552e725c3ae611e930b65d34b5f3f17,ok,,tar.gz,80,33,22,0,1,3,3,0,0,0,0,0,0,0,0
+arXiv-2405.15306v3,arXiv-2405.15306v3.tar.gz,e0c46b9be680f61948a6a66e01122742c1b78a94e443aa2809bcf4f85edc8928,ok,,tar.gz,359,190,176,0,1,6,6,0,0,0,0,0,0,0,0
+arXiv-2503.11509v3,arXiv-2503.11509v3.tar.gz,bdca9698cb7fdc7e57f012265e1e8323d8e1b701ec01c9f5530e998958fd6aff,ok,,tar.gz,240,123,104,0,0,0,0,0,0,0,0,0,45,0,0
+arXiv-2603.03072v3,arXiv-2603.03072v3.tar.gz,0dfbc9f9dbfeac89cab468d326d8d1c0884a1d4fb04aae0cae5d53112380a727,ok,,tar.gz,176,32,0,0,0,0,0,0,0,0,0,0,0,0,0

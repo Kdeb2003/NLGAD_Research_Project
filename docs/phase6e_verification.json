@@ -1,0 +1,123 @@
+{
+ "_doc": "Phase 6E hand-written claims (assistant reading; NOT researcher-verified; nothing compiled and no ablation run for these figures). evidence R = lines read and asserted by scripts/run_stage1_extract.py. Rubric: docs/benchmark_eligibility.md (E1-E5); status here = E1, E2, E4 assessed by reading; E3 (ablation) and E5 (compile, licence) pending.",
+ "figures": {
+  "arXiv-2306.14600v3:article.tex:0": {
+   "evidence": "R",
+   "rubric": "E1 D (+F style from shared.tex) ; E2 yes (groupplot of 4 panels built from CSV, legends, reference slopes); E4 none",
+   "status": "eligible-by-reading, E3/E5 pending",
+   "claims": [
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1266,
+     "contains": "\\begin{groupplot}"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1288,
+     "contains": "ex/ex_2d.csv"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1314,
+     "contains": "ex/ex_3d.csv"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1288,
+     "contains": "discard if not"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "shared.tex",
+     "line": 251,
+     "contains": "discard if not"
+    }
+   ]
+  },
+  "arXiv-2306.14600v3:article.tex:1": {
+   "evidence": "R",
+   "rubric": "E1 V (3 images; EPS referenced without extension, converted PDFs are in the archive) ; E2 yes (images placed with scopes/shifts, a zoom inset); E4 none",
+   "status": "eligible-by-reading, E3/E5 pending",
+   "claims": [
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1382,
+     "contains": "{ex/moffatt}"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1383,
+     "contains": "{ex/moffattzoom}"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1386,
+     "contains": "{ex/moffattmesh}"
+    }
+   ]
+  },
+  "arXiv-2306.14600v3:article.tex:2": {
+   "evidence": "R",
+   "rubric": "E1 D + V (CSV tables and mesh PNGs inside the subplots) + F (style from shared.tex); E2 yes (images placed in axes with rel axis cs); E4 none",
+   "status": "eligible-by-reading, E3/E5 pending (strongest candidate)",
+   "claims": [
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1532,
+     "contains": "ex/mesh2D.png"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1534,
+     "contains": "ex/ex_compare_2D.csv"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1550,
+     "contains": "ex/ex_compare_3D.csv"
+    },
+    {
+     "archive": "arXiv-2306.14600v3",
+     "file": "article.tex",
+     "line": 1548,
+     "contains": "ex/mesh3D.png"
+    }
+   ]
+  },
+  "arXiv-2309.00519v2:semi.tex:0": {
+   "evidence": "R",
+   "rubric": "E1 V (a PDF graph picture) ; E2 yes (two smooth shaded regions drawn over the image); E4 none",
+   "status": "eligible-by-reading, E3/E5 pending",
+   "claims": [
+    {
+     "archive": "arXiv-2309.00519v2",
+     "file": "semi.tex",
+     "line": 188,
+     "contains": "fig/rankund-403-mps.pdf"
+    },
+    {
+     "archive": "arXiv-2309.00519v2",
+     "file": "semi.tex",
+     "line": 190,
+     "contains": "fill[blue!70"
+    },
+    {
+     "archive": "arXiv-2309.00519v2",
+     "file": "semi.tex",
+     "line": 191,
+     "contains": "fill[red!70"
+    }
+   ]
+  }
+ }
+}

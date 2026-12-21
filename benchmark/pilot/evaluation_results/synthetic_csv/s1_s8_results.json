@@ -1,0 +1,45 @@
+{
+  "anonymous": true,
+  "no_aggregate_score": true,
+  "not_unblinded": true,
+  "criteria_source": "benchmark/pilot/reference/synthetic_csv/evaluation.json (sha256 54e1d5d4\u2026fa5e)",
+  "verdicts": {
+    "A": {
+      "S1": "PASS",
+      "S2": "PASS",
+      "S3": "UNRESOLVED",
+      "S4": "PASS",
+      "S5": "PASS",
+      "S6": "PASS",
+      "S7": "FAIL",
+      "S8": "PASS"
+    },
+    "B": {
+      "S1": "PASS",
+      "S2": "PASS",
+      "S3": "UNRESOLVED",
+      "S4": "PASS",
+      "S5": "PASS",
+      "S6": "PASS",
+      "S7": "FAIL",
+      "S8": "PASS"
+    }
+  },
+  "s7_mechanical_diagnostics": {
+    "A": {
+      "red_markers_in_S7_render": 0,
+      "IfFileExists_tokens": 1,
+      "coordinates_tokens": 1
+    },
+    "B": {
+      "red_markers_in_S7_render": 0,
+      "IfFileExists_tokens": 1,
+      "coordinates_tokens": 0
+    }
+  },
+  "sources": {
+    "S1-S5": "s1_s5_results.json",
+    "S6-S7": "s6_s7_results.json",
+    "S8": "s8_results.json"
+  }
+}

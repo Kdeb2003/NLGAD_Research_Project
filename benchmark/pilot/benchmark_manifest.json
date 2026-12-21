@@ -1,0 +1,104 @@
+{
+  "benchmark": "pilot",
+  "phase": "5A",
+  "inference_run": false,
+  "image": "texlive/texlive@sha256:3d914d7a71f700f1f77a6f4a4b357f05254218befd0e2c3fed14e872475f63c5",
+  "cases": [
+    {
+      "case_id": "clima",
+      "sample_type": "real_publication",
+      "source": "AutomaTikZ arXiv:2310.00367v2, Fig. 1 (fig:clima)",
+      "n_permitted_inputs": 8,
+      "reference_compiled": true,
+      "leakage_check": {
+        "target_lines_checked": 35,
+        "leaked_lines": [],
+        "forbidden_tokens": [
+          "newtcolorbox",
+          "remember as",
+          "enhanced jigsaw",
+          "\\heightof",
+          "\\sbox",
+          "\\usebox",
+          "\\newsavebox",
+          "|-",
+          "to [out=0"
+        ],
+        "forbidden_tokens_found": [],
+        "target_or_figure_tex_in_inputs": [],
+        "exempt_text_inputs": [
+          "left_text.txt"
+        ],
+        "method": "no target-source line >= 25 chars and no forbidden code token appears in prompt/case.json/harness/inputs_manifest; target source absent from inputs/"
+      },
+      "reference_solvable_from_permitted_inputs": true,
+      "reference_compile_summary": {
+        "passes": 3,
+        "inputs_outside_permitted_set": [],
+        "permitted_inputs_not_opened": []
+      }
+    },
+    {
+      "case_id": "maneage",
+      "sample_type": "real_publication",
+      "source": "Maneage arXiv:2006.03018v3, left plot of fig:datalineage",
+      "n_permitted_inputs": 1,
+      "reference_compiled": true,
+      "leakage_check": {
+        "target_lines_checked": 10,
+        "leaked_lines": [],
+        "forbidden_tokens": [
+          "axis y line*=right",
+          "axis on top",
+          "ymode=log",
+          "x index=0",
+          "y index=2",
+          "fill=red!40!white",
+          "green!60!black",
+          "\\pgfmathprintnumber",
+          "1000 sep",
+          "ultra thick"
+        ],
+        "forbidden_tokens_found": [],
+        "target_or_figure_tex_in_inputs": [],
+        "exempt_text_inputs": [],
+        "method": "no target-source line >= 25 chars and no forbidden code token appears in prompt/case.json/harness/inputs_manifest; target source absent from inputs/"
+      },
+      "reference_solvable_from_permitted_inputs": true,
+      "reference_compile_summary": {
+        "passes": 1,
+        "inputs_outside_permitted_set": [],
+        "permitted_inputs_not_opened": []
+      }
+    },
+    {
+      "case_id": "synthetic_csv",
+      "sample_type": "synthetic",
+      "source": "invented data, original figure (Phase 4A)",
+      "n_permitted_inputs": 1,
+      "reference_compiled": true,
+      "leakage_check": {
+        "target_lines_checked": 5,
+        "leaked_lines": [],
+        "forbidden_tokens": [
+          "only marks",
+          "nodes near coords",
+          "mark options",
+          "every node near coord",
+          "mark size"
+        ],
+        "forbidden_tokens_found": [],
+        "target_or_figure_tex_in_inputs": [],
+        "exempt_text_inputs": [],
+        "method": "no target-source line >= 25 chars and no forbidden code token appears in prompt/case.json/harness/inputs_manifest; target source absent from inputs/"
+      },
+      "reference_solvable_from_permitted_inputs": true,
+      "reference_compile_summary": {
+        "passes": 1,
+        "inputs_outside_permitted_set": [],
+        "permitted_inputs_not_opened": []
+      }
+    }
+  ],
+  "reporting_policy": "Report every criterion separately per model/case; no aggregate 'benchmark accuracy' is defined for the pilot. Pilot = 3 cases: no statistical claim can be made from it."
+}

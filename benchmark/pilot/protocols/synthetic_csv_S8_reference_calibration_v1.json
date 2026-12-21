@@ -1,0 +1,358 @@
+{
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "reference_only": true,
+  "inputs": {
+    "png": "benchmark/pilot/reference/synthetic_csv/reference.png",
+    "pdf": "benchmark/pilot/reference/synthetic_csv/reference.pdf",
+    "source": "benchmark/pilot/reference/synthetic_csv/figure.tex"
+  },
+  "constants": {
+    "dpi": 150,
+    "px_per_pt": 2.0833333333333335,
+    "px_per_cm": 59.05511811023622,
+    "tau_px": 1.5,
+    "size_tol_px": 3.0,
+    "size_tol_cm": 0.0508,
+    "delta_pt": 1.0,
+    "probe_px": 2
+  },
+  "frame": {
+    "ink_bbox_px": [
+      286,
+      731,
+      266,
+      587
+    ],
+    "row_groups": [
+      [
+        273,
+        273
+      ],
+      [
+        534,
+        534
+      ]
+    ],
+    "col_groups": [
+      [
+        352,
+        352
+      ],
+      [
+        731,
+        731
+      ]
+    ],
+    "found": true,
+    "top": 273.0,
+    "bottom": 534.0,
+    "left": 352.0,
+    "right": 731.0,
+    "width_px": 379.0,
+    "height_px": 261.0,
+    "width_cm": 6.4177333333333335,
+    "height_cm": 4.4196
+  },
+  "hypotheses_frame_px": {
+    "A_reference_pgfplots_default": [
+      379.0,
+      261.0
+    ],
+    "B_literal_frame_8x6cm": [
+      472.4409448818898,
+      354.33070866141736
+    ]
+  },
+  "ink_bbox_cm_informational": [
+    7.552266666666666,
+    5.452533333333333
+  ],
+  "markers": [
+    {
+      "cx": 406.33,
+      "cy": 502.88,
+      "radius_px": 5.81,
+      "hole_pixels": 0
+    },
+    {
+      "cx": 460.58,
+      "cy": 442.93,
+      "radius_px": 5.76,
+      "hole_pixels": 0
+    },
+    {
+      "cx": 514.6,
+      "cy": 461.0,
+      "radius_px": 5.75,
+      "hole_pixels": 0
+    },
+    {
+      "cx": 568.88,
+      "cy": 374.95,
+      "radius_px": 5.78,
+      "hole_pixels": 0
+    },
+    {
+      "cx": 623.0,
+      "cy": 411.4,
+      "radius_px": 5.75,
+      "hole_pixels": 0
+    },
+    {
+      "cx": 677.0,
+      "cy": 317.5,
+      "radius_px": 5.59,
+      "hole_pixels": 0
+    }
+  ],
+  "mapping_fit": {
+    "x": {
+      "a": 352.2399,
+      "b": 54.1402,
+      "max_residual_px": 0.0809
+    },
+    "y": {
+      "a": 534.1913,
+      "b": -2.6108,
+      "max_residual_px": 0.1206
+    }
+  },
+  "frame_edges_in_data_units": {
+    "left": -0.004,
+    "right": 6.996,
+    "top": 100.041,
+    "bottom": 0.073
+  },
+  "expected_limits": {
+    "xlim": [
+      0,
+      7
+    ],
+    "ylim": [
+      0,
+      100
+    ]
+  },
+  "range_edge_residuals_px": {
+    "left": 0.24,
+    "right": 0.221,
+    "top": 0.108,
+    "bottom": 0.191
+  },
+  "strings": {
+    "x_tick_labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "y_tick_labels": [
+      "100",
+      "80",
+      "60",
+      "40",
+      "20",
+      "0"
+    ],
+    "x_label_candidates": [
+      "Sample"
+    ],
+    "y_label_candidates": [
+      "Value"
+    ],
+    "interior_numeric": [
+      "83",
+      "61",
+      "47",
+      "35",
+      "28",
+      "12"
+    ],
+    "other": []
+  },
+  "tick_mark_runs_px": {
+    "left_edge_run_centres": [
+      273.0,
+      325.0,
+      377.0,
+      430.0,
+      482.0,
+      534.0
+    ],
+    "left_edge_sides": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "bottom_edge_run_centres": [
+      352.0,
+      406.0,
+      461.0,
+      515.0,
+      569.0,
+      623.0,
+      677.0,
+      731.0
+    ],
+    "bottom_edge_sides": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "expected_y_positions": [
+      534.19,
+      481.97,
+      429.76,
+      377.54,
+      325.32,
+      273.11
+    ],
+    "expected_x_positions": [
+      406.38,
+      460.52,
+      514.66,
+      568.8,
+      622.94,
+      677.08
+    ],
+    "frame_side_columns": [
+      352.0,
+      731.0
+    ]
+  },
+  "segment_coverage": [
+    {
+      "segment": "1-2",
+      "eligible_samples": 54,
+      "excluded_by_text_boxes": 11,
+      "inked": 0
+    },
+    {
+      "segment": "2-3",
+      "eligible_samples": 41,
+      "excluded_by_text_boxes": 0,
+      "inked": 0
+    },
+    {
+      "segment": "3-4",
+      "eligible_samples": 70,
+      "excluded_by_text_boxes": 16,
+      "inked": 0
+    },
+    {
+      "segment": "4-5",
+      "eligible_samples": 47,
+      "excluded_by_text_boxes": 3,
+      "inked": 0
+    },
+    {
+      "segment": "5-6",
+      "eligible_samples": 76,
+      "excluded_by_text_boxes": 17,
+      "inked": 0
+    }
+  ],
+  "label_geometry": [
+    {
+      "point": 1,
+      "value": 12,
+      "n_matching_strings": 1,
+      "baseline_pt": 238,
+      "marker_centre_y_pt": 241.38,
+      "above_margin_pt": 2.38,
+      "label_x_pt": [
+        191,
+        200
+      ],
+      "marker_centre_x_pt": 195.04,
+      "horizontal_margin_pt": 5.04
+    },
+    {
+      "point": 2,
+      "value": 35,
+      "n_matching_strings": 1,
+      "baseline_pt": 209,
+      "marker_centre_y_pt": 212.61,
+      "above_margin_pt": 2.61,
+      "label_x_pt": [
+        217,
+        226
+      ],
+      "marker_centre_x_pt": 221.08,
+      "horizontal_margin_pt": 5.08
+    },
+    {
+      "point": 3,
+      "value": 28,
+      "n_matching_strings": 1,
+      "baseline_pt": 218,
+      "marker_centre_y_pt": 221.28,
+      "above_margin_pt": 2.28,
+      "label_x_pt": [
+        243,
+        252
+      ],
+      "marker_centre_x_pt": 247.01,
+      "horizontal_margin_pt": 5.01
+    },
+    {
+      "point": 4,
+      "value": 61,
+      "n_matching_strings": 1,
+      "baseline_pt": 177,
+      "marker_centre_y_pt": 179.98,
+      "above_margin_pt": 1.98,
+      "label_x_pt": [
+        269,
+        278
+      ],
+      "marker_centre_x_pt": 273.06,
+      "horizontal_margin_pt": 5.06
+    },
+    {
+      "point": 5,
+      "value": 47,
+      "n_matching_strings": 1,
+      "baseline_pt": 194,
+      "marker_centre_y_pt": 197.47,
+      "above_margin_pt": 2.47,
+      "label_x_pt": [
+        295,
+        304
+      ],
+      "marker_centre_x_pt": 299.04,
+      "horizontal_margin_pt": 5.04
+    },
+    {
+      "point": 6,
+      "value": 83,
+      "n_matching_strings": 1,
+      "baseline_pt": 149,
+      "marker_centre_y_pt": 152.4,
+      "above_margin_pt": 2.4,
+      "label_x_pt": [
+        321,
+        329
+      ],
+      "marker_centre_x_pt": 324.96,
+      "horizontal_margin_pt": 4.96
+    }
+  ],
+  "configured_dimensions_reference_source": {
+    "width_cm": 8.0,
+    "height_cm": 6.0,
+    "scale_only_axis": false,
+    "other_scaling": [],
+    "class": "CONSISTENT_A"
+  }
+}

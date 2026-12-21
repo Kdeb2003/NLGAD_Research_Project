@@ -1,0 +1,274 @@
+{
+  "generated_by": "scripts/build_inventory.py",
+  "generated_at_utc": "2026-12-18T19:48:22Z",
+  "caveat": "All counts are heuristic static detections unless a figure is in docs/phase6a_verification.json. Nothing was compiled in this phase.",
+  "n_archives": 5,
+  "n_ok": 5,
+  "all_occurrences": {
+    "figures": 307,
+    "with_file_dependency": 5,
+    "with_direct_file_dependency": 5,
+    "with_inline_data": 6,
+    "with_local_definition": 23,
+    "with_any_asset": 30,
+    "visual": 4,
+    "data": 1,
+    "typeset": 0,
+    "tex_source": 0,
+    "definitions": 23,
+    "feasibility_static": {
+      "C": 1,
+      "A": 4,
+      "none": 302
+    }
+  },
+  "distinct_figures": {
+    "figures": 176,
+    "with_file_dependency": 5,
+    "with_direct_file_dependency": 5,
+    "with_inline_data": 4,
+    "with_local_definition": 18,
+    "with_any_asset": 23,
+    "visual": 4,
+    "data": 1,
+    "typeset": 0,
+    "tex_source": 0,
+    "definitions": 18,
+    "feasibility_static": {
+      "C": 1,
+      "A": 4,
+      "none": 171
+    }
+  },
+  "per_archive": {
+    "arXiv-2006.03018v3": {
+      "occurrences": {
+        "figures": 5,
+        "with_file_dependency": 3,
+        "with_direct_file_dependency": 3,
+        "with_inline_data": 0,
+        "with_local_definition": 5,
+        "with_any_asset": 5,
+        "visual": 2,
+        "data": 1,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 5,
+        "feasibility_static": {
+          "C": 1,
+          "A": 2,
+          "none": 2
+        }
+      },
+      "distinct_first_seen": {
+        "figures": 5,
+        "with_file_dependency": 3,
+        "with_direct_file_dependency": 3,
+        "with_inline_data": 0,
+        "with_local_definition": 5,
+        "with_any_asset": 5,
+        "visual": 2,
+        "data": 1,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 5,
+        "feasibility_static": {
+          "C": 1,
+          "A": 2,
+          "none": 2
+        }
+      }
+    },
+    "arXiv-2310.00367v2": {
+      "occurrences": {
+        "figures": 22,
+        "with_file_dependency": 1,
+        "with_direct_file_dependency": 1,
+        "with_inline_data": 0,
+        "with_local_definition": 2,
+        "with_any_asset": 2,
+        "visual": 1,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 2,
+        "feasibility_static": {
+          "none": 21,
+          "A": 1
+        }
+      },
+      "distinct_first_seen": {
+        "figures": 20,
+        "with_file_dependency": 1,
+        "with_direct_file_dependency": 1,
+        "with_inline_data": 0,
+        "with_local_definition": 2,
+        "with_any_asset": 2,
+        "visual": 1,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 2,
+        "feasibility_static": {
+          "none": 19,
+          "A": 1
+        }
+      }
+    },
+    "arXiv-2405.15306v3": {
+      "occurrences": {
+        "figures": 176,
+        "with_file_dependency": 1,
+        "with_direct_file_dependency": 1,
+        "with_inline_data": 0,
+        "with_local_definition": 9,
+        "with_any_asset": 10,
+        "visual": 1,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 9,
+        "feasibility_static": {
+          "none": 175,
+          "A": 1
+        }
+      },
+      "distinct_first_seen": {
+        "figures": 87,
+        "with_file_dependency": 1,
+        "with_direct_file_dependency": 1,
+        "with_inline_data": 0,
+        "with_local_definition": 5,
+        "with_any_asset": 6,
+        "visual": 1,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 5,
+        "feasibility_static": {
+          "none": 86,
+          "A": 1
+        }
+      }
+    },
+    "arXiv-2503.11509v3": {
+      "occurrences": {
+        "figures": 104,
+        "with_file_dependency": 0,
+        "with_direct_file_dependency": 0,
+        "with_inline_data": 6,
+        "with_local_definition": 7,
+        "with_any_asset": 13,
+        "visual": 0,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 7,
+        "feasibility_static": {
+          "none": 104
+        }
+      },
+      "distinct_first_seen": {
+        "figures": 64,
+        "with_file_dependency": 0,
+        "with_direct_file_dependency": 0,
+        "with_inline_data": 4,
+        "with_local_definition": 6,
+        "with_any_asset": 10,
+        "visual": 0,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 6,
+        "feasibility_static": {
+          "none": 64
+        }
+      }
+    },
+    "arXiv-2603.03072v3": {
+      "occurrences": {
+        "figures": 0,
+        "with_file_dependency": 0,
+        "with_direct_file_dependency": 0,
+        "with_inline_data": 0,
+        "with_local_definition": 0,
+        "with_any_asset": 0,
+        "visual": 0,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 0,
+        "feasibility_static": {}
+      },
+      "distinct_first_seen": {
+        "figures": 0,
+        "with_file_dependency": 0,
+        "with_direct_file_dependency": 0,
+        "with_inline_data": 0,
+        "with_local_definition": 0,
+        "with_any_asset": 0,
+        "visual": 0,
+        "data": 0,
+        "typeset": 0,
+        "tex_source": 0,
+        "definitions": 0,
+        "feasibility_static": {}
+      }
+    }
+  },
+  "dependency_scope_counts": {
+    "direct": 62,
+    "definition": 111
+  },
+  "dependency_status_counts_external_files": {
+    "missing": 3,
+    "found": 14,
+    "inline_data": 45
+  },
+  "dependency_category_counts": {
+    "visual": 15,
+    "definitions": 111,
+    "data": 47
+  },
+  "evidence_levels": {
+    "R": 6,
+    "heuristic": 299,
+    "C": 2
+  },
+  "registry_assertions": 14,
+  "verified_registry": {
+    "arXiv-2310.00367v2:figures/clima.tex:0": {
+      "evidence": "C",
+      "verdict": "visual (3 PDF icons) + definitions (macros/colour from styles/automatikz.sty)"
+    },
+    "arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0": {
+      "evidence": "C",
+      "verdict": "structured data (addplot table from tools-per-year.txt) + conditional-definition macros"
+    },
+    "arXiv-2006.03018v3:tex/src/figure-branching.tex:0": {
+      "evidence": "R",
+      "verdict": "visual (3 EPS icons) + definitions (HTML colours defined in same file, macros from build/macros)"
+    },
+    "arXiv-2405.15306v3:graphics/architecture.tex:1": {
+      "evidence": "R",
+      "verdict": "visual (3 PNG/PDF inputs + 3 PDF outputs in the figure; pencil.pdf/camera.pdf via \\sbox in the file head, outside the environment, so missed by the environment-scoped detector)"
+    },
+    "arXiv-2405.15306v3:graphics/architecture.tex:0": {
+      "evidence": "R",
+      "verdict": "definitions only (macro \\ExtractCoordinate, style XOR, paper macros, colour nord0 from local .sty); no external file"
+    },
+    "arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0": {
+      "evidence": "R",
+      "verdict": "definitions (conditional \\ifdefined macros select boxes); no file dependency; detector sees none"
+    },
+    "arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0": {
+      "evidence": "R",
+      "verdict": "visual (JPG/PNG) but assets ABSENT from the archive (tex/img holds only 3 EPS icons): not usable as is"
+    },
+    "arXiv-2310.00367v2:figures/clima/mlp.tex:0": {
+      "evidence": "R",
+      "verdict": "definitions only (local \\def\\layersep before the environment)"
+    }
+  },
+  "shortlist_rule": "Rule fixed in code: candidates = distinct (first-occurrence) figures with >= 1 external file\n    dependency (direct/nested/via-macro) or inline data or a local definition. Score: 4*[feas A or B]\n    + 2*#file categories (visual, data, typeset) + 1*[any definition] - 1*[chars<200 or >15000].\n    Greedy pick: score + 3*#new categories vs. already picked + 2*[new archive]; ties by figure_id."
+}

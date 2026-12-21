@@ -1,0 +1,710 @@
+{
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "protocol_path": "benchmark/pilot/protocols/synthetic_csv_S8_protocol_v1.md",
+  "protocol_sha256": "7ba0f7748b80d2fe10c5ca4805b868251622e0d484d59c0bacba75f69906dc0f",
+  "calibration_script_sha256": "2e51bb9b2225622fd070c6020589f5e1239c15ec37e9c9b443129fd748b3f045",
+  "hashes_file_agrees": true,
+  "evaluator_script": "scripts/evaluate_synthetic_s8.py",
+  "implementation_notes": [
+    "N1 precedence: where the protocol lists FAIL and UNRESOLVED conditions that can hold together (e.g. one zone FAIL, another ambiguous), FAIL wins (same direction as the S8 aggregation rule).",
+    "N2 'tick labels were recovered' (S8.1) is implemented as: at least one numeric tick-label string in the x or y zone.",
+    "N3 S8.1/S8.3 zone classification needs the frame; if the frame is not found S8.1 is UNRESOLVED (protocol silent).",
+    "N4 S8.3 tick marks seen on both sides of the frame line at the same position (centre within tau) are merged into one mark (the 'union of both sides').",
+    "N5 S8.3 'frame-line coincidence': a run whose centre is within tau of a frame line that crosses the probe is not counted (left edge: top/bottom lines; bottom edge: left/right lines).",
+    "N6 S8.4 with no source file given is UNRESOLVED (the protocol defines the configured class from the source only).",
+    "N7 S8.5 text-box exclusion uses every XML span exactly as the frozen calibration code does (horizontal spans only) and the skip radius is the largest of the six marker radii + tau (as in the calibration code that produced the quoted counts).",
+    "N8 S8.7 considers every extracted string whose text is numeric and equal to the value as a number, in any orientation (protocol: 'the strings equal to y_k'); margins are unrounded.",
+    "N9 S8.5 needs extracted text (text boxes are part of its procedure); no text -> UNRESOLVED.",
+    "N10 PNG must be 1275 x 1650 px (150 dpi letter, protocol Section 2); otherwise every subcriterion is UNRESOLVED (pixel/point conversions would be invalid)."
+  ],
+  "label": "ylabel_rotated_down",
+  "constants": {
+    "tau_px": 1.5,
+    "size_tol_px": 3.0,
+    "delta_pt": 1.0,
+    "probe_px": 2,
+    "px_per_pt": 2.0833333333333335,
+    "px_per_cm": 59.05511811023622,
+    "H_A_px": [
+      379.0,
+      261.0
+    ],
+    "H_B_px": [
+      472.4409448818898,
+      354.33070866141736
+    ],
+    "png_size_required": [
+      1275,
+      1650
+    ]
+  },
+  "inputs": {
+    "png_sha256": "dda905242b8c374648333a0203d63ceccb3bdc9bc1390699c6e08e827e3f7d5e",
+    "pdf_sha256": "be690e122d452845d3c091832ea5478b71d83c4b7b4de85e45dc6434a2a04de6",
+    "source_sha256": "bf0491e12a3531cb85217b363b0ea85e172b9d859875276d92b0690f5a5ccbe1",
+    "s1": "PASS"
+  },
+  "render": {
+    "png_size": [
+      1275,
+      1650
+    ]
+  },
+  "measurements": {
+    "frame": {
+      "ink_bbox_px": [
+        286,
+        735,
+        266,
+        587
+      ],
+      "row_groups": [
+        [
+          273,
+          273
+        ],
+        [
+          534,
+          534
+        ]
+      ],
+      "col_groups": [
+        [
+          356,
+          356
+        ],
+        [
+          735,
+          735
+        ]
+      ],
+      "found": true,
+      "top": 273.0,
+      "bottom": 534.0,
+      "left": 356.0,
+      "right": 735.0,
+      "width_px": 379.0,
+      "height_px": 261.0
+    },
+    "n_red_components": 6,
+    "markers": [
+      {
+        "cx": 410.0,
+        "cy": 502.848,
+        "radius_px": 5.766,
+        "n_pixels": 105
+      },
+      {
+        "cx": 464.038,
+        "cy": 442.808,
+        "radius_px": 5.768,
+        "n_pixels": 104
+      },
+      {
+        "cx": 518.192,
+        "cy": 460.962,
+        "radius_px": 5.768,
+        "n_pixels": 104
+      },
+      {
+        "cx": 572.448,
+        "cy": 374.981,
+        "radius_px": 5.797,
+        "n_pixels": 105
+      },
+      {
+        "cx": 626.679,
+        "cy": 411.321,
+        "radius_px": 5.738,
+        "n_pixels": 106
+      },
+      {
+        "cx": 680.981,
+        "cy": 317.448,
+        "radius_px": 5.797,
+        "n_pixels": 105
+      }
+    ],
+    "mapping_fit": {
+      "x": {
+        "a": 355.6815,
+        "b": 54.2024,
+        "max_residual_px": 0.1161
+      },
+      "y": {
+        "a": 534.124,
+        "b": -2.6104,
+        "max_residual_px": 0.1124
+      }
+    },
+    "mapping_valid": true,
+    "n_xml_spans": 21,
+    "text_note": "ok",
+    "strings": [
+      {
+        "text": "100",
+        "x": [
+          153,
+          168
+        ],
+        "y": [
+          135,
+          135
+        ],
+        "vertical": false
+      },
+      {
+        "text": "83",
+        "x": [
+          323,
+          331
+        ],
+        "y": [
+          149,
+          149
+        ],
+        "vertical": false
+      },
+      {
+        "text": "80",
+        "x": [
+          158,
+          168
+        ],
+        "y": [
+          160,
+          160
+        ],
+        "vertical": false
+      },
+      {
+        "text": "61",
+        "x": [
+          271,
+          279
+        ],
+        "y": [
+          177,
+          177
+        ],
+        "vertical": false
+      },
+      {
+        "text": "60",
+        "x": [
+          158,
+          168
+        ],
+        "y": [
+          185,
+          185
+        ],
+        "vertical": false
+      },
+      {
+        "text": "47",
+        "x": [
+          297,
+          305
+        ],
+        "y": [
+          194,
+          194
+        ],
+        "vertical": false
+      },
+      {
+        "text": "Value",
+        "x": [
+          137,
+          161
+        ],
+        "y": [
+          204,
+          204
+        ],
+        "vertical": false
+      },
+      {
+        "text": "35",
+        "x": [
+          219,
+          227
+        ],
+        "y": [
+          209,
+          209
+        ],
+        "vertical": false
+      },
+      {
+        "text": "40",
+        "x": [
+          158,
+          168
+        ],
+        "y": [
+          210,
+          210
+        ],
+        "vertical": false
+      },
+      {
+        "text": "28",
+        "x": [
+          245,
+          253
+        ],
+        "y": [
+          218,
+          218
+        ],
+        "vertical": false
+      },
+      {
+        "text": "20",
+        "x": [
+          158,
+          168
+        ],
+        "y": [
+          235,
+          235
+        ],
+        "vertical": false
+      },
+      {
+        "text": "12",
+        "x": [
+          193,
+          201
+        ],
+        "y": [
+          238,
+          238
+        ],
+        "vertical": false
+      },
+      {
+        "text": "0",
+        "x": [
+          163,
+          168
+        ],
+        "y": [
+          260,
+          260
+        ],
+        "vertical": false
+      },
+      {
+        "text": "1",
+        "x": [
+          195,
+          200
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "2",
+        "x": [
+          221,
+          226
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "3",
+        "x": [
+          247,
+          252
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "4",
+        "x": [
+          273,
+          278
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "5",
+        "x": [
+          299,
+          303
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "6",
+        "x": [
+          325,
+          329
+        ],
+        "y": [
+          267,
+          267
+        ],
+        "vertical": false
+      },
+      {
+        "text": "Sample",
+        "x": [
+          246,
+          278
+        ],
+        "y": [
+          280,
+          280
+        ],
+        "vertical": false
+      }
+    ]
+  },
+  "subcriteria": {
+    "S8.1": {
+      "verdict": "PASS",
+      "reason": "x label 'Sample' and y label 'Value' found",
+      "evidence": {
+        "x_label_candidates": [
+          "Sample"
+        ],
+        "y_label_candidates": [
+          "Value"
+        ],
+        "n_x_tick_labels": 6,
+        "n_y_tick_labels": 6
+      }
+    },
+    "S8.2": {
+      "verdict": "PASS",
+      "reason": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+      "evidence": {
+        "edge_residuals_px": {
+          "left": 0.318,
+          "right": 0.098,
+          "top": 0.08,
+          "bottom": 0.124
+        },
+        "tau_px": 1.5
+      }
+    },
+    "S8.3": {
+      "verdict": "PASS",
+      "reason": "tick labels and tick-mark positions match the expected sets",
+      "evidence": {
+        "x_labels": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0
+        ],
+        "y_labels": [
+          0.0,
+          20.0,
+          40.0,
+          60.0,
+          80.0,
+          100.0
+        ],
+        "x_labels_ok": true,
+        "y_labels_ok": true,
+        "x_marks": {
+          "kept_run_centres": [
+            410.0,
+            464.0,
+            518.0,
+            572.0,
+            627.0,
+            681.0
+          ],
+          "excluded_frame_coincidences": [
+            356.0,
+            735.0
+          ],
+          "expected_positions": [
+            409.8838768598876,
+            464.0862318454232,
+            518.2885868309588,
+            572.4909418164943,
+            626.6932968020299,
+            680.8956517875655
+          ],
+          "missing_expected": [],
+          "extra_runs": [],
+          "max_deviation_px": 0.49094181649434177,
+          "n_kept": 6,
+          "match": true
+        },
+        "y_marks": {
+          "kept_run_centres": [
+            325.0,
+            377.0,
+            430.0,
+            482.0
+          ],
+          "excluded_frame_coincidences": [
+            273.0,
+            534.0
+          ],
+          "expected_positions": [
+            325.28853608920963,
+            377.49741080202693,
+            429.7062855148441,
+            481.9151602276614
+          ],
+          "missing_expected": [],
+          "extra_runs": [],
+          "max_deviation_px": 0.4974108020269341,
+          "n_kept": 4,
+          "match": true
+        }
+      }
+    },
+    "S8.4": {
+      "verdict": "PASS",
+      "reason": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+      "evidence": {
+        "configured": {
+          "width_cm": 8.0,
+          "height_cm": 6.0,
+          "scale_only_axis": false,
+          "other_scaling": [],
+          "class": "CONSISTENT_A"
+        },
+        "frame_px": [
+          379.0,
+          261.0
+        ],
+        "frame_cm": [
+          6.418,
+          4.42
+        ],
+        "diff_to_H_A_px": [
+          0.0,
+          0.0
+        ],
+        "diff_to_H_B_px": [
+          -93.441,
+          -93.331
+        ],
+        "matches_H_A": true,
+        "matches_H_B": false,
+        "size_tol_px": 3.0,
+        "ink_extent_cm_informational": [
+          7.62,
+          5.453
+        ]
+      }
+    },
+    "S8.5": {
+      "verdict": "PASS",
+      "reason": "no inked sample on any of the 5 segments",
+      "evidence": {
+        "segments": [
+          {
+            "segment": "1-2",
+            "eligible_samples": 56,
+            "excluded_by_text_boxes": 9,
+            "inked": 0
+          },
+          {
+            "segment": "2-3",
+            "eligible_samples": 42,
+            "excluded_by_text_boxes": 0,
+            "inked": 0
+          },
+          {
+            "segment": "3-4",
+            "eligible_samples": 73,
+            "excluded_by_text_boxes": 13,
+            "inked": 0
+          },
+          {
+            "segment": "4-5",
+            "eligible_samples": 47,
+            "excluded_by_text_boxes": 3,
+            "inked": 0
+          },
+          {
+            "segment": "5-6",
+            "eligible_samples": 79,
+            "excluded_by_text_boxes": 14,
+            "inked": 0
+          }
+        ]
+      }
+    },
+    "S8.6": {
+      "verdict": "PASS",
+      "reason": "6 red components, none has a hole",
+      "evidence": {
+        "n_red": 6,
+        "hole_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "S8.7": {
+      "verdict": "PASS",
+      "reason": "every point has exactly one matching label above it",
+      "evidence": {
+        "points": [
+          {
+            "point": 1,
+            "value": 12,
+            "marker_centre_pt": [
+              196.8,
+              241.367
+            ],
+            "matches": [
+              {
+                "text": "12",
+                "baseline_pt": 238,
+                "x_pt": [
+                  193,
+                  201
+                ],
+                "above_margin_pt": 2.367,
+                "horizontal_margin_pt": 4.8
+              }
+            ]
+          },
+          {
+            "point": 2,
+            "value": 35,
+            "marker_centre_pt": [
+              222.738,
+              212.548
+            ],
+            "matches": [
+              {
+                "text": "35",
+                "baseline_pt": 209,
+                "x_pt": [
+                  219,
+                  227
+                ],
+                "above_margin_pt": 2.548,
+                "horizontal_margin_pt": 4.738
+              }
+            ]
+          },
+          {
+            "point": 3,
+            "value": 28,
+            "marker_centre_pt": [
+              248.732,
+              221.262
+            ],
+            "matches": [
+              {
+                "text": "28",
+                "baseline_pt": 218,
+                "x_pt": [
+                  245,
+                  253
+                ],
+                "above_margin_pt": 2.262,
+                "horizontal_margin_pt": 4.732
+              }
+            ]
+          },
+          {
+            "point": 4,
+            "value": 61,
+            "marker_centre_pt": [
+              274.775,
+              179.991
+            ],
+            "matches": [
+              {
+                "text": "61",
+                "baseline_pt": 177,
+                "x_pt": [
+                  271,
+                  279
+                ],
+                "above_margin_pt": 1.991,
+                "horizontal_margin_pt": 4.775
+              }
+            ]
+          },
+          {
+            "point": 5,
+            "value": 47,
+            "marker_centre_pt": [
+              300.806,
+              197.434
+            ],
+            "matches": [
+              {
+                "text": "47",
+                "baseline_pt": 194,
+                "x_pt": [
+                  297,
+                  305
+                ],
+                "above_margin_pt": 2.434,
+                "horizontal_margin_pt": 4.806
+              }
+            ]
+          },
+          {
+            "point": 6,
+            "value": 83,
+            "marker_centre_pt": [
+              326.871,
+              152.375
+            ],
+            "matches": [
+              {
+                "text": "83",
+                "baseline_pt": 149,
+                "x_pt": [
+                  323,
+                  331
+                ],
+                "above_margin_pt": 2.375,
+                "horizontal_margin_pt": 4.871
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "S8": {
+    "verdict": "PASS",
+    "rule": "PASS only if S8.1-S8.7 all PASS; any FAIL -> FAIL; otherwise UNRESOLVED; no aggregate score"
+  }
+}

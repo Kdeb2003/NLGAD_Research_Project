@@ -1,0 +1,49 @@
+{
+ "arXiv-2006.03018v3": {
+  "figures": 5,
+  "by_kind": {
+   "unreached": 3,
+   "author": 2
+  },
+  "by_container": {
+   "inline": 5
+  }
+ },
+ "arXiv-2310.00367v2": {
+  "figures": 22,
+  "by_kind": {
+   "author": 3,
+   "unreached": 1,
+   "sample": 18
+  },
+  "by_container": {
+   "inline": 22
+  }
+ },
+ "arXiv-2405.15306v3": {
+  "figures": 176,
+  "by_kind": {
+   "sample": 174,
+   "author": 2
+  },
+  "by_container": {
+   "inline": 174,
+   "float": 2
+  }
+ },
+ "arXiv-2503.11509v3": {
+  "figures": 104,
+  "by_kind": {
+   "sample": 102,
+   "author": 2
+  },
+  "by_container": {
+   "inline": 104
+  }
+ },
+ "_total_by_kind": {
+  "unreached": 4,
+  "author": 9,
+  "sample": 294
+ }
+}

@@ -1,0 +1,9 @@
+--- reference/figure.tex
++++ controls/extra_red_object/figure.tex
+@@ -4,5 +4,6 @@
+       only marks, mark=*, mark options={fill=red, draw=red}, mark size=2.5pt,
+       nodes near coords, every node near coord/.append style={font=\footnotesize, black}]
+     \addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};
++    \fill[red] (axis cs:3.5,92) circle (2.5pt);
+   \end{axis}
+ \end{tikzpicture}

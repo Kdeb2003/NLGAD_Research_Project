@@ -1,0 +1,55 @@
+{
+ "package": "maneage_v1",
+ "phase": "6E",
+ "inference_run": false,
+ "uploaded_anywhere": false,
+ "case": {
+  "paper": "arXiv:2006.03018v3 (Maneage)",
+  "source_file": "tex/src/figure-tools-per-year.tex lines 31-65 (verbatim, inside a tikzpicture); this figure is the paper's fig:datalineage (left plot)",
+  "provenance_class": "natural_external (real publication, real data file)"
+ },
+ "hashes_sha256": {
+  "protocol_v1": "adf938803894634a588bb8f45e6686adb4a37544d703098721dbb65a384b5ee3",
+  "generation_package/model_prompt.txt": "3b28602b62b41d6b794e0b5df461289c0032848805e01355961d0ac125a5fd55",
+  "pilot prompt.md (frozen, verbatim in the package)": "25c506c8159d7044e5e4a85569e7328290631083e915d92ad087a4ac0b926e09",
+  "pilot harness/case.tex (frozen, verbatim)": "3127e697f729b9c5416ac8c1925bac8cbf875ff79d3207e3a2d816bd1db6fa55",
+  "permitted input tools-per-year.txt": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+  "evaluator_only reference figure.tex (not shown to models)": "a410d5df0c8a234cf6ed9b38e6009b8e459f3f4290d7c8b9d708b26890dfdf7c",
+  "evaluator_only reference.png": "c945546c7d52d4531f8cfe1db887c9faf74f0ffe0f1431d24a6e6d35735845c1",
+  "evaluator_only modified data (semi-synthetic, condition S)": "6a818583657edda0aa3954cbcb2c9655f81fc75f6798b016f9604b6a11724993"
+ },
+ "deviations_from_pilot_text": [
+  "the package adds a 3-row format excerpt of the data file and two sentences (stated in the file); the comment header of the data file (it names the paper, the repository, DOIs and the arXiv id) is NOT shown, to avoid pointing to the source",
+  "the pilot files under benchmark/pilot/ are unchanged (hash-verified in the research log)"
+ ],
+ "generation_visible": [
+  "generation_package/model_prompt.txt only (prompt + harness + format excerpt + two sentences)"
+ ],
+ "evaluator_only": [
+  "benchmark/pilot/reference/maneage/*",
+  "evaluator_only/*",
+  "protocol/*"
+ ],
+ "labels": {
+  "natural_external": [
+   "the data file and the figure (this case)"
+  ],
+  "semi_synthetic": [
+   "evaluator_only/modified_tools_per_year_semisynthetic.txt (condition S only)"
+  ],
+  "synthetic": []
+ },
+ "reference_fidelity": {
+  "statement": "reference.png is the left plot compiled from the author's own source lines in the pinned sandbox; a visual comparison (Phase 6E) with the left part of the paper's own full-figure render (results/case_studies/maneage_real/reference_eps.png) shows the same data line, bars, axes, ticks and labels; no pixel-level comparison was made and the crop was not compared numerically",
+  "status": "visually consistent, not numerically verified"
+ },
+ "permissions": {
+  "paper": "CC BY-SA 4.0 (arXiv abstract page of v3, 2026-12-18)",
+  "data_file": "CC BY-SA 4.0 (stated in the file header; copyright holder named there)",
+  "code": "GPL (archive COPYING, not part of the package)",
+  "obligations": "attribution; share-alike for adapted material (condition S file and any redistribution of the data)",
+  "unknown": [
+   "whether sending the data file to a model provider counts as sharing under the terms of use of a given provider (provider terms not reviewed)"
+  ]
+ }
+}

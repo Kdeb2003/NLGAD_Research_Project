@@ -1,0 +1,125 @@
+{
+ "rule": "distinct non-sample figures with >=1 file dependency (direct or context), no missing/dynamic direct reference; score 3*#categories +1 same-file definition +1 author -1 size outlier; greedy diversity (+3 per new category, +2 per new archive)",
+ "ranked": [
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 252
+  },
+  {
+   "figure_id": "arXiv-2604.21941v1:main.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "tex_source"
+   ],
+   "direct": 0,
+   "context_files": 8,
+   "chars": 232
+  },
+  {
+   "figure_id": "arXiv-2511.04461v2:main.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 8,
+   "chars": 587
+  },
+  {
+   "figure_id": "arXiv-2611.11199v1:new-proof.tex:0",
+   "file_kind": "author",
+   "categories": [
+    "tex_source"
+   ],
+   "direct": 0,
+   "context_files": 1,
+   "chars": 577
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:1",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 255
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:10",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 3,
+   "context_files": 27,
+   "chars": 399
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:11",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 571
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:2",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 387
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:3",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 383
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:4",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 2039
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:5",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 2370
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:6",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 0,
+   "context_files": 30,
+   "chars": 3865
+  }
+ ]
+}

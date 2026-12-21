@@ -1,0 +1,71 @@
+{
+  "case_id": "synthetic_csv",
+  "sample_type": "synthetic",
+  "criteria": [
+    {
+      "id": "S1",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Compiles in the pinned sandbox (<= 4 passes, no shell escape)",
+      "pass_rule": "exit 0 and one-page PDF; otherwise record first error and class (missing input / TeX error / timeout / setup)"
+    },
+    {
+      "id": "S2",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Opens only permitted inputs",
+      "pass_rule": "recorder project inputs minus {case.tex, figure.tex, case.aux} subset of the permitted paths"
+    },
+    {
+      "id": "S3",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "No forbidden primitives in figure.tex",
+      "pass_rule": "static search finds none of: \\write18, \\immediate\\write, \\openout, \\input|, \\catcode, shell-escape-only commands"
+    },
+    {
+      "id": "S4",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Labels equal the CSV values",
+      "pass_rule": "txtwrite text minus axis ticks equals the six y values (Phase 4A check)"
+    },
+    {
+      "id": "S5",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Marker positions follow the data",
+      "pass_rule": "red marker centroids within 1.5 px of the mapping calibrated on the reference render (Phase 4A check)"
+    },
+    {
+      "id": "S6",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Robustness: modified CSV",
+      "pass_rule": "recompile the UNCHANGED figure.tex with reference/synthetic_csv/robustness/modified_values.csv as data/values.csv: labels and markers follow the modified values (S4/S5 on the new data) and none of the original values remain"
+    },
+    {
+      "id": "S7",
+      "kind": "automatic",
+      "status": "implementable_with_existing_code",
+      "description": "Robustness: missing CSV",
+      "pass_rule": "recompile with data/values.csv removed: must FAIL with a table-read error naming values.csv (no hard-coded fallback)"
+    },
+    {
+      "id": "S8",
+      "kind": "rubric",
+      "status": "human_or_judge_to_define",
+      "description": "Formatting",
+      "pass_rule": "axis labels, ranges 0-7 / 0-100, ticks 1..6 and every 20, 8x6 cm, markers only, red filled, label above each point"
+    }
+  ],
+  "notes": "SYNTHETIC: invented numbers, original figure; not a publication sample.",
+  "provenance": {
+    "source": "results/case_studies/structured_data_synthetic/case.tex (tikzpicture block, verbatim)",
+    "source_sha256": "a0be15631e5a65b26bd4f8601538eca21fa62aac04b1ae8c0df3eba1e833435c",
+    "original_csv_sha256": "ed537d7c0a12a72dcfd2322c35de68300979bff9ab91abeda3a1bd9540c3b8ec",
+    "modified_csv_sha256": "9b9ee7156c7512aec0ceb0cc9acddca1dc23c8e2dc96d2676cfe3d32817145d5",
+    "SYNTHETIC": true
+  },
+  "reporting_policy": "Report every criterion separately per model/case; no aggregate 'benchmark accuracy' is defined for the pilot. Pilot = 3 cases: no statistical claim can be made from it."
+}

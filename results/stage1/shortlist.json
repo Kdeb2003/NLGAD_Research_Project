@@ -1,0 +1,40 @@
+{
+ "note": "shortlist = the figures in docs/phase6c_verification.json (assistant-read, not researcher-verified)",
+ "figures": [
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:10",
+   "tier": "A external assets",
+   "evidence": "R"
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:5",
+   "tier": "B definitions/context",
+   "evidence": "R"
+  },
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:6",
+   "tier": "B definitions/context",
+   "evidence": "R"
+  },
+  {
+   "figure_id": "arXiv-2611.11199v1:new-proof.tex:1",
+   "tier": "C self-contained control",
+   "evidence": "R"
+  },
+  {
+   "figure_id": "arXiv-2611.11199v1:new-proof.tex:2",
+   "tier": "C self-contained control",
+   "evidence": "R"
+  }
+ ],
+ "papers": [
+  {
+   "arxiv_id": "2602.22335",
+   "version": "2"
+  },
+  {
+   "arxiv_id": "2611.11199",
+   "version": "1"
+  }
+ ]
+}

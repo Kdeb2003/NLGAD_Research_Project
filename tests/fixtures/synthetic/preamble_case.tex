@@ -1,0 +1,24 @@
+% SYNTHETIC FIXTURE - hand-written for tests, not arXiv data. Not meant to be compiled.
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{pgfplotstable}
+\usepackage{csvsimple}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\graphicspath{{figs/}}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw, rounded corners}}
+\definecolor{utnblue}{RGB}{0,90,160}
+\newcommand{\figdir}{figs}
+\newcommand{\vect}[1]{\mathbf{#1}}
+\def\myscale{0.8}
+\input{macros}
+\usepackage{mystyle}
+\begin{document}
+\begin{tikzpicture}[scale=\myscale]
+  \node[box, fill=utnblue] {$\vect{x}$};
+  \node {\includegraphics{\figdir/logo}};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,96 @@
+{
+  "case_id": "clima",
+  "inputs_root": "inputs/",
+  "inputs": [
+    {
+      "path": "figures/clima/contour.tex",
+      "bytes": 141,
+      "sha256": "ff7a8854b0ed341caa303400c6cb3f9537509f934dcf4c4d172fb7ceaa80b026",
+      "format": "tex",
+      "role": "reusable_tikz_component",
+      "description": "PGFPlots 3D surface sub-figure of a loss function. Reusable source: \\input it; do not regenerate.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/clima/contour.tex"
+    },
+    {
+      "path": "figures/clima/barchart.tex",
+      "bytes": 723,
+      "sha256": "6dedd8dfcc74b2290a39dd948cb14efdce37d07c554ab2e9bda11c5e83d611ba",
+      "format": "tex",
+      "role": "reusable_tikz_component",
+      "description": "PGFPlots grouped bar chart (BLEU of three models on three datasets). Reusable source: \\input it.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/clima/barchart.tex"
+    },
+    {
+      "path": "figures/clima/mlp.tex",
+      "bytes": 1476,
+      "sha256": "0c244e8b00140c5230b6f199b74746e7213829aa9675e5cab1ad3f713fb80c39",
+      "format": "tex",
+      "role": "reusable_tikz_component",
+      "description": "TikZ multi-layer perceptron sub-figure (defines \\layersep, node styles). Reusable source: \\input it.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/clima/mlp.tex"
+    },
+    {
+      "path": "figures/island.pdf",
+      "bytes": 4673,
+      "sha256": "6d8e8a3df742014827ad9e7ab17a65c986fecc784b42d545bb6780b013ec4104",
+      "format": "pdf",
+      "role": "visual_asset",
+      "description": "Vector PDF icon (island), 46.9 x 35.3 pt, for the CLiMA title.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/island.pdf"
+    },
+    {
+      "path": "figures/llama.pdf",
+      "bytes": 4085,
+      "sha256": "40f644276ff3555081c384e174785c0a1d8b9104460cd5ce18c36579f403dc4c",
+      "format": "pdf",
+      "role": "visual_asset",
+      "description": "Vector PDF icon (llama), 38.5 x 38.0 pt, for the LLaMA component.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/llama.pdf"
+    },
+    {
+      "path": "figures/clip.pdf",
+      "bytes": 3442,
+      "sha256": "f2176140ccc8f32c64af34d50439d4f3a0c36f8fc4ac983981f973d366898c44",
+      "format": "pdf",
+      "role": "visual_asset",
+      "description": "Vector PDF icon (film strip), 37.5 x 30.0 pt, for the CLIP component.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:figures/clip.pdf"
+    },
+    {
+      "path": "styles/automatikz.sty",
+      "bytes": 4542,
+      "sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+      "format": "sty",
+      "role": "definitions",
+      "description": "LaTeX package of the paper: defines \\clima, \\llama, \\clip, \\bleu, \\tikzname... and colours examplebg, exampletitle; loads the fonts.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "arXiv-2310.00367v2.tar.gz:styles/automatikz.sty"
+    },
+    {
+      "path": "left_text.txt",
+      "bytes": 525,
+      "sha256": "73be345979b952f5f589f64b26e76244c519632221c270f64ec608875782b1d9",
+      "format": "txt",
+      "role": "typeset_text",
+      "permitted": true,
+      "model_generated": false,
+      "read_by_tex": false,
+      "description": "The three example captions shown in the left column, separated by blank lines (plain text; LaTeX macros resolved).",
+      "source": "text of the three caption nodes in figures/clima.tex, macros resolved by hand and asserted equal after normalisation"
+    }
+  ],
+  "note": "Paths are relative to the compile directory. Only these files may be read."
+}

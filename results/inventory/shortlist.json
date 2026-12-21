@@ -1,0 +1,126 @@
+[
+  {
+    "figure_id": "arXiv-2006.03018v3:tex/src/figure-branching.tex:0",
+    "score": 15,
+    "categories": [
+      "definitions",
+      "visual"
+    ],
+    "feasibility_static": "A",
+    "chars": 5269,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0",
+    "score": 10,
+    "categories": [
+      "data",
+      "definitions"
+    ],
+    "feasibility_static": "A",
+    "chars": 8523,
+    "evidence": "C"
+  },
+  {
+    "figure_id": "arXiv-2310.00367v2:figures/clima.tex:0",
+    "score": 9,
+    "categories": [
+      "definitions",
+      "visual"
+    ],
+    "feasibility_static": "A",
+    "chars": 2279,
+    "evidence": "C"
+  },
+  {
+    "figure_id": "arXiv-2405.15306v3:graphics/architecture.tex:1",
+    "score": 8,
+    "categories": [
+      "visual"
+    ],
+    "feasibility_static": "A",
+    "chars": 1850,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0",
+    "score": 5,
+    "categories": [
+      "inline_data"
+    ],
+    "feasibility_static": "none",
+    "chars": 955,
+    "evidence": "heuristic"
+  },
+  {
+    "figure_id": "arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0",
+    "score": 3,
+    "categories": [
+      "definitions",
+      "visual"
+    ],
+    "feasibility_static": "C",
+    "chars": 5543,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 6709,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2006.03018v3:tex/src/figure-file-architecture.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 7223,
+    "evidence": "heuristic"
+  },
+  {
+    "figure_id": "arXiv-2310.00367v2:figures/clima/mlp.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 1454,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2405.15306v3:graphics/architecture.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 3771,
+    "evidence": "R"
+  },
+  {
+    "figure_id": "arXiv-2405.15306v3:graphics/examples/evaluation/human/1/human.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 702,
+    "evidence": "heuristic"
+  },
+  {
+    "figure_id": "arXiv-2405.15306v3:graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex:0",
+    "score": 1,
+    "categories": [
+      "definitions"
+    ],
+    "feasibility_static": "none",
+    "chars": 505,
+    "evidence": "heuristic"
+  }
+]

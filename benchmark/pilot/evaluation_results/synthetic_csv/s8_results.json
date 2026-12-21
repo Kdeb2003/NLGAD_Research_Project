@@ -1,0 +1,101 @@
+{
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "protocol_path": "benchmark/pilot/protocols/synthetic_csv_S8_protocol_v1.md",
+  "protocol_sha256": "7ba0f7748b80d2fe10c5ca4805b868251622e0d484d59c0bacba75f69906dc0f",
+  "calibration_script_sha256": "2e51bb9b2225622fd070c6020589f5e1239c15ec37e9c9b443129fd748b3f045",
+  "hashes_file_agrees": true,
+  "evaluator_sha256": "697fac8e2775f56f1f906d6e3eb23c53ab20fcf5a742766d22689ca833cc8036",
+  "evaluator_freeze_record": "benchmark/pilot/evaluator_validation/S8_EVALUATOR_HASHES.json",
+  "evaluator_freeze_record_sha256": "2de50abeafbee520cd58ea88ee04bc9e8ca2e82900d81981335656f5783fc883",
+  "anonymous": true,
+  "no_aggregate_score": true,
+  "candidates": {
+    "A": {
+      "S8": "PASS",
+      "subcriteria": {
+        "S8.1": {
+          "verdict": "PASS",
+          "reason": "x label 'Sample' and y label 'Value' found"
+        },
+        "S8.2": {
+          "verdict": "PASS",
+          "reason": "all four frame edges within tau of x=0, x=7, y=100, y=0"
+        },
+        "S8.3": {
+          "verdict": "PASS",
+          "reason": "tick labels and tick-mark positions match the expected sets"
+        },
+        "S8.4": {
+          "verdict": "PASS",
+          "reason": "frame matches H_A (reference reading); configured class CONSISTENT_A"
+        },
+        "S8.5": {
+          "verdict": "PASS",
+          "reason": "no inked sample on any of the 5 segments"
+        },
+        "S8.6": {
+          "verdict": "PASS",
+          "reason": "6 red components, none has a hole"
+        },
+        "S8.7": {
+          "verdict": "PASS",
+          "reason": "every point has exactly one matching label above it"
+        }
+      },
+      "result_file": "benchmark/pilot/evaluation_results/synthetic_csv/s8_candidate_A.json"
+    },
+    "B": {
+      "S8": "PASS",
+      "subcriteria": {
+        "S8.1": {
+          "verdict": "PASS",
+          "reason": "x label 'Sample' and y label 'Value' found"
+        },
+        "S8.2": {
+          "verdict": "PASS",
+          "reason": "all four frame edges within tau of x=0, x=7, y=100, y=0"
+        },
+        "S8.3": {
+          "verdict": "PASS",
+          "reason": "tick labels and tick-mark positions match the expected sets"
+        },
+        "S8.4": {
+          "verdict": "PASS",
+          "reason": "frame matches H_A (reference reading); configured class CONSISTENT_A"
+        },
+        "S8.5": {
+          "verdict": "PASS",
+          "reason": "no inked sample on any of the 5 segments"
+        },
+        "S8.6": {
+          "verdict": "PASS",
+          "reason": "6 red components, none has a hole"
+        },
+        "S8.7": {
+          "verdict": "PASS",
+          "reason": "every point has exactly one matching label above it"
+        }
+      },
+      "result_file": "benchmark/pilot/evaluation_results/synthetic_csv/s8_candidate_B.json"
+    }
+  },
+  "integrity_before": {
+    "evaluator_freeze_record_files_checked": 279,
+    "mismatches": {},
+    "ok": true
+  },
+  "integrity_after": {
+    "evaluator_freeze_record_files_checked": 279,
+    "mismatches": {},
+    "ok": true
+  },
+  "candidate_artifacts_unchanged": true,
+  "candidate_artifact_sha256": {
+    "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_A.png": "b1385c28867eb9a2ec6affa8f7b54419074676266ff16c3475831b570d2944ec",
+    "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_A.pdf": "2ae3452cecb7249446899a9f8fc233c6176a377f53f5d447a573d8c8ab94d170",
+    "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_A/figure.tex": "b92e89a0c0c276a77625d824e7ce2b638e25f5a48377e2c059ab377baa1dc39e",
+    "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_B.png": "d12dbb9aef2cfe52320cce00e680f4befcec20e09e3693df1b572944e2825c83",
+    "benchmark/pilot/evaluation/synthetic_csv/candidates/candidate_B.pdf": "29cf8e2dd024ce2deddedec667e794b7f3760bfb11362e42054f8f0a681b80fb",
+    "benchmark/pilot/evaluation_private/synthetic_csv/evidence/candidate_B/figure.tex": "549ddd0c517fe3f27d17ee31b3cd6c1ee5099f7b6dd0c6c9e07d019781680670"
+  }
+}

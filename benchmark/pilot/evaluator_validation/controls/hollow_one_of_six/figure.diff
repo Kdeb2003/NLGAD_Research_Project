@@ -1,0 +1,11 @@
+--- reference/figure.tex
++++ controls/hollow_one_of_six/figure.tex
+@@ -3,6 +3,7 @@
+       xtick={1,...,6}, ytick={0,20,...,100}, xlabel={Sample}, ylabel={Value},
+       only marks, mark=*, mark options={fill=red, draw=red}, mark size=2.5pt,
+       nodes near coords, every node near coord/.append style={font=\footnotesize, black}]
+-    \addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};
++    \addplot[red, unbounded coords=discard, restrict expr to domain={\coordindex}{0:4}] table[col sep=comma, x=x, y=y] {data/values.csv};
++    \addplot[red, unbounded coords=discard, mark options={fill=white, draw=red}, restrict expr to domain={\coordindex}{5:5}] table[col sep=comma, x=x, y=y] {data/values.csv};
+   \end{axis}
+ \end{tikzpicture}

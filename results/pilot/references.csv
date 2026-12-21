@@ -1,0 +1,392 @@
+archive_id,figure_id,source_path,env,figure_status,line,command,category,kind,external,target,status,resolved,note
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,figures/clima.tex,tikzpicture,ok,53,includegraphics,visual,path,True,island.pdf,found,figures/island.pdf,
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,figures/clima.tex,tikzpicture,ok,55,includegraphics,visual,path,True,llama.pdf,found,figures/llama.pdf,
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,figures/clima.tex,tikzpicture,ok,59,includegraphics,visual,path,True,clip.pdf,found,figures/clip.pdf,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,248,includegraphics,visual,path,True,examples/input1_png.png,found,graphics/examples/input1_png.png,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,255,includegraphics,visual,path,True,examples/input2_pdf.pdf,found,graphics/examples/input2_pdf.pdf,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,261,includegraphics,visual,path,True,examples/input3_png.png,found,graphics/examples/input3_png.png,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,270,includegraphics,visual,path,True,examples/output1_pdf.pdf,found,graphics/examples/output1_pdf.pdf,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,273,includegraphics,visual,path,True,examples/output2_pdf.pdf,found,graphics/examples/output2_pdf.pdf,
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,graphics/architecture.tex,tikzpicture,ok,276,includegraphics,visual,path,True,examples/output3_pdf.pdf,found,graphics/examples/output3_pdf.pdf,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,39,addplot table,data,inline_data,False,"-2      0\\
+-2.5    0\\
+-3      0\\
+-3.5    0\\
+-4      0\\
+-4.5    0\\
+-5      0\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,49,addplot table,data,inline_data,False,"-2      1\\
+-2.5    1\\
+-3      1\\
+-3.5    1\\
+-4      1\\
+-4.5    1\\
+-5      1\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,59,addplot table,data,inline_data,False,"-2      2\\
+-2.5    2\\
+-3      2\\
+-3.5    2\\
+-4      2\\
+-4.5    2\\
+-5      2\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,69,addplot table,data,inline_data,False,"-2      3\\
+-2.5    3\\
+-3      3\\
+-3.5    3\\
+-4      3\\
+-4.5    3\\
+-5      3\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,79,addplot table,data,inline_data,False,"-2      4\\
+-2.5    4\\
+-3      4\\
+-3.5    4\\
+-4      4\\
+-4.5    4\\
+-5      4\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,89,addplot table,data,inline_data,False,"-2      5\\
+-2.5    5\\
+-3      5\\
+-3.5    5\\
+-4      5\\
+-4.5    5\\
+-5      5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,99,addplot table,data,inline_data,False,"-2      -1\\
+-2.5    -1\\
+-3      -1\\
+-3.5    -1\\
+-4      -1\\
+-4.5    -1\\
+-5      -1\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,109,addplot table,data,inline_data,False,"-2      -2\\
+-2.5    -2\\
+-3      -2\\
+-3.5    -2\\
+-4      -2\\
+-4.5    -2\\
+-5      -2\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,119,addplot table,data,inline_data,False,"-2      -3\\
+-2.5    -3\\
+-3      -3\\
+-3.5    -3\\
+-4      -3\\
+-4.5    -3\\
+-5      -3\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,129,addplot table,data,inline_data,False,"-2      -4\\
+-2.5    -4\\
+-3      -4\\
+-3.5    -4\\
+-4      -4\\
+-4.5    -4\\
+-5      -4\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,139,addplot table,data,inline_data,False,"-2      -5\\
+-2.5    -5\\
+-3      -5\\
+-3.5    -5\\
+-4      -5\\
+-4.5    -5\\
+-5      -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,149,addplot table,data,inline_data,False,"-2      0.25\\
+-2.5    0.25\\
+-3      0.25\\
+-3.5    0.25\\
+-4      0.25\\
+-4.5    0.25\\
+-5      0.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,159,addplot table,data,inline_data,False,"-2      1.25\\
+-2.5    1.25\\
+-3      1.25\\
+-3.5    1.25\\
+-4      1.25\\
+-4.5    1.25\\
+-5      1.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,169,addplot table,data,inline_data,False,"-2      2.25\\
+-2.5    2.25\\
+-3      2.25\\
+-3.5    2.25\\
+-4      2.25\\
+-4.5    2.25\\
+-5      2.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,179,addplot table,data,inline_data,False,"-2      3.25\\
+-2.5    3.25\\
+-3      3.25\\
+-3.5    3.25\\
+-4      3.25\\
+-4.5    3.25\\
+-5      3.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,189,addplot table,data,inline_data,False,"-2      4.25\\
+-2.5    4.25\\
+-3      4.25\\
+-3.5    4.25\\
+-4      4.25\\
+-4.5    4.25\\
+-5      4.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,199,addplot table,data,inline_data,False,"-2      5.25\\
+-2.5    5.25\\
+-3      5.25\\
+-3.5    5.25\\
+-4      5.25\\
+-4.5    5.25\\
+-5      5.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,209,addplot table,data,inline_data,False,"-2      -0.25\\
+-2.5    -0.25\\
+-3      -0.25\\
+-3.5    -0.25\\
+-4      -0.25\\
+-4.5    -0.25\\
+-5      -0.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,219,addplot table,data,inline_data,False,"-2      -1.25\\
+-2.5    -1.25\\
+-3      -1.25\\
+-3.5    -1.25\\
+-4      -1.25\\
+-4.5    -1.25\\
+-5      -1.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,229,addplot table,data,inline_data,False,"-2      -2.25\\
+-2.5    -2.25\\
+-3      -2.25\\
+-3.5    -2.25\\
+-4      -2.25\\
+-4.5    -2.25\\
+-5      -2.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,239,addplot table,data,inline_data,False,"-2      -3.25\\
+-2.5    -3.25\\
+-3      -3.25\\
+-3.5    -3.25\\
+-4      -3.25\\
+-4.5    -3.25\\
+-5      -3.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,249,addplot table,data,inline_data,False,"-2      -4.25\\
+-2.5    -4.25\\
+-3      -4.25\\
+-3.5    -4.25\\
+-4      -4.25\\
+-4.5    -4.25\\
+-5      -4.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,259,addplot table,data,inline_data,False,"-2      -5.25\\
+-2.5    -5.25\\
+-3      -5.25\\
+-3.5    -5.25\\
+-4      -5.25\\
+-4.5    -5.25\\
+-5      -5.25\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,269,addplot table,data,inline_data,False,"0       0\\
+0       1\\
+0       2\\
+0       3\\
+0       4\\
+0       5\\
+0       -1\\
+0       -2\\
+0       -3\\
+0       -4\\
+0       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,283,addplot table,data,inline_data,False,"0.5     0\\
+0.5     1\\
+0.5     2\\
+0.5     3\\
+0.5     4\\
+0.5     5\\
+0.5     -1\\
+0.5     -2\\
+0.5     -3\\
+0.5     -4\\
+0.5     -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,297,addplot table,data,inline_data,False,"1       0\\
+1       1\\
+1       2\\
+1       3\\
+1       4\\
+1       5\\
+1       -1\\
+1       -2\\
+1       -3\\
+1       -4\\
+1       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,311,addplot table,data,inline_data,False,"1.5     0\\
+1.5     1\\
+1.5     2\\
+1.5     3\\
+1.5     4\\
+1.5     5\\
+1.5     -1\\
+1.5     -2\\
+1.5     -3\\
+1.5     -4\\
+1.5     -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,325,addplot table,data,inline_data,False,"2       0\\
+2       1\\
+2       2\\
+2       3\\
+2       4\\
+2       5\\
+2       -1\\
+2       -2\\
+2       -3\\
+2       -4\\
+2       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,339,addplot table,data,inline_data,False,"2.5     0\\
+2.5     1\\
+2.5     2\\
+2.5     3\\
+2.5     4\\
+2.5     5\\
+2.5     -1\\
+2.5     -2\\
+2.5     -3\\
+2.5     -4\\
+2.5     -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,353,addplot table,data,inline_data,False,"3       0\\
+3       1\\
+3       2\\
+3       3\\
+3       4\\
+3       5\\
+3       -1\\
+3       -2\\
+3       -3\\
+3       -4\\
+3       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,367,addplot table,data,inline_data,False,"3.5     0\\
+3.5     1\\
+3.5     2\\
+3.5     3\\
+3.5     4\\
+3.5     5\\
+3.5     -1\\
+3.5     -2\\
+3.5     -3\\
+3.5     -4\\
+3.5     -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,381,addplot table,data,inline_data,False,"4       0\\
+4       1\\
+4       2\\
+4       3\\
+4       4\\
+4       5\\
+4       -1\\
+4       -2\\
+4       -3\\
+4       -4\\
+4       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,395,addplot table,data,inline_data,False,"4.5     0\\
+4.5     1\\
+4.5     2\\
+4.5     3\\
+4.5     4\\
+4.5     5\\
+4.5     -1\\
+4.5     -2\\
+4.5     -3\\
+4.5     -4\\
+4.5     -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex,tikzpicture,ok,409,addplot table,data,inline_data,False,"5       0\\
+5       1\\
+5       2\\
+5       3\\
+5       4\\
+5       5\\
+5       -1\\
+5       -2\\
+5       -3\\
+5       -4\\
+5       -5\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,graphics/examples/qualitative/loss/llama-e2e/1_tex.tex,tikzpicture,ok,24,addplot table,data,inline_data,False,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,graphics/examples/qualitative/loss/llama-e2e/1_tex.tex,tikzpicture,ok,48,addplot table,data,inline_data,False,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,graphics/examples/qualitative/loss/llama-e2e/1_tex.tex,tikzpicture,ok,72,addplot table,data,inline_data,False,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex,tikzpicture,ok,28,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.902\\
+0.200 0.890\\
+0.300 0.892\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex,tikzpicture,ok,44,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.903\\
+0.200 0.895\\
+0.300 0.896\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex,tikzpicture,ok,60,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.904\\
+0.200 0.901\\
+0.300 0.903\\
+0.400 0.903\\
+0.500 0.908\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/gpt-4o.tex:0,graphics/examples/evaluation/image/2/gpt-4o.tex,tikzpicture,ok,27,addplot table,data,inline_data,False,"p     MSE    error
+        0.1   0.05   0.005
+        0.2   0.10   0.010
+        0.3   0.15   0.015
+        0.4   0.20   0.020
+        0.5   0.25   0.025
+        0.6   0.30   0.030
+        0.7   0.35   0.035
+        0.8   0.40   0.040
+        0.9   0.45   0.045
+        1.0   0.50   0.050",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/gpt-4o_tex.tex:0,graphics/examples/evaluation/image/2/gpt-4o_tex.tex,tikzpicture,ok,27,addplot table,data,inline_data,False,"p     MSE    error
+        0.1   0.05   0.005
+        0.2   0.10   0.010
+        0.3   0.15   0.015
+        0.4   0.20   0.020
+        0.5   0.25   0.025
+        0.6   0.30   0.030
+        0.7   0.35   0.035
+        0.8   0.40   0.040
+        0.9   0.45   0.045
+        1.0   0.50   0.050",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex,tikzpicture,ok,28,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.902\\
+0.200 0.890\\
+0.300 0.892\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex,tikzpicture,ok,44,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.903\\
+0.200 0.895\\
+0.300 0.896\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,,
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex,tikzpicture,ok,60,addplot table,data,inline_data,False,"0.000 0.95\\
+0.100 0.904\\
+0.200 0.901\\
+0.300 0.903\\
+0.400 0.903\\
+0.500 0.908\\",inline_data,,

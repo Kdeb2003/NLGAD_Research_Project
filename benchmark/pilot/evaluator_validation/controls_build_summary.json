@@ -1,0 +1,341 @@
+{
+  "spec_sha256": "f94c8eaf0516e57114a0bdb9845e0974f606a8a77bf812f0856777d7ac567027",
+  "controls": [
+    {
+      "id": "ref_recompile",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "0b19766dcb438850a96e873a6060e7aad455b73200e3c7be28d86f19d16f4352",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "line_solid_blue",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "0a7bac0c662b4c334343267423b573896a8e99a910054d943daed3ca5c04897d",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "line_solid_red",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "8f8d40c2992a284b0f887b1122f0e20fc72023bdea5442d8e4df2663de7ce157",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "line_dashed_blue",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "b65a54e8243c9d26d3e24bff43dbcb6aa3a7c47da53a2de4f42d60f09f41bf41",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "hollow_open_all",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "e3e3902800f133c158c22be29cbddd945c1c10fbb5eb676d629b3a4e184223ab",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "hollow_fill_white_all",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "e3e3902800f133c158c22be29cbddd945c1c10fbb5eb676d629b3a4e184223ab",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "hollow_one_of_six",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "f8dad070b8912635f7e8d619824652ea530e03640488ef3fc111202899b211ac",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "xrange_wrong",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "817ee0f68f2e13d5c472bf79ac20be8a9879f54a71b919fc43f20dbc2532f3b7",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "yrange_wrong",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "80425edfab858e25bf36d06904223ae4f502418553f0e5096acdd534bea8961b",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "xticks_missing",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "4e36f5faad674d7efa0f3dfb2f7cf063c0525329d3c8a8b355e2dd39d17d3d4b",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "yticks_extra",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "58223c6722c606e8ddc36a2e209dda39f144df2d10460dd21b689a264e44c243",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "xlabel_wrong",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "9d401fa345e5cfa43925c75c7f39345265a61180f3541d2f6be5a946233bc090",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "ylabel_missing",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "63e202b352b17f390ecdd3fa74373476124939c3c33975cf7e5a468ba0bbf1b1",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "label_below_all",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "dd71f7c6d0a44bfe546cbd0f9e566ce1eab78d0c02e048ad4c24be6e4734e81c",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "label_missing_one",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "b707021d4a19cd625b9d077ead59e51b5b727dc67ae9736d12aa779657b94704",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "scale_only_axis",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "fb55c767301b0b44e2c93b3ad28019fbbd1ac814d2cb2f5c566766afefc2b619",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "resized_plot",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "c1387485bb97b521773d3a76955f49b0ebe7d1887ef1b098f3e1dcff42b27813",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "no_tick_marks",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "0b742e6e4d7263068ccb030cb2bf9ad07c28a94169ccca65175ca2d70d945619",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "contradictory_config",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "0b19766dcb438850a96e873a6060e7aad455b73200e3c7be28d86f19d16f4352",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "ylabel_rotated_down",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "dda905242b8c374648333a0203d63ceccb3bdc9bc1390699c6e08e827e3f7d5e",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "extra_xlabel_candidate",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "c995cda6abd3ae2d1e8de6b343b039107a8530a1a3da32ebb4deb3561370cca2",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "duplicate_value_label",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "3a82b7cfcb64ae3577a456b856ac859a9990cfef310ac645dfea930fdf188749",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "extra_red_object",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "9c19ddb69188eec1d197ee966b6e808c54ec1eae75976689ff067622ddb9e421",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    },
+    {
+      "id": "blue_markers",
+      "compiled": true,
+      "passes": 1,
+      "png_sha256": "7d34989723522e419d4e3d43a1c9418b9f45538eb26c3d7072553345960489bf",
+      "first_error": null,
+      "log_counts": {
+        "error_lines(^!)": 0,
+        "warning_lines": 0,
+        "overfull_hbox": 0,
+        "file_not_found": 0,
+        "note": "simple text counts of the log, not an assessment of correctness"
+      }
+    }
+  ]
+}

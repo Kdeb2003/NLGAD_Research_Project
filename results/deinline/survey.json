@@ -1,0 +1,33 @@
+{
+ "phase6a_archives (4 TikZ-ML papers + Maneage)": {
+  "distinct_figures": 176,
+  "with_axis": 24,
+  "inline_coordinates": 10,
+  "inline_table": 4,
+  "inline_data_any": 14,
+  "prose_node": 3,
+  "tabular_in_node": 0,
+  "local_definitions": 56
+ },
+ "stage1 (random strata, 20 archives)": {
+  "distinct_figures": 187,
+  "with_axis": 0,
+  "inline_coordinates": 0,
+  "inline_table": 0,
+  "inline_data_any": 0,
+  "prose_node": 0,
+  "tabular_in_node": 0,
+  "local_definitions": 6
+ },
+ "stage1b (known-TikZ pool, 20 archives)": {
+  "distinct_figures": 176,
+  "with_axis": 25,
+  "inline_coordinates": 23,
+  "inline_table": 0,
+  "inline_data_any": 23,
+  "prose_node": 0,
+  "tabular_in_node": 0,
+  "local_definitions": 36
+ },
+ "_note": "heuristic counts of distinct TikZ environments (including those inside macros/math/examples); no implementation, no compilation; groups overlap in no archive"
+}

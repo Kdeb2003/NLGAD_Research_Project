@@ -1,0 +1,328 @@
+{
+ "note": "heuristic measurements on 5 local archives; no accuracy claim beyond these archives",
+ "I1_author_vs_example": {
+  "arXiv-2006.03018v3": {
+   "figures": 5,
+   "main_documents_not_in_examples": [
+    "paper.tex",
+    "tex/src/paper-long.tex",
+    "tex/src/supplement.tex"
+   ],
+   "A_in_examples_path": 0,
+   "B_complete_document_file": 0,
+   "C_reachable_from_main": 5,
+   "author_candidates_C_and_not_A_and_not_B": 5,
+   "author_candidate_files": [
+    "tex/src/figure-branching.tex",
+    "tex/src/figure-data-lineage.tex",
+    "tex/src/figure-file-architecture.tex",
+    "tex/src/figure-project-outline.tex",
+    "tex/src/figure-tools-per-year.tex"
+   ]
+  },
+  "arXiv-2310.00367v2": {
+   "figures": 22,
+   "main_documents_not_in_examples": [
+    "automatikz.tex"
+   ],
+   "A_in_examples_path": 18,
+   "B_complete_document_file": 2,
+   "C_reachable_from_main": 11,
+   "author_candidates_C_and_not_A_and_not_B": 3,
+   "author_candidate_files": [
+    "figures/clima.tex",
+    "figures/clima/barchart.tex",
+    "figures/clima/contour.tex"
+   ]
+  },
+  "arXiv-2405.15306v3": {
+   "figures": 176,
+   "main_documents_not_in_examples": [
+    "detikzify.tex"
+   ],
+   "A_in_examples_path": 174,
+   "B_complete_document_file": 174,
+   "C_reachable_from_main": 69,
+   "author_candidates_C_and_not_A_and_not_B": 2,
+   "author_candidate_files": [
+    "graphics/architecture.tex"
+   ]
+  },
+  "arXiv-2503.11509v3": {
+   "figures": 104,
+   "main_documents_not_in_examples": [
+    "tikzero.tex"
+   ],
+   "A_in_examples_path": 102,
+   "B_complete_document_file": 102,
+   "C_reachable_from_main": 50,
+   "author_candidates_C_and_not_A_and_not_B": 1,
+   "author_candidate_files": [
+    "graphics/architecture.tex"
+   ]
+  },
+  "arXiv-2603.03072v3": {
+   "figures": 0,
+   "main_documents_not_in_examples": [
+    "iclr2026_conference.tex"
+   ],
+   "A_in_examples_path": 0,
+   "B_complete_document_file": 0,
+   "C_reachable_from_main": 0,
+   "author_candidates_C_and_not_A_and_not_B": 0,
+   "author_candidate_files": []
+  }
+ },
+ "I2_wrapper_macros_token_scan": {
+  "ground_truth_files_opened_by_TeX": [
+   "camera.pdf",
+   "fire.pdf",
+   "ice.pdf",
+   "input1_png.png",
+   "input2_pdf.pdf",
+   "input3_png.png",
+   "link.pdf",
+   "llama.pdf",
+   "output1_pdf.pdf",
+   "output1_tex.tex",
+   "output2_pdf.pdf",
+   "output2_tex.tex",
+   "output3_pdf.pdf",
+   "output3_tex.tex",
+   "pencil.pdf",
+   "picture.pdf"
+  ],
+  "n_ground_truth": 16,
+  "token_scan_whole_file_found": [
+   "camera.pdf",
+   "fire.pdf",
+   "ice.pdf",
+   "input1_png.png",
+   "input2_pdf.pdf",
+   "input3_png.png",
+   "link.pdf",
+   "llama.pdf",
+   "output1_pdf.pdf",
+   "output1_tex.tex",
+   "output2_pdf.pdf",
+   "output2_tex.tex",
+   "output3_pdf.pdf",
+   "output3_tex.tex",
+   "pencil.pdf",
+   "picture.pdf"
+  ],
+  "token_scan_exist_in_archive": [
+   "camera.pdf",
+   "fire.pdf",
+   "ice.pdf",
+   "input1_png.png",
+   "input2_pdf.pdf",
+   "input3_png.png",
+   "link.pdf",
+   "llama.pdf",
+   "output1_pdf.pdf",
+   "output1_tex.tex",
+   "output2_pdf.pdf",
+   "output2_tex.tex",
+   "output3_pdf.pdf",
+   "output3_tex.tex",
+   "pencil.pdf",
+   "picture.pdf"
+  ],
+  "recall_vs_ground_truth": "16/16",
+  "missed": [],
+  "extra_not_opened": [],
+  "detector_figdeps_phase6a_found": 6,
+  "all_archives_token_counts": {
+   "arXiv-2006.03018v3": {
+    "tokens": 151,
+    "tokens_without_file_in_archive": 65
+   },
+   "arXiv-2310.00367v2": {
+    "tokens": 17,
+    "tokens_without_file_in_archive": 0
+   },
+   "arXiv-2405.15306v3": {
+    "tokens": 53,
+    "tokens_without_file_in_archive": 0
+   },
+   "arXiv-2503.11509v3": {
+    "tokens": 12,
+    "tokens_without_file_in_archive": 1
+   },
+   "arXiv-2603.03072v3": {
+    "tokens": 155,
+    "tokens_without_file_in_archive": 0
+   }
+  }
+ },
+ "I3_preamble_context": {
+  "arXiv-2006.03018v3": [
+   {
+    "main": "paper.tex",
+    "preamble_chars": 2570,
+    "preamble_inputs": [
+     "tex/build/macros/project.tex",
+     "tex/src/preamble-maneage.tex",
+     "tex/src/preamble-project.tex"
+    ],
+    "local_sty_packages": [],
+    "needs_shell_escape_constructs": [],
+    "tikz_libraries_in_preamble": 0
+   },
+   {
+    "main": "tex/src/paper-long.tex",
+    "preamble_chars": 1608,
+    "preamble_inputs": [
+     "tex/src/preamble-style.tex",
+     "tex/build/macros/project.tex",
+     "tex/src/preamble-pgfplots.tex",
+     "tex/src/preamble-biblatex.tex"
+    ],
+    "local_sty_packages": [],
+    "needs_shell_escape_constructs": [
+     "\\tikzexternalize",
+     "usetikzlibrary{external}"
+    ],
+    "tikz_libraries_in_preamble": 0
+   },
+   {
+    "main": "tex/src/supplement.tex",
+    "preamble_chars": 2417,
+    "preamble_inputs": [
+     "tex/build/macros/project.tex",
+     "tex/src/preamble-maneage.tex",
+     "tex/src/preamble-project.tex"
+    ],
+    "local_sty_packages": [],
+    "needs_shell_escape_constructs": [],
+    "tikz_libraries_in_preamble": 0
+   }
+  ],
+  "arXiv-2310.00367v2": [
+   {
+    "main": "automatikz.tex",
+    "preamble_chars": 1894,
+    "preamble_inputs": [],
+    "local_sty_packages": [
+     "styles/iclr2024_conference",
+     "styles/automatikz"
+    ],
+    "needs_shell_escape_constructs": [
+     "minted"
+    ],
+    "tikz_libraries_in_preamble": 1
+   }
+  ],
+  "arXiv-2405.15306v3": [
+   {
+    "main": "detikzify.tex",
+    "preamble_chars": 1657,
+    "preamble_inputs": [],
+    "local_sty_packages": [
+     "styles/neurips_2024",
+     "styles/detikzify"
+    ],
+    "needs_shell_escape_constructs": [
+     "minted"
+    ],
+    "tikz_libraries_in_preamble": 1
+   }
+  ],
+  "arXiv-2503.11509v3": [
+   {
+    "main": "tikzero.tex",
+    "preamble_chars": 2099,
+    "preamble_inputs": [],
+    "local_sty_packages": [
+     "styles/iccv",
+     "styles/tikzero"
+    ],
+    "needs_shell_escape_constructs": [
+     "minted"
+    ],
+    "tikz_libraries_in_preamble": 1
+   }
+  ],
+  "arXiv-2603.03072v3": [
+   {
+    "main": "iclr2026_conference.tex",
+    "preamble_chars": 4158,
+    "preamble_inputs": [
+     "math_commands.tex"
+    ],
+    "local_sty_packages": [
+     "iclr2026_conference"
+    ],
+    "needs_shell_escape_constructs": [],
+    "tikz_libraries_in_preamble": 0
+   }
+  ]
+ },
+ "I4_typeset_by_content": {
+  "arXiv-2006.03018v3": {
+   "input_targets_by_content": {
+    "text/other": 16,
+    "definitions": 11,
+    "unresolved": 5
+   },
+   "examples": []
+  },
+  "arXiv-2310.00367v2": {
+   "input_targets_by_content": {
+    "text/other": 8,
+    "table": 2,
+    "figure_source": 4,
+    "unresolved": 3
+   },
+   "examples": [
+    "automatikz.tex -> sections/data.tex",
+    "automatikz.tex -> sections/appendix.tex"
+   ]
+  },
+  "arXiv-2405.15306v3": {
+   "input_targets_by_content": {
+    "text/other": 6,
+    "table": 4,
+    "equation": 1,
+    "figure_source": 1,
+    "definitions": 1
+   },
+   "examples": [
+    "detikzify.tex -> sections/data.tex",
+    "detikzify.tex -> sections/mcts.tex",
+    "detikzify.tex -> sections/experiments.tex",
+    "detikzify.tex -> sections/analysis.tex"
+   ]
+  },
+  "arXiv-2503.11509v3": {
+   "input_targets_by_content": {
+    "unresolved": 1,
+    "figure_source": 2,
+    "table": 5,
+    "text/other": 4,
+    "equation": 1
+   },
+   "examples": [
+    "tikzero.tex -> sections/introduction.tex",
+    "tikzero.tex -> sections/method.tex",
+    "tikzero.tex -> sections/data_model.tex",
+    "tikzero.tex -> sections/experiments.tex"
+   ]
+  },
+  "arXiv-2603.03072v3": {
+   "input_targets_by_content": {
+    "definitions": 1,
+    "text/other": 14,
+    "equation": 1,
+    "table": 15
+   },
+   "examples": [
+    "iclr2026_conference.tex -> structure/5_methodology.tex",
+    "structure/1_introduction.tex -> structure/tables/examples.tex",
+    "structure/3_caption_quality_analysis.tex -> structure/tables/caption_quality_analysis.tex",
+    "structure/4_dataset.tex -> structure/tables/dataset_alone.tex"
+   ]
+  }
+ }
+}

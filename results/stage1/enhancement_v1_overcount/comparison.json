@@ -1,0 +1,112 @@
+{
+ "archives_attempted": 20,
+ "retrieval_status": {
+  "ok": 20
+ },
+ "ingest_status": {
+  "ok": 20
+ },
+ "figures_all": {
+  "figures": 188,
+  "baseline_with_direct_file_dep": 1,
+  "enhanced_with_direct_or_context_file_dep": 18,
+  "added_by_enhancement": 17,
+  "with_inline_data": 0,
+  "with_same_file_definition": 13,
+  "baseline_category_figures": {
+   "visual": 1,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 14,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 4
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "figures_distinct": {
+  "figures": 187,
+  "baseline_with_direct_file_dep": 1,
+  "enhanced_with_direct_or_context_file_dep": 18,
+  "added_by_enhancement": 17,
+  "with_inline_data": 0,
+  "with_same_file_definition": 13,
+  "baseline_category_figures": {
+   "visual": 1,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 14,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 4
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "file_kind_occurrences": {
+  "author": 188
+ },
+ "file_kind_distinct": {
+  "author": 187
+ },
+ "author_only_distinct": {
+  "figures": 187,
+  "baseline_with_direct_file_dep": 1,
+  "enhanced_with_direct_or_context_file_dep": 18,
+  "added_by_enhancement": 17,
+  "with_inline_data": 0,
+  "with_same_file_definition": 13,
+  "baseline_category_figures": {
+   "visual": 1,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 14,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 4
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "author_only_all": {
+  "figures": 188,
+  "baseline_with_direct_file_dep": 1,
+  "enhanced_with_direct_or_context_file_dep": 18,
+  "added_by_enhancement": 17,
+  "with_inline_data": 0,
+  "with_same_file_definition": 13,
+  "baseline_category_figures": {
+   "visual": 1,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 14,
+   "data": 0,
+   "typeset": 0,
+   "tex_source": 4
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "context_dependency_counts": {
+  "definition_same_file/definitions": 20,
+  "file_level/tex_source": 11,
+  "file_level/visual": 395
+ },
+ "archives_with_any_tikz_env": 8,
+ "archives_with_author_figure_with_file_dep": 4,
+ "archives_with_author_figure_with_file_dep_baseline": 1,
+ "tiers": "direct = detector literal reference in the environment (heuristic); context = filename token elsewhere in the same file (possible); manual = only the figures in docs/phase6c_verification.json (assistant reading, not researcher-verified)"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "synthetic_csv",
+  "inputs_root": "inputs/",
+  "note": "SYNTHETIC data. Paths are relative to the compile directory.",
+  "inputs": [
+    {
+      "path": "data/values.csv",
+      "bytes": 34,
+      "sha256": "ed537d7c0a12a72dcfd2322c35de68300979bff9ab91abeda3a1bd9540c3b8ec",
+      "format": "csv (comma-separated, header x,y)",
+      "role": "structured_data",
+      "description": "SYNTHETIC invented numbers: x = 1..6, y = six integers in 0..100.",
+      "permitted": true,
+      "model_generated": false,
+      "source": "results/case_studies/structured_data_synthetic/data/original_values.csv"
+    }
+  ]
+}

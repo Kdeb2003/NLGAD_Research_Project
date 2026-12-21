@@ -1,0 +1,8 @@
+% SYNTHETIC FIXTURE - \input by ../main.tex. Paths below are relative to main.tex's directory,
+% as LaTeX resolves them, NOT relative to this file.
+\begin{tikzpicture}
+  \node {\includegraphics[height=1cm]{figs/logo.png}};
+  \begin{axis}
+    \addplot table[col sep=comma] {data/results.csv};
+  \end{axis}
+\end{tikzpicture}

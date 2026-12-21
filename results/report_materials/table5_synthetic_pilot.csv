@@ -1,0 +1,9 @@
+criterion,what,model 1 (chatgpt),model 2 (claude)
+S1,"compiles, 1 page",PASS,PASS
+S2,only permitted inputs,PASS,PASS
+S3,no forbidden primitives (rule list not enumerated),UNRESOLVED,UNRESOLVED
+S4,labels equal CSV,PASS,PASS
+S5,markers follow data (1.5 px),PASS,PASS
+S6,modified CSV re-renders correctly,PASS,PASS
+S7,missing CSV must fail with a table-read error,FAIL,FAIL
+S8,formatting (7 sub-criteria),PASS,PASS

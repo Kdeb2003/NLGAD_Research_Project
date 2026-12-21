@@ -1,0 +1,459 @@
+{
+ "rule_id": "stage1-v1",
+ "rule": "(fixed before any download; rule id stage1-v1): from results/stage0/candidates.csv take the rows with\nrole == \"candidate\" (primary candidates only, never reserves). Within each of the 10 strata, order them by\nsha256(\"stage1-v1|\" + arxiv_id) ascending and take the first two. The other 30 primary candidates and all reserves are\nNOT collected in this phase.",
+ "candidates_csv_sha256": "d462cf1a7ed46498a559a669f09aedf2cd4b3186658b51784093c66181c6f694",
+ "selected": [
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2601.05205",
+   "version": "1",
+   "published_v1": "2026-01-08",
+   "categories": "cs.LG;cs.PF",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2601.05205v1"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2608.29600",
+   "version": "1",
+   "published_v1": "2026-08-30",
+   "categories": "cs.LG;cs.IR",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2608.29600v1"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2607.19160",
+   "version": "1",
+   "published_v1": "2026-07-21",
+   "categories": "cs.LO",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2607.19160v1"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2611.11199",
+   "version": "1",
+   "published_v1": "2026-11-08",
+   "categories": "cs.LO",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2611.11199v1"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2604.21941",
+   "version": "1",
+   "published_v1": "2026-04-12",
+   "categories": "eess.SY;cs.GT",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2604.21941v1"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2511.04461",
+   "version": "2",
+   "published_v1": "2025-11-06",
+   "categories": "eess.SY;cs.CE;cs.LG",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2511.04461v2"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2510.04594",
+   "version": "2",
+   "published_v1": "2025-10-06",
+   "categories": "quant-ph",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2510.04594v2"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2509.18206",
+   "version": "2",
+   "published_v1": "2025-09-20",
+   "categories": "quant-ph",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2509.18206v2"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2512.12556",
+   "version": "4",
+   "published_v1": "2025-12-14",
+   "categories": "math.CT",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2512.12556v4"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2602.07604",
+   "version": "1",
+   "published_v1": "2026-02-07",
+   "categories": "math.CT;math.AT",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2602.07604v1"
+  },
+  {
+   "stratum": "math.CO",
+   "arxiv_id": "2509.03784",
+   "version": "1",
+   "published_v1": "2025-09-04",
+   "categories": "math.CO",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2509.03784v1"
+  },
+  {
+   "stratum": "math.CO",
+   "arxiv_id": "2507.13298",
+   "version": "1",
+   "published_v1": "2025-07-17",
+   "categories": "math.CO",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2507.13298v1"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2611.36471",
+   "version": "1",
+   "published_v1": "2026-11-26",
+   "categories": "hep-th;gr-qc",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2611.36471v1"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2602.22335",
+   "version": "2",
+   "published_v1": "2026-02-25",
+   "categories": "hep-th;cond-mat.stat-mech;math-ph",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2602.22335v2"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2512.21379",
+   "version": "1",
+   "published_v1": "2025-12-24",
+   "categories": "stat.ME;cs.LG;math.OC",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2512.21379v1"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2509.21691",
+   "version": "1",
+   "published_v1": "2025-09-25",
+   "categories": "stat.ME",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2509.21691v1"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2606.09113",
+   "version": "2",
+   "published_v1": "2026-06-08",
+   "categories": "eess.SP",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2606.09113v2"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2607.07298",
+   "version": "1",
+   "published_v1": "2026-07-08",
+   "categories": "eess.SP;eess.SY",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2607.07298v1"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2610.37569",
+   "version": "1",
+   "published_v1": "2026-10-27",
+   "categories": "cond-mat.stat-mech",
+   "rank_by_hash": 1,
+   "url": "https://export.arxiv.org/e-print/2610.37569v1"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2509.20730",
+   "version": "4",
+   "published_v1": "2025-09-25",
+   "categories": "cond-mat.stat-mech;nlin.CG;quant-ph",
+   "rank_by_hash": 2,
+   "url": "https://export.arxiv.org/e-print/2509.20730v4"
+  }
+ ],
+ "not_collected_primary": [
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2602.09130",
+   "version": "6",
+   "published_v1": "2026-02-09",
+   "categories": "cs.LG",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2602.09130v6"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2511.03808",
+   "version": "1",
+   "published_v1": "2025-11-05",
+   "categories": "cs.LG;cs.AI",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2511.03808v1"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2607.04113",
+   "version": "2",
+   "published_v1": "2026-07-05",
+   "categories": "cs.LG;math.NA",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2607.04113v2"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2511.13890",
+   "version": "1",
+   "published_v1": "2025-11-17",
+   "categories": "cs.LO",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2511.13890v1"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2511.01754",
+   "version": "3",
+   "published_v1": "2025-11-03",
+   "categories": "cs.LO;cs.CR;cs.SC",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2511.01754v3"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2603.12171",
+   "version": "1",
+   "published_v1": "2026-03-12",
+   "categories": "cs.LO",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2603.12171v1"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2605.17256",
+   "version": "1",
+   "published_v1": "2026-05-17",
+   "categories": "eess.SY;cs.AI;cs.LG",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2605.17256v1"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2601.02958",
+   "version": "1",
+   "published_v1": "2026-01-06",
+   "categories": "eess.SY",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2601.02958v1"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2510.20040",
+   "version": "2",
+   "published_v1": "2025-10-22",
+   "categories": "eess.SY;cs.AI;math.OC",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2510.20040v2"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2512.24577",
+   "version": "1",
+   "published_v1": "2025-12-31",
+   "categories": "quant-ph",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2512.24577v1"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2511.03590",
+   "version": "2",
+   "published_v1": "2025-11-05",
+   "categories": "quant-ph;physics.optics",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2511.03590v2"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2604.19482",
+   "version": "3",
+   "published_v1": "2026-04-21",
+   "categories": "quant-ph",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2604.19482v3"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2603.24300",
+   "version": "1",
+   "published_v1": "2026-03-25",
+   "categories": "math.CT;math.RT",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2603.24300v1"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2510.11672",
+   "version": "1",
+   "published_v1": "2025-10-13",
+   "categories": "math.CT",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2510.11672v1"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2603.19437",
+   "version": "1",
+   "published_v1": "2026-03-19",
+   "categories": "math.CT;math.AT;math.CO",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2603.19437v1"
+  },
+  {
+   "stratum": "math.CO",
+   "arxiv_id": "2606.18172",
+   "version": "1",
+   "published_v1": "2026-06-16",
+   "categories": "math.CO",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2606.18172v1"
+  },
+  {
+   "stratum": "math.CO",
+   "arxiv_id": "2510.13298",
+   "version": "1",
+   "published_v1": "2025-10-15",
+   "categories": "math.CO",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2510.13298v1"
+  },
+  {
+   "stratum": "math.CO",
+   "arxiv_id": "2605.29633",
+   "version": "1",
+   "published_v1": "2026-05-28",
+   "categories": "math.CO",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2605.29633v1"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2602.02357",
+   "version": "1",
+   "published_v1": "2026-02-02",
+   "categories": "hep-th;gr-qc",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2602.02357v1"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2605.16172",
+   "version": "2",
+   "published_v1": "2026-05-15",
+   "categories": "hep-th",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2605.16172v2"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2604.16977",
+   "version": "3",
+   "published_v1": "2026-04-18",
+   "categories": "hep-th",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2604.16977v3"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2602.07707",
+   "version": "1",
+   "published_v1": "2026-02-07",
+   "categories": "stat.ME",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2602.07707v1"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2507.01732",
+   "version": "2",
+   "published_v1": "2025-07-02",
+   "categories": "stat.ME",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2507.01732v2"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2511.21282",
+   "version": "1",
+   "published_v1": "2025-11-26",
+   "categories": "stat.ME",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2511.21282v1"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2511.16277",
+   "version": "1",
+   "published_v1": "2025-11-20",
+   "categories": "eess.SP",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2511.16277v1"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2609.08006",
+   "version": "1",
+   "published_v1": "2026-09-07",
+   "categories": "eess.SP",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2609.08006v1"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2611.07171",
+   "version": "1",
+   "published_v1": "2026-11-04",
+   "categories": "eess.SP",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2611.07171v1"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2508.02398",
+   "version": "1",
+   "published_v1": "2025-08-04",
+   "categories": "cond-mat.stat-mech;quant-ph",
+   "rank_by_hash": 3,
+   "url": "https://export.arxiv.org/e-print/2508.02398v1"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2608.08546",
+   "version": "1",
+   "published_v1": "2026-08-09",
+   "categories": "cond-mat.stat-mech;physics.comp-ph",
+   "rank_by_hash": 4,
+   "url": "https://export.arxiv.org/e-print/2608.08546v1"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2512.18147",
+   "version": "2",
+   "published_v1": "2025-12-20",
+   "categories": "cond-mat.stat-mech;cs.LG;physics.comp-ph",
+   "rank_by_hash": 5,
+   "url": "https://export.arxiv.org/e-print/2512.18147v2"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+% SYNTHETIC FIXTURE - hand-written for tests, not arXiv data. Not meant to be compiled.
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{pgfplotstable}
+\usepackage{csvsimple}
+\usepackage{listings}
+\graphicspath{{img/}{assets/}}
+\pgfplotstableread[col sep=comma]{data/results.csv}\loadedtable
+\begin{document}
+
+\begin{figure}
+  \centering
+  \begin{tikzpicture}
+    \node at (0,0) {\includegraphics[width=2cm]{figs/logo.png}};  % found, explicit extension
+    \node at (3,0) {\includegraphics{figs/logo}};                   % found via extension inference
+    \node at (6,0) {\includegraphics{photo}};                       % found via \graphicspath (img/)
+    \node at (9,0) {\includegraphics{figs/casetest.png}};           % missing: file is figs/CaseTest.png
+    \node at (0,3) {\includegraphics{figs/does_not_exist.png}};    % missing
+    \node at (3,3) {\includegraphics{sections/../figs/diagram}};    % found (.pdf), normalised path
+    \node at (6,3) {\includegraphics{../../outside.png}};           % outside the project root
+    \node at (9,3) {\includegraphics{/etc/abs.png}};                % absolute path
+    % \includegraphics{figs/commented_out.png}
+  \end{tikzpicture}
+  \caption{Synthetic logos.}
+\end{figure}
+
+\begin{tikzpicture}
+  \begin{axis}
+    \addplot[blue] table[x=epoch, y=acc] {data/results.csv};         % found
+    \addplot table {\loadedtable};                                    % table_ref
+    \addplot table {data/missing.csv};                                % missing
+  \end{axis}
+\end{tikzpicture}
+
+\csvreader[head to column names]{data/results.csv}{}{\epoch: \acc\par}  % found
+\input{sections/plot}                                                    % found (.tex inferred)
+\lstinputlisting[language=Python]{listings/code.py}                      % found
+\includepdf[pages=1]{figs/diagram.pdf}                                   % found
+
+\end{document}

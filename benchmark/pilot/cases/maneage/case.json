@@ -1,0 +1,21 @@
+{
+  "case_id": "maneage",
+  "title": "Maneage tools-per-year plot (left half of fig:datalineage)",
+  "sample_type": "real_publication",
+  "output_file": "figure.tex",
+  "harness": "harness/case.tex",
+  "packages_loaded_by_harness": [
+    "IEEEtran [journal]",
+    "inconsolata",
+    "tikz",
+    "pgfplots (compat=newest, groupplots library, thick axis lines, footnotesize labels)"
+  ],
+  "task_rules": [
+    "Return ONLY the complete contents of one file, figure.tex (no explanations, no markdown fences needed).",
+    "figure.tex is inserted by the fixed harness harness/case.tex with \\input{figure.tex}; do not change the harness.",
+    "The harness already loads the packages listed in case.json. \\usepackage is not available inside figure.tex; you may call \\usetikzlibrary, define macros/styles/boxes, and use any command of the loaded packages.",
+    "Use only the permitted input files listed in inputs_manifest.json, with exactly those relative paths. No other files, no network, no shell escape, no external programs, no \\write18, no PostScript/EPS inclusion of the answer.",
+    "It must compile with: pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode (up to 4 passes)."
+  ],
+  "output_note": "figure.tex: a complete tikzpicture inserted after \\noindent"
+}

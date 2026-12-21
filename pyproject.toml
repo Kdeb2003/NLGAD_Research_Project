@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "figdeps"
+version = "0.1.0"
+description = "Static detection of external file dependencies in TikZ/LaTeX sources (UTN NLGAD research prototype)."
+requires-python = ">=3.10"
+dependencies = []  # standard library only (Phase 1)
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+figdeps = "figdeps.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+# Lets `python -m pytest` work from the repo root without installing the package.
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+# Upstream demacro.py (imported unmodified by the audit tests) has docstrings with invalid
+# escape sequences ('\i', '\e', '\ '); Python warns on compile. Not our code; not edited.
+filterwarnings = ["ignore:invalid escape sequence:DeprecationWarning"]

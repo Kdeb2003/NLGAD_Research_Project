@@ -1,0 +1,1164 @@
+{
+ "script": "scripts/stage0_arxiv_metadata.py",
+ "seed": 20261218,
+ "window": [
+  "2025-07-01",
+  "2026-11-30"
+ ],
+ "strata": [
+  [
+   "cs.LG",
+   "machine learning (architecture diagrams)"
+  ],
+  [
+   "cs.LO",
+   "logic / programming languages"
+  ],
+  [
+   "eess.SY",
+   "control / systems"
+  ],
+  [
+   "quant-ph",
+   "quantum (circuit diagrams)"
+  ],
+  [
+   "math.CT",
+   "category theory (tikz-cd)"
+  ],
+  [
+   "math.CO",
+   "combinatorics (graphs)"
+  ],
+  [
+   "hep-th",
+   "high-energy theory (Feynman diagrams)"
+  ],
+  [
+   "stat.ME",
+   "statistics methodology (pgfplots)"
+  ],
+  [
+   "eess.SP",
+   "signal processing (plots)"
+  ],
+  [
+   "cond-mat.stat-mech",
+   "statistical mechanics"
+  ]
+ ],
+ "per_stratum": 5,
+ "reserve": 2,
+ "user_agent": "nlgad-stage0-metadata/0.1 (academic research; metadata only)",
+ "min_gap_s": 3.1,
+ "n_requests_network": 0,
+ "n_cached": 221,
+ "error": null,
+ "licence_lookup_error": null,
+ "n_candidates": 50,
+ "n_reserve": 20,
+ "empty_days": [
+  {
+   "stratum": "math.CT",
+   "day": "2026-01-05"
+  }
+ ],
+ "rejected": [
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2604.22818",
+   "why": "primary category q-fin.TR (cross-list)"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2601.07834",
+   "why": "primary category math.PR (cross-list)"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2609.21432",
+   "why": "primary category cs.AI (cross-list)"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2601.00242",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "cs.LG",
+   "arxiv_id": "2602.15010",
+   "why": "primary category cs.RO (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2609.00736",
+   "why": "primary category math.LO (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2601.01143",
+   "why": "primary category cs.CL (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2510.07051",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2512.21896",
+   "why": "primary category cs.DM (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2601.09986",
+   "why": "primary category cs.PL (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2507.13774",
+   "why": "primary category cs.PL (cross-list)"
+  },
+  {
+   "stratum": "cs.LO",
+   "arxiv_id": "2604.05238",
+   "why": "primary category math.AC (cross-list)"
+  },
+  {
+   "stratum": "eess.SY",
+   "arxiv_id": "2605.24825",
+   "why": "primary category eess.SP (cross-list)"
+  },
+  {
+   "stratum": "quant-ph",
+   "arxiv_id": "2603.14677",
+   "why": "primary category physics.chem-ph (cross-list)"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2609.13028",
+   "why": "primary category math.QA (cross-list)"
+  },
+  {
+   "stratum": "math.CT",
+   "arxiv_id": "2512.13273",
+   "why": "primary category math.RT (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2601.22144",
+   "why": "primary category hep-ph (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2610.29726",
+   "why": "primary category hep-lat (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2607.23200",
+   "why": "primary category hep-ph (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2509.02228",
+   "why": "primary category hep-ph (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2507.14996",
+   "why": "primary category cond-mat.supr-con (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2608.27457",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "hep-th",
+   "arxiv_id": "2606.07070",
+   "why": "primary category gr-qc (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2508.13972",
+   "why": "primary category econ.EM (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2510.02799",
+   "why": "primary category math.ST (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2604.21549",
+   "why": "primary category cs.AI (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2511.17575",
+   "why": "primary category cs.CL (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2605.31306",
+   "why": "primary category math.OC (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2512.21176",
+   "why": "primary category econ.EM (cross-list)"
+  },
+  {
+   "stratum": "stat.ME",
+   "arxiv_id": "2606.26402",
+   "why": "primary category q-bio.PE (cross-list)"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2602.18165",
+   "why": "primary category cs.IT (cross-list)"
+  },
+  {
+   "stratum": "eess.SP",
+   "arxiv_id": "2601.06906",
+   "why": "primary category cs.IT (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2611.40120",
+   "why": "primary category nlin.CD (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2507.12312",
+   "why": "primary category cond-mat.soft (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2609.03092",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2602.09715",
+   "why": "primary category physics.soc-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2508.13497",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2511.20530",
+   "why": "primary category hep-th (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2601.09187",
+   "why": "primary category physics.chem-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2512.10108",
+   "why": "primary category math-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2507.12016",
+   "why": "primary category quant-ph (cross-list)"
+  },
+  {
+   "stratum": "cond-mat.stat-mech",
+   "arxiv_id": "2509.23978",
+   "why": "primary category hep-ph (cross-list)"
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202607050000+TO+202607052359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202607050000+TO+202607052359]&start=11&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202604140000+TO+202604142359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202604140000+TO+202604142359]&start=140&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202602090000+TO+202602092359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202602090000+TO+202602092359]&start=213&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601080000+TO+202601082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601080000+TO+202601082359]&start=110&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601120000+TO+202601122359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601120000+TO+202601122359]&start=110&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202511050000+TO+202511052359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202511050000+TO+202511052359]&start=121&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202608300000+TO+202608302359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202608300000+TO+202608302359]&start=20&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202609180000+TO+202609182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202609180000+TO+202609182359]&start=38&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202507280000+TO+202507282359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202507280000+TO+202507282359]&start=20&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601010000+TO+202601012359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202601010000+TO+202601012359]&start=20&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202602160000+TO+202602162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202602160000+TO+202602162359]&start=123&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202508180000+TO+202508182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+submittedDate:[202508180000+TO+202508182359]&start=128&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202607210000+TO+202607212359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202607210000+TO+202607212359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202603120000+TO+202603122359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202603120000+TO+202603122359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202511170000+TO+202511172359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202511170000+TO+202511172359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202609010000+TO+202609012359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202609010000+TO+202609012359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202601030000+TO+202601032359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202510080000+TO+202510082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202510080000+TO+202510082359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202611080000+TO+202611082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202611080000+TO+202611082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202512260000+TO+202512262359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202512260000+TO+202512262359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202601150000+TO+202601152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202601150000+TO+202601152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202507180000+TO+202507182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202507180000+TO+202507182359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202511030000+TO+202511032359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202511030000+TO+202511032359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202604060000+TO+202604062359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202604060000+TO+202604062359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202606120000+TO+202606122359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202606120000+TO+202606122359]&start=4&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202604160000+TO+202604162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cs.LO+AND+submittedDate:[202604160000+TO+202604162359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202605240000+TO+202605242359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202605240000+TO+202605242359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202601060000+TO+202601062359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202601060000+TO+202601062359]&start=8&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202510220000+TO+202510222359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202510220000+TO+202510222359]&start=12&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202511060000+TO+202511062359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202511060000+TO+202511062359]&start=10&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202605170000+TO+202605172359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202605170000+TO+202605172359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202604120000+TO+202604122359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202604120000+TO+202604122359]&start=15&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202606170000+TO+202606172359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202606170000+TO+202606172359]&start=11&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202607160000+TO+202607162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SY+AND+submittedDate:[202607160000+TO+202607162359]&start=18&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202603160000+TO+202603162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202603160000+TO+202603162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202510060000+TO+202510062359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202510060000+TO+202510062359]&start=21&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202509200000+TO+202509202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202509200000+TO+202509202359]&start=13&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202511050000+TO+202511052359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202511050000+TO+202511052359]&start=29&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202512310000+TO+202512312359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202512310000+TO+202512312359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202604210000+TO+202604212359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202604210000+TO+202604212359]&start=31&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202605030000+TO+202605032359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202605030000+TO+202605032359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202606270000+TO+202606272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:quant-ph+AND+submittedDate:[202606270000+TO+202606272359]&start=25&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202510130000+TO+202510132359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202510130000+TO+202510132359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202609110000+TO+202609112359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202512140000+TO+202512142359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202512140000+TO+202512142359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202603190000+TO+202603192359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202512150000+TO+202512152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202512150000+TO+202512152359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202603250000+TO+202603252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202603250000+TO+202603252359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202602070000+TO+202602072359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202507180000+TO+202507182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202507180000+TO+202507182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202601050000+TO+202601052359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202606270000+TO+202606272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CT+AND+submittedDate:[202606270000+TO+202606272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202605280000+TO+202605282359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202605280000+TO+202605282359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202507170000+TO+202507172359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202507170000+TO+202507172359]&start=17&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202606160000+TO+202606162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202606160000+TO+202606162359]&start=29&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202510150000+TO+202510152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202510150000+TO+202510152359]&start=4&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202509040000+TO+202509042359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202509040000+TO+202509042359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202611270000+TO+202611272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202611270000+TO+202611272359]&start=23&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202507010000+TO+202507012359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:math.CO+AND+submittedDate:[202507010000+TO+202507012359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202601290000+TO+202601292359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202601290000+TO+202601292359]&start=33&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202602020000+TO+202602022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202602020000+TO+202602022359]&start=17&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202605150000+TO+202605152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202605150000+TO+202605152359]&start=14&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202611260000+TO+202611262359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202611260000+TO+202611262359]&start=21&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202604180000+TO+202604182359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202604180000+TO+202604182359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202610210000+TO+202610212359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202610210000+TO+202610212359]&start=9&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202607250000+TO+202607252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202607250000+TO+202607252359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202602250000+TO+202602252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202602250000+TO+202602252359]&start=26&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202509020000+TO+202509022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202509020000+TO+202509022359]&start=15&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202507200000+TO+202507202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202507200000+TO+202507202359]&start=6&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202508290000+TO+202508292359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202508290000+TO+202508292359]&start=20&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202608270000+TO+202608272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202608270000+TO+202608272359]&start=21&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202606050000+TO+202606052359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202606050000+TO+202606052359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202606150000+TO+202606152359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:hep-th+AND+submittedDate:[202606150000+TO+202606152359]&start=19&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202508190000+TO+202508192359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202508190000+TO+202508192359]&start=9&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202602070000+TO+202602072359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202602070000+TO+202602072359]&start=9&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512240000+TO+202512242359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512240000+TO+202512242359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202511260000+TO+202511262359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202511260000+TO+202511262359]&start=10&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202510030000+TO+202510032359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202510030000+TO+202510032359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202604230000+TO+202604232359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202604230000+TO+202604232359]&start=6&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202511140000+TO+202511142359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202511140000+TO+202511142359]&start=16&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202605290000+TO+202605292359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202605290000+TO+202605292359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512240000+TO+202512242359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512240000+TO+202512242359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202507020000+TO+202507022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202507020000+TO+202507022359]&start=9&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202606240000+TO+202606242359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202606240000+TO+202606242359]&start=18&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202509250000+TO+202509252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202509250000+TO+202509252359]&start=12&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512190000+TO+202512192359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202512190000+TO+202512192359]&start=8&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202609120000+TO+202609122359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:stat.ME+AND+submittedDate:[202609120000+TO+202609122359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202606080000+TO+202606082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202606080000+TO+202606082359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202511200000+TO+202511202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202511200000+TO+202511202359]&start=8&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202607080000+TO+202607082359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202607080000+TO+202607082359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202602200000+TO+202602202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202602200000+TO+202602202359]&start=6&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202609070000+TO+202609072359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202609070000+TO+202609072359]&start=18&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202611040000+TO+202611042359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202611040000+TO+202611042359]&start=35&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202601110000+TO+202601112359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202601110000+TO+202601112359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202508060000+TO+202508062359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202508060000+TO+202508062359]&start=15&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202604130000+TO+202604132359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:eess.SP+AND+submittedDate:[202604130000+TO+202604132359]&start=19&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202611290000+TO+202611292359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202611290000+TO+202611292359]&start=14&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202507160000+TO+202507162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202507160000+TO+202507162359]&start=6&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202609020000+TO+202609022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202609020000+TO+202609022359]&start=22&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202509250000+TO+202509252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202509250000+TO+202509252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202602100000+TO+202602102359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202602100000+TO+202602102359]&start=2&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202610270000+TO+202610272359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202610270000+TO+202610272359]&start=14&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202508190000+TO+202508192359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202508190000+TO+202508192359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202511250000+TO+202511252359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202511250000+TO+202511252359]&start=7&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202601140000+TO+202601142359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202601140000+TO+202601142359]&start=1&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202512100000+TO+202512102359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202512100000+TO+202512102359]&start=15&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202507160000+TO+202507162359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202507160000+TO+202507162359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202512200000+TO+202512202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202512200000+TO+202512202359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202509280000+TO+202509282359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202509280000+TO+202509282359]&start=5&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202508040000+TO+202508042359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202508040000+TO+202508042359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202608090000+TO+202608092359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202608090000+TO+202608092359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202607220000+TO+202607222359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202607220000+TO+202607222359]&start=3&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202604020000+TO+202604022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  },
+  {
+   "url": "https://export.arxiv.org/api/query?search_query=cat:cond-mat.stat-mech+AND+submittedDate:[202604020000+TO+202604022359]&start=0&max_results=1&sortBy=submittedDate&sortOrder=ascending",
+   "cached": true
+  }
+ ]
+}

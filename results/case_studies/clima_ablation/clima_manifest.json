@@ -1,0 +1,747 @@
+{
+  "case_study": {
+    "id": "clima",
+    "paper": "AutomaTikZ: Text-Guided Synthesis of Scientific Vector Graphics with TikZ",
+    "arxiv_id": "2310.00367",
+    "version": "v2",
+    "archive_file": "arXiv-2310.00367v2.tar.gz",
+    "archive_sha256": "14e73a9c8d228362d9e567231f15cc9e7552e725c3ae611e930b65d34b5f3f17",
+    "extracted_with": "figdeps.ingest.ingest_archive (limits: defaults)",
+    "latex_executed": false,
+    "generated_by": "scripts/build_clima_case_study.py",
+    "evidence_levels": {
+      "source_verified": "read in extracted source; cited line text asserted by the generating script",
+      "assumption": "needs TeX execution or outside knowledge; NOT verified",
+      "detector": "figdeps static heuristic output, comparison only"
+    }
+  },
+  "figure": {
+    "label": "fig:clima",
+    "environment": "figure (single column), no subfigure environment",
+    "location": {
+      "file": "sections/introduction.tex",
+      "begin_line": 72,
+      "input_line": 74,
+      "caption_lines": [
+        75,
+        77
+      ],
+      "label_line": 78,
+      "end_line": 79,
+      "first_reference_line": 61
+    },
+    "caption_raw_latex": "Exemplary scientific figures generated with \\clima. \\clima takes the captions as input, processes them with \\clip and \\llama, and generates \\tikzname drawings that compile to vector graphics.",
+    "caption_note": "macros \\clima \\clip \\llama \\tikzname expand per styles/automatikz.sty (I1-I5); the expanded text is not verified",
+    "body_file": "figures/clima.tex",
+    "body_structure": "1 tikzpicture (lines 43-94): 3 caption nodes (text inside the figure), 1 tcolorbox 'model' with 2 'component' boxes containing the 3 PDF icons, 3 nodes holding \\resizebox'ed \\usebox of the 3 sub-files, arrows via \\foreach; remember picture/remember as used (needs 2 compile passes, assumption)",
+    "in_figure_text_includes_macros": true
+  },
+  "source_files": [
+    {
+      "path": "sections/introduction.tex",
+      "role": "contains \\begin{figure}...\\label{fig:clima}; \\input{clima.tex} at line 74",
+      "sha256": "25c443286c04ac62504482be67dfe2396d624de3ba1f4dbd6d2294c73d4d5a34",
+      "bytes": 4939,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/clima.tex",
+      "role": "figure body: one tikzpicture + 3 \\sbox{\\input{...}} + tcolorbox definitions",
+      "sha256": "135e5615a4a33285518e858ddfc6457ec98e32bfe9d51e5216f81d5107e750ef",
+      "bytes": 3089,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/clima/contour.tex",
+      "role": "sub-figure (pgfplots surface), shown in a node via \\usebox",
+      "sha256": "ff7a8854b0ed341caa303400c6cb3f9537509f934dcf4c4d172fb7ceaa80b026",
+      "bytes": 141,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/clima/barchart.tex",
+      "role": "sub-figure (pgfplots bar chart), shown in a node via \\usebox",
+      "sha256": "6dedd8dfcc74b2290a39dd948cb14efdce37d07c554ab2e9bda11c5e83d611ba",
+      "bytes": 723,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/clima/mlp.tex",
+      "role": "sub-figure (TikZ neural network), shown in a node via \\usebox",
+      "sha256": "0c244e8b00140c5230b6f199b74746e7213829aa9675e5cab1ad3f713fb80c39",
+      "bytes": 1476,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/island.pdf",
+      "role": "visual asset: icon inside the CLiMA box",
+      "sha256": "6d8e8a3df742014827ad9e7ab17a65c986fecc784b42d545bb6780b013ec4104",
+      "bytes": 4673,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/llama.pdf",
+      "role": "visual asset: icon inside the LLaMA component",
+      "sha256": "40f644276ff3555081c384e174785c0a1d8b9104460cd5ce18c36579f403dc4c",
+      "bytes": 4085,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "figures/clip.pdf",
+      "role": "visual asset: icon inside the CLIP component",
+      "sha256": "f2176140ccc8f32c64af34d50439d4f3a0c36f8fc4ac983981f973d366898c44",
+      "bytes": 3442,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "automatikz.tex",
+      "role": "main document: preamble, \\graphicspath, \\input@path",
+      "sha256": "a4517dd33249fdca5312036401ac4ebdb918eca3c64aa1886edfee1ecf414b3f",
+      "bytes": 3941,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "styles/automatikz.sty",
+      "role": "custom package: macros \\clima \\llama \\clip \\bleu \\tikzname and colours",
+      "sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+      "bytes": 4542,
+      "basename_unique_in_archive": true
+    },
+    {
+      "path": "latexmkrc",
+      "role": "build config: TEXINPUTS search path used by latexmk",
+      "sha256": "6cb28cbbc7c9664fbacd7bd227bc9cfd5060d4aa31f2655d9cf6179feb1c87af",
+      "bytes": 1481,
+      "basename_unique_in_archive": true
+    }
+  ],
+  "dependencies": {
+    "direct": [
+      {
+        "id": "D1",
+        "kind": "included_tex",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 9,
+          "text": "\\sbox{\\contour}{\\input{contour.tex}}"
+        },
+        "target_as_written": "contour.tex",
+        "resolved_path": "figures/clima/contour.tex",
+        "exists_in_archive": true,
+        "sha256": "ff7a8854b0ed341caa303400c6cb3f9537509f934dcf4c4d172fb7ceaa80b026",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "referenced inside \\sbox{...}, OUTSIDE any tikzpicture; the box is used inside the tikzpicture at line 81"
+      },
+      {
+        "id": "D2",
+        "kind": "included_tex",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 10,
+          "text": "\\sbox{\\barchart}{\\input{barchart.tex}}"
+        },
+        "target_as_written": "barchart.tex",
+        "resolved_path": "figures/clima/barchart.tex",
+        "exists_in_archive": true,
+        "sha256": "6dedd8dfcc74b2290a39dd948cb14efdce37d07c554ab2e9bda11c5e83d611ba",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "referenced inside \\sbox{...}, OUTSIDE any tikzpicture; the box is used inside the tikzpicture at line 83"
+      },
+      {
+        "id": "D3",
+        "kind": "included_tex",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 11,
+          "text": "\\sbox{\\mlp}{\\input{mlp.tex}}"
+        },
+        "target_as_written": "mlp.tex",
+        "resolved_path": "figures/clima/mlp.tex",
+        "exists_in_archive": true,
+        "sha256": "0c244e8b00140c5230b6f199b74746e7213829aa9675e5cab1ad3f713fb80c39",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "referenced inside \\sbox{...}, OUTSIDE any tikzpicture; the box is used inside the tikzpicture at line 82"
+      },
+      {
+        "id": "D4",
+        "kind": "visual_asset",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 53,
+          "text": "\\begin{model}[width=4.1cm]{\\includegraphics[height=\\heightof{\\clima}]{island.pdf} \\clima}"
+        },
+        "target_as_written": "island.pdf",
+        "resolved_path": "figures/island.pdf",
+        "exists_in_archive": true,
+        "sha256": "6d8e8a3df742014827ad9e7ab17a65c986fecc784b42d545bb6780b013ec4104",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "vector PDF, 1 page, MediaBox 0 0 46.88 35.29, no fonts, no embedded raster image (header/regex inspection only)"
+      },
+      {
+        "id": "D5",
+        "kind": "visual_asset",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 55,
+          "text": "\\includegraphics[height=\\heightof{\\llama}]{llama.pdf}"
+        },
+        "target_as_written": "llama.pdf",
+        "resolved_path": "figures/llama.pdf",
+        "exists_in_archive": true,
+        "sha256": "40f644276ff3555081c384e174785c0a1d8b9104460cd5ce18c36579f403dc4c",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "vector PDF, 1 page, MediaBox 0 0 38.5 38.04, no fonts, no embedded raster image"
+      },
+      {
+        "id": "D6",
+        "kind": "visual_asset",
+        "reference": {
+          "file": "figures/clima.tex",
+          "line": 59,
+          "text": "\\includegraphics[height=\\heightof{\\clip}]{clip.pdf}"
+        },
+        "target_as_written": "clip.pdf",
+        "resolved_path": "figures/clip.pdf",
+        "exists_in_archive": true,
+        "sha256": "f2176140ccc8f32c64af34d50439d4f3a0c36f8fc4ac983981f973d366898c44",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "vector PDF, 1 page, MediaBox 0 0 37.5 30, no fonts, no embedded raster image"
+      },
+      {
+        "id": "D7",
+        "kind": "included_tex",
+        "reference": {
+          "file": "sections/introduction.tex",
+          "line": 74,
+          "text": "\\input{clima.tex}"
+        },
+        "target_as_written": "clima.tex",
+        "resolved_path": "figures/clima.tex",
+        "exists_in_archive": true,
+        "sha256": "135e5615a4a33285518e858ddfc6457ec98e32bfe9d51e5216f81d5107e750ef",
+        "basename_unique_in_archive": true,
+        "evidence": {
+          "reference_and_file": "source_verified",
+          "how_tex_finds_it": "assumption (A1, A2)"
+        },
+        "note": "the figure body itself is an \\input from the paper section"
+      }
+    ],
+    "indirect": [
+      {
+        "id": "I1",
+        "kind": "macro_definition",
+        "macro": "\\clima",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 50,
+          "text": "\\newcommand{\\clima}[1][]{\\textsc{CLiMA\\IfStrEq{#1}{}{}{\\textsubscript{#1}}}\\xspace}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            53
+          ],
+          "sections/introduction.tex": [
+            60,
+            62,
+            68,
+            75
+          ]
+        },
+        "defined_in_sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I2",
+        "kind": "macro_definition",
+        "macro": "\\llama",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 48,
+          "text": "\\newcommand{\\llama}[1][]{\\textsc{LLaMA\\IfStrEq{#1}{}{}{\\IfInteger{#1}{ #1}{\\textsubscript{#1}}}}\\xspace}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            55,
+            56
+          ],
+          "sections/introduction.tex": [
+            55,
+            58,
+            60,
+            68,
+            76
+          ]
+        },
+        "defined_in_sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I3",
+        "kind": "macro_definition",
+        "macro": "\\clip",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 69,
+          "text": "\\newcommand{\\clip}[1][]{\\textsc{CLIP\\IfStrEq{#1}{}{}{\\textsubscript{#1}}}\\xspace}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            59,
+            60
+          ],
+          "sections/introduction.tex": [
+            61,
+            76
+          ]
+        },
+        "defined_in_sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I4",
+        "kind": "macro_definition",
+        "macro": "\\bleu",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 79,
+          "text": "\\newcommand{\\bleu}{\\textsc{BLEU}\\xspace}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            76
+          ]
+        },
+        "defined_in_sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I5",
+        "kind": "macro_definition",
+        "macro": "\\tikzname",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 53,
+          "text": "\\newcommand{\\tikzname}{Ti\\emph{k}Z\\xspace}"
+        },
+        "used_at": {
+          "sections/introduction.tex": [
+            40,
+            41,
+            46,
+            48,
+            52,
+            53,
+            77
+          ]
+        },
+        "defined_in_sha256": "421eee5bfa63e0f3ae3d05a19302cecad7bc360de2338d67cd13089ed7feae08",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I6",
+        "kind": "color_definition",
+        "name": "examplebg",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 20,
+          "text": "\\definecolor{examplebg}{RGB}{234, 234, 242}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            18,
+            49
+          ]
+        },
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I7",
+        "kind": "color_definition",
+        "name": "exampletitle",
+        "definition": {
+          "file": "styles/automatikz.sty",
+          "line": 21,
+          "text": "\\definecolor{exampletitle}{RGB}{250, 224, 209}"
+        },
+        "used_at": {
+          "figures/clima.tex": [
+            19,
+            33
+          ]
+        },
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I8",
+        "kind": "search_path_config",
+        "name": "\\graphicspath + \\input@path",
+        "definition": [
+          {
+            "file": "automatikz.tex",
+            "line": 18,
+            "text": "\\graphicspath{{figures}{figures/clima}{figures/examples}{figures/python}{build/figures}}"
+          },
+          {
+            "file": "automatikz.tex",
+            "line": 19,
+            "text": "\\makeatletter\\let\\input@path\\Ginput@path\\makeatother"
+          }
+        ],
+        "note": "entries have NO trailing slash; see A1",
+        "evidence": "source_verified (text); effect = assumption A1/A2"
+      },
+      {
+        "id": "I9",
+        "kind": "search_path_config",
+        "name": "latexmkrc TEXINPUTS",
+        "definition": [
+          {
+            "file": "latexmkrc",
+            "line": 21,
+            "text": "my @figures = ('figures/', glob('figures/*/'));"
+          },
+          {
+            "file": "latexmkrc",
+            "line": 42,
+            "text": "ensure_path('TEXINPUTS', @figures, $figures_out_dir);"
+          }
+        ],
+        "note": "adds figures/, figures/clima/, figures/examples/, figures/python/ and build/figures/ to the TeX search path when built with latexmk; the main file's own comment at line 17 says the \\graphicspath is 'not required when using latexmk'",
+        "evidence": "source_verified (text); effect = assumption A1"
+      },
+      {
+        "id": "I10",
+        "kind": "figure_local_definitions",
+        "definition": [
+          {
+            "file": "figures/clima.tex",
+            "line": 6,
+            "text": "\\newsavebox{\\contour}"
+          },
+          {
+            "file": "figures/clima.tex",
+            "line": 13,
+            "text": "\\newtcolorbox{model}[2][]{"
+          },
+          {
+            "file": "figures/clima.tex",
+            "line": 31,
+            "text": "\\newtcolorbox{component}[1][]{"
+          },
+          {
+            "file": "figures/clima/mlp.tex",
+            "line": 1,
+            "text": "\\def\\layersep{2.5cm}"
+          }
+        ],
+        "note": "defined inside the figure files (self-contained); \\begingroup at line 1 / \\endgroup at line 96 scope them",
+        "evidence": "source_verified"
+      }
+    ],
+    "checked_not_dependencies": [
+      {
+        "claim": "no CSV/TSV/JSON/DAT data file is read by the figure",
+        "basis": "contour.tex line 3 plots an inline expression, barchart.tex lines 16-18 use inline \\addplot coordinates, mlp.tex has no file access",
+        "anchors": [
+          {
+            "file": "figures/clima/contour.tex",
+            "line": 3,
+            "text": "\\addplot3 [surf] {((x)^2+(y)^2)^2};"
+          },
+          {
+            "file": "figures/clima/barchart.tex",
+            "line": 16,
+            "text": "\\addplot coordinates {(Orion, 38.27) (Nebula, 29.53) (Pulsar, 23.13)};"
+          }
+        ],
+        "evidence": "source_verified (full read of the 3 files)"
+      },
+      {
+        "claim": "the python-generated PDFs in build/figures and the data in figures/python are NOT used by this figure",
+        "basis": "they are on \\graphicspath but no clima file mentions them",
+        "evidence": "source_verified (full read)"
+      }
+    ]
+  },
+  "preamble_context": {
+    "needed_by_figure": [
+      {
+        "what": "\\usepackage{styles/automatikz} (macros, colours; pulls in xstring, xspace, xcolor, fonts)",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 6,
+          "text": "\\usepackage{styles/automatikz} % <- custom macros are here"
+        },
+        "evidence": "source_verified"
+      },
+      {
+        "what": "\\usepackage{graphicx}",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 8,
+          "text": "\\usepackage{graphicx}"
+        },
+        "evidence": "source_verified (\\includegraphics, \\resizebox)"
+      },
+      {
+        "what": "\\usepackage{tikz,pgfplots,calc} (\\heightof comes from calc)",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 11,
+          "text": "\\usepackage{tikz,pgfplots,calc}"
+        },
+        "evidence": "source_verified"
+      },
+      {
+        "what": "\\usepackage[most,minted]{tcolorbox} (minted option NOT needed by the figure)",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 13,
+          "text": "\\usepackage[most,minted]{tcolorbox}"
+        },
+        "evidence": "source_verified that the figure uses tcolorbox; that 'most' suffices for `enhanced jigsaw` and `remember as` = assumption A4"
+      },
+      {
+        "what": "\\usetikzlibrary{calc} (also repeated in clima.tex line 5)",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 14,
+          "text": "\\usetikzlibrary{calc}"
+        },
+        "evidence": "source_verified"
+      },
+      {
+        "what": "\\pgfplotsset{compat=1.18}",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 15,
+          "text": "\\pgfplotsset{compat=1.18}"
+        },
+        "evidence": "source_verified (needed by contour/barchart pgfplots)"
+      }
+    ],
+    "loaded_but_assumed_not_needed": [
+      {
+        "what": "xcolor options dvipsnames,table",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 2,
+          "text": "\\PassOptionsToPackage{dvipsnames,table}{xcolor}"
+        },
+        "evidence": "assumption: figure uses no named dvips colours or table colour commands (grep of 4 files)"
+      },
+      {
+        "what": "minted/shell-escape setup",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 3,
+          "text": "\\PassOptionsToPackage{outputdir=build,cachedir=minted,frozencache}{minted}"
+        },
+        "evidence": "assumption: no minted use in figure"
+      },
+      {
+        "what": "ICLR style, hyperref, enumitem, csquotes, booktabs, wrapfig, subcaption",
+        "anchor": {
+          "file": "automatikz.tex",
+          "line": 5,
+          "text": "\\usepackage{styles/iclr2024_conference}"
+        },
+        "evidence": "assumption: layout of the figure body does not depend on them; the caption width/font may (A5)"
+      }
+    ],
+    "style_file_loads": [
+      {
+        "file": "styles/automatikz.sty",
+        "line": 6,
+        "text": "\\RequirePackage[T1]{fontenc}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 7,
+        "text": "\\RequirePackage[utf8]{inputenc}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 8,
+        "text": "\\RequirePackage{newtx}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 9,
+        "text": "\\RequirePackage{inconsolata}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 10,
+        "text": "\\RequirePackage{microtype}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 11,
+        "text": "\\RequirePackage{xstring}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 12,
+        "text": "\\RequirePackage{xspace}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 13,
+        "text": "\\RequirePackage{xparse}"
+      },
+      {
+        "file": "styles/automatikz.sty",
+        "line": 14,
+        "text": "\\RequirePackage{xcolor}"
+      }
+    ],
+    "unused_in_figure_but_loaded_by_style": [
+      "dcolumn",
+      "lineno"
+    ]
+  },
+  "detector_comparison": {
+    "evidence": "detector (static, heuristic; resolves against archive root, joins \\graphicspath entries as directories, does not search \\input via any path)",
+    "graphicspath_parsed": [
+      "figures",
+      "figures/clima",
+      "figures/examples",
+      "figures/python",
+      "build/figures"
+    ],
+    "references": [
+      {
+        "file": "figures/clima.tex",
+        "line": 9,
+        "command": "input",
+        "target": "contour.tex",
+        "kind": "path",
+        "status": "missing",
+        "resolved": null
+      },
+      {
+        "file": "figures/clima.tex",
+        "line": 10,
+        "command": "input",
+        "target": "barchart.tex",
+        "kind": "path",
+        "status": "missing",
+        "resolved": null
+      },
+      {
+        "file": "figures/clima.tex",
+        "line": 11,
+        "command": "input",
+        "target": "mlp.tex",
+        "kind": "path",
+        "status": "missing",
+        "resolved": null
+      },
+      {
+        "file": "figures/clima.tex",
+        "line": 53,
+        "command": "includegraphics",
+        "target": "island.pdf",
+        "kind": "path",
+        "status": "found",
+        "resolved": "figures/island.pdf"
+      },
+      {
+        "file": "figures/clima.tex",
+        "line": 55,
+        "command": "includegraphics",
+        "target": "llama.pdf",
+        "kind": "path",
+        "status": "found",
+        "resolved": "figures/llama.pdf"
+      },
+      {
+        "file": "figures/clima.tex",
+        "line": 59,
+        "command": "includegraphics",
+        "target": "clip.pdf",
+        "kind": "path",
+        "status": "found",
+        "resolved": "figures/clip.pdf"
+      },
+      {
+        "file": "sections/introduction.tex",
+        "line": 74,
+        "command": "input",
+        "target": "clima.tex",
+        "kind": "path",
+        "status": "missing",
+        "resolved": null
+      }
+    ],
+    "observations": [
+      "includegraphics x3 are reported 'found' because the resolver joins the slash-less \\graphicspath entries as directories; real TeX concatenates them to the file name (A1), so 'found' is right for a possibly wrong reason.",
+      "All 4 \\input references (contour, barchart, mlp, clima.tex) are reported 'missing' (no path search for \\input), although the files exist under figures/: a false 'missing' for 4 of 7 direct dependencies.",
+      "In the pilot-style manifest these \\input references sit outside the tikzpicture (in \\sbox), so an environment-scoped manifest would attribute none of them to the figure.",
+      "The three sub-files are separate candidate figures in an environment-level manifest, although in the paper they are parts of one figure."
+    ]
+  },
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "\\graphicspath entries without trailing slash ({figures}) are concatenated by graphicx directly with the file name, so they do not locate island.pdf; the assets are actually found through the TEXINPUTS search path set by latexmkrc (I9), i.e. the paper builds only with latexmk or an equivalent TEXINPUTS.",
+      "basis": "outside knowledge of graphicx behaviour + comment at automatikz.tex:17",
+      "verify": "compile with and without TEXINPUTS and compare -recorder (.fls) output"
+    },
+    {
+      "id": "A2",
+      "text": "\\let\\input@path\\Ginput@path makes the LaTeX kernel search \\graphicspath entries for \\input files; with slash-less entries this has the same limitation as A1.",
+      "verify": "same as A1"
+    },
+    {
+      "id": "A3",
+      "text": "Every basename used by the figure is unique in the archive, so any search order finds the same file (this part IS source_verified by this script; the assumption is only that no other directory outside the archive, e.g. the TeX tree, shadows them).",
+      "verify": ".fls file list"
+    },
+    {
+      "id": "A4",
+      "text": "tcolorbox option 'most' provides `enhanced jigsaw` and `remember as` in the TeX Live version used.",
+      "verify": "compile in the pinned TeX Live 2023 image"
+    },
+    {
+      "id": "A5",
+      "text": "The figure's rendered size/appearance (\\heightof{\\clima} icon heights, 4.2cm caption nodes, \\resizebox) does not depend on the ICLR style or hyperref, only on the fonts from automatikz.sty.",
+      "verify": "compare standalone-wrapper PDF with the figure in the full paper build"
+    }
+  ],
+  "unresolved_uncertainties": [
+    "No TeX was executed: nothing about compilation, rendered appearance or warnings is verified.",
+    "The archive contains no compiled PDF of the paper, so the rendered figure could not be compared with the source.",
+    "The three PDFs were inspected via header/regex only (page count, MediaBox, producer, absence of fonts/images); their visual content was not rendered or viewed.",
+    "Which of the two search mechanisms (graphicspath vs latexmkrc TEXINPUTS) the authors relied on is not established (A1/A2).",
+    "arXiv v2 source may differ from the published camera-ready; not checked.",
+    "Paper/figure license not checked; do not redistribute the archive contents."
+  ],
+  "compile_plan": "docs/clima_compile_plan.md (not executed)"
+}

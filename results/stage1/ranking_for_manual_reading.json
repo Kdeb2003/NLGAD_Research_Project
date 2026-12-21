@@ -1,0 +1,15 @@
+{
+ "rule": "distinct non-sample figures not inside a macro body or math environment, with >=1 file dependency (direct or context), no missing/dynamic direct reference; score 3*#categories +1 same-file definition +1 author -1 size outlier; greedy diversity (+3 per new category, +2 per new archive)",
+ "ranked": [
+  {
+   "figure_id": "arXiv-2602.22335v2:virasoro.tex:10",
+   "file_kind": "author",
+   "categories": [
+    "visual"
+   ],
+   "direct": 3,
+   "context_files": 0,
+   "chars": 399
+  }
+ ]
+}

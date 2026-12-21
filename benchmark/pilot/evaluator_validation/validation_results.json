@@ -1,0 +1,1482 @@
+{
+  "validation_of": "scripts/evaluate_synthetic_s8.py",
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "frozen_inputs": {
+    "protocol": {
+      "protocol_path": "benchmark/pilot/protocols/synthetic_csv_S8_protocol_v1.md",
+      "protocol_sha256": "7ba0f7748b80d2fe10c5ca4805b868251622e0d484d59c0bacba75f69906dc0f",
+      "calibration_script_sha256": "2e51bb9b2225622fd070c6020589f5e1239c15ec37e9c9b443129fd748b3f045",
+      "hashes_file_agrees": true
+    },
+    "calibration_json_sha256": "1bce51102b59fa88fbf63e552e630d0aefaf7b10d348d4785b000e73c315c850",
+    "calibration_json_ok": true,
+    "spec_sha256": "f94c8eaf0516e57114a0bdb9845e0974f606a8a77bf812f0856777d7ac567027",
+    "spec_preregistered_sha256": "f94c8eaf0516e57114a0bdb9845e0974f606a8a77bf812f0856777d7ac567027",
+    "spec_ok": true,
+    "evaluator_script_sha256": "697fac8e2775f56f1f906d6e3eb23c53ab20fcf5a742766d22689ca833cc8036"
+  },
+  "scope": "reference + synthetic negative controls only; NO candidate artifact was read",
+  "implementation_notes": [
+    "N1 precedence: where the protocol lists FAIL and UNRESOLVED conditions that can hold together (e.g. one zone FAIL, another ambiguous), FAIL wins (same direction as the S8 aggregation rule).",
+    "N2 'tick labels were recovered' (S8.1) is implemented as: at least one numeric tick-label string in the x or y zone.",
+    "N3 S8.1/S8.3 zone classification needs the frame; if the frame is not found S8.1 is UNRESOLVED (protocol silent).",
+    "N4 S8.3 tick marks seen on both sides of the frame line at the same position (centre within tau) are merged into one mark (the 'union of both sides').",
+    "N5 S8.3 'frame-line coincidence': a run whose centre is within tau of a frame line that crosses the probe is not counted (left edge: top/bottom lines; bottom edge: left/right lines).",
+    "N6 S8.4 with no source file given is UNRESOLVED (the protocol defines the configured class from the source only).",
+    "N7 S8.5 text-box exclusion uses every XML span exactly as the frozen calibration code does (horizontal spans only) and the skip radius is the largest of the six marker radii + tau (as in the calibration code that produced the quoted counts).",
+    "N8 S8.7 considers every extracted string whose text is numeric and equal to the value as a number, in any orientation (protocol: 'the strings equal to y_k'); margins are unrounded.",
+    "N9 S8.5 needs extracted text (text boxes are part of its procedure); no text -> UNRESOLVED.",
+    "N10 PNG must be 1275 x 1650 px (150 dpi letter, protocol Section 2); otherwise every subcriterion is UNRESOLVED (pixel/point conversions would be invalid)."
+  ],
+  "reference": {
+    "verdicts": {
+      "S8.1": "PASS",
+      "S8.2": "PASS",
+      "S8.3": "PASS",
+      "S8.4": "PASS",
+      "S8.5": "PASS",
+      "S8.6": "PASS",
+      "S8.7": "PASS",
+      "S8": "PASS"
+    },
+    "all_pass": true,
+    "reproduces_calibration": {
+      "n_checks": 25,
+      "n_ok": 25,
+      "checks": [
+        {
+          "check": "frame.left",
+          "ok": true,
+          "evaluator": 352.0,
+          "calibration_json": 352.0
+        },
+        {
+          "check": "frame.right",
+          "ok": true,
+          "evaluator": 731.0,
+          "calibration_json": 731.0
+        },
+        {
+          "check": "frame.top",
+          "ok": true,
+          "evaluator": 273.0,
+          "calibration_json": 273.0
+        },
+        {
+          "check": "frame.bottom",
+          "ok": true,
+          "evaluator": 534.0,
+          "calibration_json": 534.0
+        },
+        {
+          "check": "frame.width_px",
+          "ok": true,
+          "evaluator": 379.0,
+          "calibration_json": 379.0
+        },
+        {
+          "check": "frame.height_px",
+          "ok": true,
+          "evaluator": 261.0,
+          "calibration_json": 261.0
+        },
+        {
+          "check": "S8.2 edge residual left",
+          "ok": true,
+          "evaluator": 0.24,
+          "calibration_json": 0.24
+        },
+        {
+          "check": "S8.2 edge residual right",
+          "ok": true,
+          "evaluator": 0.221,
+          "calibration_json": 0.221
+        },
+        {
+          "check": "S8.2 edge residual top",
+          "ok": true,
+          "evaluator": 0.108,
+          "calibration_json": 0.108
+        },
+        {
+          "check": "S8.2 edge residual bottom",
+          "ok": true,
+          "evaluator": 0.191,
+          "calibration_json": 0.191
+        },
+        {
+          "check": "S8.3 left-edge runs (kept + frame coincidences)",
+          "ok": true,
+          "evaluator": [
+            273.0,
+            325.0,
+            377.0,
+            430.0,
+            482.0,
+            534.0
+          ],
+          "calibration_json": [
+            273.0,
+            325.0,
+            377.0,
+            430.0,
+            482.0,
+            534.0
+          ]
+        },
+        {
+          "check": "S8.3 bottom-edge runs (kept + frame coincidences)",
+          "ok": true,
+          "evaluator": [
+            352.0,
+            406.0,
+            461.0,
+            515.0,
+            569.0,
+            623.0,
+            677.0,
+            731.0
+          ],
+          "calibration_json": [
+            352.0,
+            406.0,
+            461.0,
+            515.0,
+            569.0,
+            623.0,
+            677.0,
+            731.0
+          ]
+        },
+        {
+          "check": "S8.3 expected x positions",
+          "ok": true,
+          "evaluator": [
+            406.38,
+            460.52,
+            514.66,
+            568.8,
+            622.94,
+            677.08
+          ],
+          "calibration_json": [
+            406.38,
+            460.52,
+            514.66,
+            568.8,
+            622.94,
+            677.08
+          ]
+        },
+        {
+          "check": "S8.3 expected y positions",
+          "ok": true,
+          "evaluator": [
+            325.32,
+            377.54,
+            429.76,
+            481.97
+          ],
+          "calibration_json": [
+            325.32,
+            377.54,
+            429.76,
+            481.97
+          ]
+        },
+        {
+          "check": "S8.3 max tick deviation <= 0.54 px (protocol quote)",
+          "ok": true,
+          "evaluator": 0.5411,
+          "calibration_json": 0.54
+        },
+        {
+          "check": "S8.5 segment coverage (eligible, text-excluded, inked)",
+          "ok": true,
+          "evaluator": [
+            [
+              54,
+              11,
+              0
+            ],
+            [
+              41,
+              0,
+              0
+            ],
+            [
+              70,
+              16,
+              0
+            ],
+            [
+              47,
+              3,
+              0
+            ],
+            [
+              76,
+              17,
+              0
+            ]
+          ],
+          "calibration_json": [
+            [
+              54,
+              11,
+              0
+            ],
+            [
+              41,
+              0,
+              0
+            ],
+            [
+              70,
+              16,
+              0
+            ],
+            [
+              47,
+              3,
+              0
+            ],
+            [
+              76,
+              17,
+              0
+            ]
+          ]
+        },
+        {
+          "check": "S8.6 hole pixels",
+          "ok": true,
+          "evaluator": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "calibration_json": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "check": "S8.7 baselines",
+          "ok": true,
+          "evaluator": [
+            238,
+            209,
+            218,
+            177,
+            194,
+            149
+          ],
+          "calibration_json": [
+            238,
+            209,
+            218,
+            177,
+            194,
+            149
+          ]
+        },
+        {
+          "check": "S8.7 above margins (2 dp)",
+          "ok": true,
+          "evaluator": [
+            2.385,
+            2.608,
+            2.28,
+            1.977,
+            2.47,
+            2.4
+          ],
+          "calibration_json": [
+            2.38,
+            2.61,
+            2.28,
+            1.98,
+            2.47,
+            2.4
+          ]
+        },
+        {
+          "check": "S8.7 horizontal margins (2 dp)",
+          "ok": true,
+          "evaluator": [
+            5.037,
+            5.077,
+            5.01,
+            5.06,
+            5.04,
+            4.96
+          ],
+          "calibration_json": [
+            5.04,
+            5.08,
+            5.01,
+            5.06,
+            5.04,
+            4.96
+          ]
+        },
+        {
+          "check": "S8.4 configured class",
+          "ok": true,
+          "evaluator": "CONSISTENT_A",
+          "calibration_json": "CONSISTENT_A"
+        },
+        {
+          "check": "S8.4 frame px",
+          "ok": true,
+          "evaluator": [
+            379.0,
+            261.0
+          ],
+          "calibration_json": [
+            379.0,
+            261.0
+          ]
+        },
+        {
+          "check": "S8.1 label strings",
+          "ok": true,
+          "evaluator": [
+            [
+              "Sample"
+            ],
+            [
+              "Value"
+            ]
+          ],
+          "calibration_json": [
+            [
+              "Sample"
+            ],
+            [
+              "Value"
+            ]
+          ]
+        },
+        {
+          "check": "S8.3 tick label sets",
+          "ok": true,
+          "evaluator": [
+            [
+              1.0,
+              2.0,
+              3.0,
+              4.0,
+              5.0,
+              6.0
+            ],
+            [
+              0.0,
+              20.0,
+              40.0,
+              60.0,
+              80.0,
+              100.0
+            ]
+          ],
+          "calibration_json": [
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            [
+              "100",
+              "80",
+              "60",
+              "40",
+              "20",
+              "0"
+            ]
+          ]
+        },
+        {
+          "check": "markers (cx, cy)",
+          "ok": true,
+          "evaluator": "6 markers",
+          "calibration_json": "6 markers"
+        }
+      ]
+    },
+    "deterministic_two_runs_identical": true,
+    "result_file": "benchmark/pilot/evaluator_validation/reference_result/s8_result.json"
+  },
+  "controls": [
+    {
+      "id": "ref_recompile",
+      "title": "Reference source unchanged, recompiled in the pinned sandbox (reproducibility + positive control)",
+      "targets": [],
+      "compiled": true,
+      "png_sha256": "0b19766dcb438850a96e873a6060e7aad455b73200e3c7be28d86f19d16f4352",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": false,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "line_solid_blue",
+      "title": "Solid BLUE connecting line, red filled markers kept (S8.5 FAIL branch, markers stay separate red components)",
+      "targets": [
+        "S8.5"
+      ],
+      "compiled": true,
+      "png_sha256": "0a7bac0c662b4c334343267423b573896a8e99a910054d943daed3ca5c04897d",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "FAIL",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "FAIL",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "segment(s) ['1-2', '2-3', '3-4', '4-5', '5-6']: every eligible sample inked (solid connecting line)",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "line_solid_red",
+      "title": "Solid RED connecting line (most natural defect when the draw colour is red) (S8.5 branch for merged markers)",
+      "targets": [
+        "S8.5",
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "8f8d40c2992a284b0f887b1122f0e20fc72023bdea5442d8e4df2663de7ce157",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "5 red markers found, 6 required",
+        "S8.3": "5 red markers found, 6 required",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "5 red markers found, 6 required (markers merged by a red line, missing or extra red objects)",
+        "S8.6": "5 red components (occlusion, merging or extra red objects), 6 required",
+        "S8.7": "5 red markers found, 6 required"
+      }
+    },
+    {
+      "id": "line_dashed_blue",
+      "title": "Dashed BLUE connecting line (partially inked segments)",
+      "targets": [
+        "S8.5"
+      ],
+      "compiled": true,
+      "png_sha256": "b65a54e8243c9d26d3e24bff43dbcb6aa3a7c47da53a2de4f42d60f09f41bf41",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "segment(s) ['1-2', '2-3', '3-4', '4-5', '5-6'] partially inked or too short to decide (dashed/dotted line or other object)",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "hollow_open_all",
+      "title": "All six markers hollow circles (mark=o, outline only)",
+      "targets": [
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "e3e3902800f133c158c22be29cbddd945c1c10fbb5eb676d629b3a4e184223ab",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "marker(s) [1, 2, 3, 4, 5, 6] have a hole (hollow)",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "hollow_fill_white_all",
+      "title": "All six markers white-filled with red outline",
+      "targets": [
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "e3e3902800f133c158c22be29cbddd945c1c10fbb5eb676d629b3a4e184223ab",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "marker(s) [1, 2, 3, 4, 5, 6] have a hole (hollow)",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "hollow_one_of_six",
+      "title": "Five filled markers, the last marker (x=6) hollow (tests 'at least one' logic)",
+      "targets": [
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "f8dad070b8912635f7e8d619824652ea530e03640488ef3fc111202899b211ac",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "FAIL",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "marker(s) [6] have a hole (hollow)",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "xrange_wrong",
+      "title": "x range 0..8 instead of 0..7",
+      "targets": [
+        "S8.2"
+      ],
+      "compiled": true,
+      "png_sha256": "817ee0f68f2e13d5c472bf79ac20be8a9879f54a71b919fc43f20dbc2532f3b7",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "frame edge(s) ['right'] farther than tau from the expected range limit",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "yrange_wrong",
+      "title": "y range 0..120 instead of 0..100 (ytick set unchanged)",
+      "targets": [
+        "S8.2",
+        "S8.3"
+      ],
+      "compiled": true,
+      "png_sha256": "80425edfab858e25bf36d06904223ae4f502418553f0e5096acdd534bea8961b",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "FAIL",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "frame edge(s) ['top'] farther than tau from the expected range limit",
+        "S8.3": "y tick marks: missing [] extra [303.0]",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "xticks_missing",
+      "title": "x ticks 1..5 (6 missing)",
+      "targets": [
+        "S8.3"
+      ],
+      "compiled": true,
+      "png_sha256": "4e36f5faad674d7efa0f3dfb2f7cf063c0525329d3c8a8b355e2dd39d17d3d4b",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "x tick label set != {1..6}; x tick marks: missing [677.08] extra []",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "yticks_extra",
+      "title": "y ticks every 10 instead of every 20",
+      "targets": [
+        "S8.3"
+      ],
+      "compiled": true,
+      "png_sha256": "58223c6722c606e8ddc36a2e209dda39f144df2d10460dd21b689a264e44c243",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "FAIL",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "y tick label set != {0,20,...,100}; y tick marks: missing [] extra [299.0, 351.0, 404.0, 456.0, 508.0]",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "xlabel_wrong",
+      "title": "x label 'Samples' instead of 'Sample' (same height/depth so the frame is unchanged)",
+      "targets": [
+        "S8.1"
+      ],
+      "compiled": true,
+      "png_sha256": "9d401fa345e5cfa43925c75c7f39345265a61180f3541d2f6be5a946233bc090",
+      "expected": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Samples' != 'Sample'",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "ylabel_missing",
+      "title": "y label replaced by an invisible \\phantom box of the same size (label absent from the PDF, layout unchanged)",
+      "targets": [
+        "S8.1"
+      ],
+      "compiled": true,
+      "png_sha256": "63e202b352b17f390ecdd3fa74373476124939c3c33975cf7e5a468ba0bbf1b1",
+      "expected": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "FAIL",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "y label missing != 'Value'",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "label_below_all",
+      "title": "All six value labels moved ~12 pt BELOW their points",
+      "targets": [
+        "S8.7"
+      ],
+      "compiled": true,
+      "png_sha256": "dd71f7c6d0a44bfe546cbd0f9e566ce1eab78d0c02e048ad4c24be6e4734e81c",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "point 1: label not above the point (margin -9.62 pt); point 2: label not above the point (margin -9.39 pt); point 3: label not above the point (margin -9.72 pt); point 4: label not above the point (margin -10.02 pt); point 5: label not above the point (margin -9.53 pt); point 6: label not above the point (margin -9.60 pt)"
+      }
+    },
+    {
+      "id": "label_missing_one",
+      "title": "Value label of the last point (83) omitted (nodes near coords prints nothing for coordinate index 5)",
+      "targets": [
+        "S8.7"
+      ],
+      "compiled": true,
+      "png_sha256": "b707021d4a19cd625b9d077ead59e51b5b727dc67ae9736d12aa779657b94704",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "FAIL",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "point 6: no label with value 83"
+      }
+    },
+    {
+      "id": "scale_only_axis",
+      "title": "'scale only axis' added: literal 8 x 6 cm plot box (reading B)",
+      "targets": [
+        "S8.4"
+      ],
+      "compiled": true,
+      "png_sha256": "fb55c767301b0b44e2c93b3ad28019fbbd1ac814d2cb2f5c566766afefc2b619",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_B only (reading B); configured class CONSISTENT_B",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "resized_plot",
+      "title": "width=6cm, height=4cm",
+      "targets": [
+        "S8.4"
+      ],
+      "compiled": true,
+      "png_sha256": "c1387485bb97b521773d3a76955f49b0ebe7d1887ef1b098f3e1dcff42b27813",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "FAIL",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "FAIL",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "configured dimensions inconsistent with 8 x 6 cm and the frame matches neither hypothesis",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "no_tick_marks",
+      "title": "Tick marks removed (tick style draw=none), tick labels kept",
+      "targets": [
+        "S8.3"
+      ],
+      "compiled": true,
+      "png_sha256": "0b742e6e4d7263068ccb030cb2bf9ad07c28a94169ccca65175ca2d70d945619",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "labels correct but no tick marks detected on axis ['x', 'y']: positions rest on labels alone",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "contradictory_config",
+      "title": "[transform shape] added to the tikzpicture: source contains a listed scaling construct, render is unchanged",
+      "targets": [
+        "S8.4"
+      ],
+      "compiled": true,
+      "png_sha256": "0b19766dcb438850a96e873a6060e7aad455b73200e3c7be28d86f19d16f4352",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "UNRESOLVED",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": false,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A while the configuration is INCONSISTENT (contradictory evidence)",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "ylabel_rotated_down",
+      "title": "y label read top-to-bottom (rotate=-90, anchor=north): 'either rotation direction accepted'",
+      "targets": [
+        "S8.1"
+      ],
+      "compiled": true,
+      "png_sha256": "dda905242b8c374648333a0203d63ceccb3bdc9bc1390699c6e08e827e3f7d5e",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "PASS"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "extra_xlabel_candidate",
+      "title": "A second non-numeric text ('Extra') below the frame in addition to 'Sample'",
+      "targets": [
+        "S8.1"
+      ],
+      "compiled": true,
+      "png_sha256": "c995cda6abd3ae2d1e8de6b343b039107a8530a1a3da32ebb4deb3561370cca2",
+      "expected": {
+        "S8.1": "UNRESOLVED",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "UNRESOLVED",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "PASS",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "a label zone has two or more candidates (ambiguous)",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "every point has exactly one matching label above it"
+      }
+    },
+    {
+      "id": "duplicate_value_label",
+      "title": "A second string '83' inside the frame (not above point 6)",
+      "targets": [
+        "S8.7"
+      ],
+      "compiled": true,
+      "png_sha256": "3a82b7cfcb64ae3577a456b856ac859a9990cfef310ac645dfea930fdf188749",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "PASS",
+        "S8.3": "PASS",
+        "S8.4": "PASS",
+        "S8.5": "PASS",
+        "S8.6": "PASS",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "all four frame edges within tau of x=0, x=7, y=100, y=0",
+        "S8.3": "tick labels and tick-mark positions match the expected sets",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "no inked sample on any of the 5 segments",
+        "S8.6": "6 red components, none has a hole",
+        "S8.7": "point(s) [6]: two or more strings equal the value (ambiguous association)"
+      }
+    },
+    {
+      "id": "extra_red_object",
+      "title": "A seventh red object (filled red dot at (3.5, 92)) besides the six markers",
+      "targets": [
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "9c19ddb69188eec1d197ee966b6e808c54ec1eae75976689ff067622ddb9e421",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "UNRESOLVED",
+        "S8.7": "UNRESOLVED",
+        "S8": "UNRESOLVED"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "7 red markers found, 6 required",
+        "S8.3": "7 red markers found, 6 required",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "7 red markers found, 6 required (markers merged by a red line, missing or extra red objects)",
+        "S8.6": "7 red components (occlusion, merging or extra red objects), 6 required",
+        "S8.7": "7 red markers found, 6 required"
+      }
+    },
+    {
+      "id": "blue_markers",
+      "title": "Markers blue instead of red (zero red components)",
+      "targets": [
+        "S8.6"
+      ],
+      "compiled": true,
+      "png_sha256": "7d34989723522e419d4e3d43a1c9418b9f45538eb26c3d7072553345960489bf",
+      "expected": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "FAIL",
+        "S8.7": "UNRESOLVED",
+        "S8": "FAIL"
+      },
+      "observed": {
+        "S8.1": "PASS",
+        "S8.2": "UNRESOLVED",
+        "S8.3": "UNRESOLVED",
+        "S8.4": "PASS",
+        "S8.5": "UNRESOLVED",
+        "S8.6": "FAIL",
+        "S8.7": "UNRESOLVED",
+        "S8": "FAIL"
+      },
+      "match": true,
+      "mismatches": {},
+      "differs_from_reference_png": true,
+      "reasons": {
+        "S8.1": "x label 'Sample' and y label 'Value' found",
+        "S8.2": "0 red markers found, 6 required",
+        "S8.3": "0 red markers found, 6 required",
+        "S8.4": "frame matches H_A (reference reading); configured class CONSISTENT_A",
+        "S8.5": "0 red markers found, 6 required (markers merged by a red line, missing or extra red objects)",
+        "S8.6": "no red component (no marker satisfies the red predicate)",
+        "S8.7": "0 red markers found, 6 required"
+      }
+    }
+  ],
+  "summary": {
+    "n_controls": 24,
+    "n_match_preregistered": 24,
+    "n_mismatch": 0,
+    "mismatched_controls": [],
+    "controls_distinguished_from_reference_at_S8": [
+      "line_solid_blue",
+      "line_solid_red",
+      "line_dashed_blue",
+      "hollow_open_all",
+      "hollow_fill_white_all",
+      "hollow_one_of_six",
+      "xrange_wrong",
+      "yrange_wrong",
+      "xticks_missing",
+      "yticks_extra",
+      "xlabel_wrong",
+      "ylabel_missing",
+      "label_below_all",
+      "label_missing_one",
+      "scale_only_axis",
+      "resized_plot",
+      "no_tick_marks",
+      "contradictory_config",
+      "extra_xlabel_candidate",
+      "duplicate_value_label",
+      "extra_red_object",
+      "blue_markers"
+    ],
+    "controls_with_S8_PASS": [
+      "ref_recompile",
+      "ylabel_rotated_down"
+    ],
+    "verdicts_observed_per_criterion_over_controls": {
+      "S8.1": {
+        "PASS": 21,
+        "FAIL": 2,
+        "UNRESOLVED": 1
+      },
+      "S8.2": {
+        "PASS": 19,
+        "UNRESOLVED": 3,
+        "FAIL": 2
+      },
+      "S8.3": {
+        "PASS": 17,
+        "UNRESOLVED": 4,
+        "FAIL": 3
+      },
+      "S8.4": {
+        "PASS": 21,
+        "UNRESOLVED": 2,
+        "FAIL": 1
+      },
+      "S8.5": {
+        "PASS": 19,
+        "FAIL": 1,
+        "UNRESOLVED": 4
+      },
+      "S8.6": {
+        "PASS": 18,
+        "UNRESOLVED": 2,
+        "FAIL": 4
+      },
+      "S8.7": {
+        "PASS": 18,
+        "UNRESOLVED": 4,
+        "FAIL": 2
+      },
+      "S8": {
+        "PASS": 2,
+        "FAIL": 14,
+        "UNRESOLVED": 8
+      }
+    }
+  }
+}

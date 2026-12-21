@@ -1,0 +1,145 @@
+{
+ "_doc": "Hand-written claims from reading extracted sources (Phase 6A, assistant reading; NOT researcher-verified). evidence: C = also compiled in the pinned sandbox in an earlier phase (see note); R = source lines read and asserted by scripts/build_inventory.py; compilation not attempted. Assertions fail the build if a cited line does not contain the text.",
+ "figures": {
+  "arXiv-2310.00367v2:figures/clima.tex:0": {
+   "evidence": "C",
+   "verdict": "visual (3 PDF icons) + definitions (macros/colour from styles/automatikz.sty)",
+   "note": "Phase 3A/3B (results/case_studies/clima_baseline, clima_ablation)",
+   "claims": [
+    {
+     "archive": "arXiv-2310.00367v2",
+     "file": "figures/clima.tex",
+     "line": 53,
+     "contains": "island.pdf"
+    },
+    {
+     "archive": "arXiv-2310.00367v2",
+     "file": "figures/clima.tex",
+     "line": 59,
+     "contains": "clip.pdf"
+    }
+   ]
+  },
+  "arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0": {
+   "evidence": "C",
+   "verdict": "structured data (addplot table from tools-per-year.txt) + conditional-definition macros",
+   "note": "Phase 4B (results/case_studies/maneage_real)",
+   "claims": [
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-tools-per-year.tex",
+     "line": 43,
+     "contains": "addplot"
+    },
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-tools-per-year.tex",
+     "line": 64,
+     "contains": "tools-per-year.txt"
+    }
+   ]
+  },
+  "arXiv-2006.03018v3:tex/src/figure-branching.tex:0": {
+   "evidence": "R",
+   "verdict": "visual (3 EPS icons) + definitions (HTML colours defined in same file, macros from build/macros)",
+   "note": "EPS under pdflatex needs epstopdf/shell-escape rules: compile feasibility NOT checked",
+   "claims": [
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-branching.tex",
+     "line": 46,
+     "contains": "icon-collaboration.eps"
+    },
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-branching.tex",
+     "line": 25,
+     "contains": "definecolor"
+    }
+   ]
+  },
+  "arXiv-2405.15306v3:graphics/architecture.tex:1": {
+   "evidence": "R",
+   "verdict": "visual (3 PNG/PDF inputs + 3 PDF outputs in the figure; pencil.pdf/camera.pdf via \\sbox in the file head, outside the environment, so missed by the environment-scoped detector)",
+   "note": "\\graphicspath in detikzify.tex line 16 is needed to resolve; compile feasibility NOT checked",
+   "claims": [
+    {
+     "archive": "arXiv-2405.15306v3",
+     "file": "graphics/architecture.tex",
+     "line": 248,
+     "contains": "input1_png.png"
+    },
+    {
+     "archive": "arXiv-2405.15306v3",
+     "file": "graphics/architecture.tex",
+     "line": 8,
+     "contains": "pencil.pdf"
+    },
+    {
+     "archive": "arXiv-2405.15306v3",
+     "file": "detikzify.tex",
+     "line": 16,
+     "contains": "graphicspath"
+    }
+   ]
+  },
+  "arXiv-2405.15306v3:graphics/architecture.tex:0": {
+   "evidence": "R",
+   "verdict": "definitions only (macro \\ExtractCoordinate, style XOR, paper macros, colour nord0 from local .sty); no external file",
+   "note": "",
+   "claims": [
+    {
+     "archive": "arXiv-2405.15306v3",
+     "file": "graphics/architecture.tex",
+     "line": 134,
+     "contains": "ExtractCoordinate"
+    },
+    {
+     "archive": "arXiv-2405.15306v3",
+     "file": "graphics/architecture.tex",
+     "line": 107,
+     "contains": "XOR/.style"
+    }
+   ]
+  },
+  "arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0": {
+   "evidence": "R",
+   "verdict": "definitions (conditional \\ifdefined macros select boxes); no file dependency; detector sees none",
+   "note": "",
+   "claims": [
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-data-lineage.tex",
+     "line": 132,
+     "contains": "\\ifdefined\\toolsperyear"
+    }
+   ]
+  },
+  "arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0": {
+   "evidence": "R",
+   "verdict": "visual (JPG/PNG) but assets ABSENT from the archive (tex/img holds only 3 EPS icons): not usable as is",
+   "note": "absence checked with find in data/inventory_work",
+   "claims": [
+    {
+     "archive": "arXiv-2006.03018v3",
+     "file": "tex/src/figure-project-outline.tex",
+     "line": 73,
+     "contains": "img/happy-question.jpg"
+    }
+   ]
+  },
+  "arXiv-2310.00367v2:figures/clima/mlp.tex:0": {
+   "evidence": "R",
+   "verdict": "definitions only (local \\def\\layersep before the environment)",
+   "note": "",
+   "claims": [
+    {
+     "archive": "arXiv-2310.00367v2",
+     "file": "figures/clima/mlp.tex",
+     "line": 1,
+     "contains": "\\def\\layersep"
+    }
+   ]
+  }
+ }
+}

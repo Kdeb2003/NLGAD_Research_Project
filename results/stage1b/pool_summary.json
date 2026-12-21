@@ -1,0 +1,64 @@
+{
+ "rule_id": "stage1b-v1",
+ "rule": "(stage1b-v1, fixed before any asset evidence): new-style ids YYMM.NNNNN; licence in {CC BY 4.0, CC BY-SA 4.0, CC0 1.0};\nyear >= 2021; 3 <= snippets <= 40 (not just 1-2 stray figures, not tikz-cd collections); for each year 2021..2025 take the\nfirst 12 ids ordered by sha256(\"stage1b-v1|\"+id). --fetch-categories asks the arXiv API ONCE (id_list, <= 100 ids) for the\nprimary category and dates of the selected ids (metadata only).",
+ "inputs_sha256": {
+  "license_per_paper.json": "bb4358cbf6ce1b36629056507b8a3b91a553a1edecfa26773a8cc59b26546d57",
+  "tikz_per_paper.json": "8ada72a0b5c33bcfd287306105f4d6316b019a855a468d1f6871bfc7506c602b"
+ },
+ "n_ids_in_files": 70576,
+ "n_new_style": 70573,
+ "n_pool": 14379,
+ "pool_by_year": {
+  "2021": 1842,
+  "2022": 2399,
+  "2023": 3262,
+  "2024": 4293,
+  "2025": 2583
+ },
+ "pool_by_licence": {
+  "CC BY 4.0": 13198,
+  "CC BY-SA 4.0": 845,
+  "CC0 1.0": 336
+ },
+ "selected": 60,
+ "selected_by_licence": {
+  "CC BY 4.0": 57,
+  "CC BY-SA 4.0": 2,
+  "CC0 1.0": 1
+ },
+ "selected_by_primary_category": {
+  "hep-th": 6,
+  "math.AG": 4,
+  "cs.DS": 4,
+  "math.NA": 4,
+  "math.GT": 3,
+  "cs.LO": 3,
+  "hep-ph": 3,
+  "stat.ME": 3,
+  "math.CO": 2,
+  "math.AT": 2,
+  "math.OC": 2,
+  "cs.LG": 2,
+  "eess.SY": 2,
+  "cs.CL": 2,
+  "cs.CV": 1,
+  "physics.flu-dyn": 1,
+  "physics.hist-ph": 1,
+  "econ.TH": 1,
+  "math.QA": 1,
+  "math.MG": 1,
+  "cs.SI": 1,
+  "cs.NE": 1,
+  "cs.GR": 1,
+  "cs.DC": 1,
+  "math.DS": 1,
+  "math.RT": 1,
+  "quant-ph": 1,
+  "eess.AS": 1,
+  "cs.NI": 1,
+  "math.FA": 1,
+  "cs.DM": 1,
+  "math.AC": 1
+ },
+ "note": "the id files end at 2506.22431: no overlap with the Stage 0/1 window (2025-07 .. 2026-11); the papers were TikZilla training sources (contamination for TikZilla-family models, not for other models)"
+}

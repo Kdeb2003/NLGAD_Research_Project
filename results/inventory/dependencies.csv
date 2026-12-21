@@ -1,0 +1,511 @@
+archive_id,figure_id,scope,via,category,command,target,kind,status,resolved,line,external
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,direct,,visual,includegraphics,img/happy-question.jpg,path,missing,,73,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,direct,,visual,includegraphics,img/happy.jpg,path,missing,,81,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,direct,,visual,includegraphics,img/git.png,path,missing,,227,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\allopacity,definitions,macro,tex/src/figure-project-outline.tex:17,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,17,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\calib,definitions,macro,tex/src/figure-project-outline.tex:26,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,26,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\coauth,definitions,macro,tex/src/figure-project-outline.tex:33,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,33,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\confenv,definitions,macro,tex/src/figure-project-outline.tex:23,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,23,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\confirmbias,definitions,macro,tex/src/figure-project-outline.tex:31,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,31,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\confopt,definitions,macro,tex/src/figure-project-outline.tex:22,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,22,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\containers,definitions,macro,tex/src/figure-project-outline.tex:24,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,24,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\corr,definitions,macro,tex/src/figure-project-outline.tex:27,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,27,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\db,definitions,macro,tex/src/figure-project-outline.tex:25,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,25,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\ddver,definitions,macro,tex/src/figure-project-outline.tex:21,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,21,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\depupdate,definitions,macro,tex/src/figure-project-outline.tex:32,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,32,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\dver,definitions,macro,tex/src/figure-project-outline.tex:20,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,20,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\humanerr,definitions,macro,tex/src/figure-project-outline.tex:30,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,30,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\prevchange,definitions,macro,tex/src/figure-project-outline.tex:37,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,37,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\recordinfo,definitions,macro,tex/src/figure-project-outline.tex:35,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,35,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\runopt,definitions,macro,tex/src/figure-project-outline.tex:29,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,29,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\runord,definitions,macro,tex/src/figure-project-outline.tex:28,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,28,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\softcite,definitions,macro,tex/src/figure-project-outline.tex:36,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,36,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\srep,definitions,macro,tex/src/figure-project-outline.tex:19,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,19,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\sver,definitions,macro,tex/src/figure-project-outline.tex:18,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,18,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,\varsinpaper,definitions,macro,tex/src/figure-project-outline.tex:34,local_definition,defined_in_archive,tex/src/figure-project-outline.tex,34,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,bbox,definitions,style,tex/src/preamble-pgfplots.tex:187,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,187,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,rbox,definitions,style,tex/src/preamble-pgfplots.tex:195,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,195,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-project-outline.tex:0,definition,gbox,definitions,style,tex/src/preamble-pgfplots.tex:204,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,204,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,direct,,visual,includegraphics,tex/img/icon-collaboration.eps,path,found,tex/img/icon-collaboration.eps,46,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,direct,,visual,includegraphics,tex/img/icon-processing.eps,path,found,tex/img/icon-processing.eps,88,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,direct,,visual,includegraphics,tex/img/icon-complete.eps,path,found,tex/img/icon-complete.eps,144,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,definition,\branchcommit,definitions,macro,tex/src/figure-branching.tex:21,local_definition,defined_in_archive,tex/src/figure-branching.tex,21,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,definition,\projectversion,definitions,macro,tex/build/macros/initialize.tex:3,local_definition,defined_in_archive,tex/build/macros/initialize.tex,3,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,definition,maneagebranchcolor,definitions,colour,tex/src/figure-branching.tex:25,local_definition,defined_in_archive,tex/src/figure-branching.tex,25,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,definition,projectbranchcolor,definitions,colour,tex/src/figure-branching.tex:26,local_definition,defined_in_archive,tex/src/figure-branching.tex,26,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-branching.tex:0,definition,derivedbranchcolor,definitions,colour,tex/src/figure-branching.tex:27,local_definition,defined_in_archive,tex/src/figure-branching.tex,27,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-file-architecture.tex:0,definition,\fullfilearchitecture,definitions,macro,tex/src/figure-file-architecture.tex:1,local_definition,defined_in_archive,tex/src/figure-file-architecture.tex,1,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-file-architecture.tex:0,definition,node-nonterminal-thin,definitions,style,tex/src/preamble-pgfplots.tex:169,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,169,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-file-architecture.tex:0,definition,dirbox,definitions,style,tex/src/preamble-pgfplots.tex:212,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,212,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,direct,,data,addplot table,tex/build/to-publish/tools-per-year.txt,path,found,tex/build/to-publish/tools-per-year.txt,43,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,direct,,data,addplot table,tex/build/to-publish/tools-per-year.txt,path,found,tex/build/to-publish/tools-per-year.txt,63,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\demoplottex,definitions,macro,tex/src/figure-tools-per-year.tex:6,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,6,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\demoyearconf,definitions,macro,tex/src/figure-tools-per-year.tex:13,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,13,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\downloadtex,definitions,macro,tex/src/figure-tools-per-year.tex:11,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,11,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\expandingproject,definitions,macro,tex/src/figure-tools-per-year.tex:15,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,15,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\formattex,definitions,macro,tex/src/figure-tools-per-year.tex:12,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,12,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\initializetex,definitions,macro,tex/src/figure-tools-per-year.tex:14,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,14,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\inputsconf,definitions,macro,tex/src/figure-tools-per-year.tex:10,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,10,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\menkexlsx,definitions,macro,tex/src/figure-tools-per-year.tex:9,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,9,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\paperpdf,definitions,macro,tex/src/figure-tools-per-year.tex:2,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,2,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\papertex,definitions,macro,tex/src/figure-tools-per-year.tex:3,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,3,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\projecttex,definitions,macro,tex/src/figure-tools-per-year.tex:4,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,4,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\tablethree,definitions,macro,tex/src/figure-tools-per-year.tex:8,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,8,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\toolsperyear,definitions,macro,tex/src/figure-tools-per-year.tex:7,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,7,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,\verifytex,definitions,macro,tex/src/figure-tools-per-year.tex:5,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,5,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,node-makefile,definitions,style,tex/src/preamble-pgfplots.tex:132,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,132,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,node-nonterminal,definitions,style,tex/src/preamble-pgfplots.tex:142,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,142,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,node-terminal,definitions,style,tex/src/preamble-pgfplots.tex:154,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,154,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-tools-per-year.tex:0,definition,node-point,definitions,style,tex/src/preamble-pgfplots.tex:180,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,180,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\demoplottex,definitions,macro,tex/src/figure-tools-per-year.tex:6,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,6,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\demoyearconf,definitions,macro,tex/src/figure-tools-per-year.tex:13,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,13,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\downloadtex,definitions,macro,tex/src/figure-tools-per-year.tex:11,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,11,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\expandingproject,definitions,macro,tex/src/figure-tools-per-year.tex:15,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,15,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\formattex,definitions,macro,tex/src/figure-tools-per-year.tex:12,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,12,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\initializetex,definitions,macro,tex/src/figure-tools-per-year.tex:14,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,14,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\inputsconf,definitions,macro,tex/src/figure-tools-per-year.tex:10,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,10,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\menkexlsx,definitions,macro,tex/src/figure-tools-per-year.tex:9,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,9,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\paperpdf,definitions,macro,tex/src/figure-tools-per-year.tex:2,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,2,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\papertex,definitions,macro,tex/src/figure-tools-per-year.tex:3,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,3,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\projecttex,definitions,macro,tex/src/figure-tools-per-year.tex:4,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,4,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\tablethree,definitions,macro,tex/src/figure-tools-per-year.tex:8,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,8,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\toolsperyear,definitions,macro,tex/src/figure-tools-per-year.tex:7,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,7,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,\verifytex,definitions,macro,tex/src/figure-tools-per-year.tex:5,local_definition,defined_in_archive,tex/src/figure-tools-per-year.tex,5,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,node-makefile,definitions,style,tex/src/preamble-pgfplots.tex:132,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,132,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,node-nonterminal,definitions,style,tex/src/preamble-pgfplots.tex:142,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,142,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,node-terminal,definitions,style,tex/src/preamble-pgfplots.tex:154,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,154,True
+arXiv-2006.03018v3,arXiv-2006.03018v3:tex/src/figure-data-lineage.tex:0,definition,node-point,definitions,style,tex/src/preamble-pgfplots.tex:180,local_definition,defined_in_archive,tex/src/preamble-pgfplots.tex,180,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima/mlp.tex:0,definition,\layersep,definitions,macro,figures/clima/mlp.tex:1,local_definition,defined_in_archive,figures/clima/mlp.tex,1,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,direct,,visual,includegraphics,island.pdf,path,found,figures/island.pdf,53,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,direct,,visual,includegraphics,llama.pdf,path,found,figures/llama.pdf,55,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,direct,,visual,includegraphics,clip.pdf,path,found,figures/clip.pdf,59,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,definition,\bleu,definitions,macro,styles/automatikz.sty:79,local_definition,defined_in_archive,styles/automatikz.sty,79,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,definition,\clima,definitions,macro,automatikz.tex:34,local_definition,defined_in_archive,automatikz.tex,34,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,definition,\clip,definitions,macro,styles/automatikz.sty:69,local_definition,defined_in_archive,styles/automatikz.sty,69,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,definition,\llama,definitions,macro,styles/automatikz.sty:48,local_definition,defined_in_archive,styles/automatikz.sty,48,True
+arXiv-2310.00367v2,arXiv-2310.00367v2:figures/clima.tex:0,definition,examplebg,definitions,colour,styles/automatikz.sty:20,local_definition,defined_in_archive,styles/automatikz.sty,20,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1.tex:0,definition,measurement,definitions,style,graphics/examples/sketchfig/1.tex:6,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,6,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1.tex:0,definition,noise,definitions,style,graphics/examples/sketchfig/1.tex:8,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,8,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1.tex:0,definition,matrx,definitions,style,graphics/examples/sketchfig/1.tex:9,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,9,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1_tex.tex:0,definition,measurement,definitions,style,graphics/examples/sketchfig/1.tex:6,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,6,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1_tex.tex:0,definition,noise,definitions,style,graphics/examples/sketchfig/1.tex:8,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,8,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/sketchfig/1_tex.tex:0,definition,matrx,definitions,style,graphics/examples/sketchfig/1.tex:9,local_definition,defined_in_archive,graphics/examples/sketchfig/1.tex,9,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout.tex:0,definition,web,definitions,style,graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout.tex:14,local_definition,defined_in_archive,graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout.tex,14,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout_tex.tex:0,definition,web,definitions,style,graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout.tex:14,local_definition,defined_in_archive,graphics/examples/evaluation/human/2/detikzify-ds-7b-timeout.tex,14,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/1/human.tex:0,definition,arrmark,definitions,style,graphics/examples/evaluation/human/1/human.tex:6,local_definition,defined_in_archive,graphics/examples/evaluation/human/1/human.tex,6,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/1/human_tex.tex:0,definition,arrmark,definitions,style,graphics/examples/evaluation/human/1/human.tex:6,local_definition,defined_in_archive,graphics/examples/evaluation/human/1/human.tex,6,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex:0,definition,\QN,definitions,macro,graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex:8,local_definition,defined_in_archive,graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex,8,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/examples/evaluation/human/10/detikzify-ds-7b-fast_tex.tex:0,definition,\QN,definitions,macro,graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex:8,local_definition,defined_in_archive,graphics/examples/evaluation/human/10/detikzify-ds-7b-fast.tex,8,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,\ExtractCoordinate,definitions,macro,graphics/architecture.tex:134,local_definition,defined_in_archive,graphics/architecture.tex,134,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,\latex,definitions,macro,styles/detikzify.sty:196,local_definition,defined_in_archive,styles/detikzify.sty,196,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,\llama,definitions,macro,styles/detikzify.sty:54,local_definition,defined_in_archive,styles/detikzify.sty,54,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,\siglip,definitions,macro,styles/detikzify.sty:60,local_definition,defined_in_archive,styles/detikzify.sty,60,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,\tikzname,definitions,macro,styles/detikzify.sty:195,local_definition,defined_in_archive,styles/detikzify.sty,195,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:0,definition,XOR,definitions,style,graphics/architecture.tex:107,local_definition,defined_in_archive,graphics/architecture.tex,107,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/input1_png.png,path,found,graphics/examples/input1_png.png,248,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/input2_pdf.pdf,path,found,graphics/examples/input2_pdf.pdf,255,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/input3_png.png,path,found,graphics/examples/input3_png.png,261,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/output1_pdf.pdf,path,found,graphics/examples/output1_pdf.pdf,270,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/output2_pdf.pdf,path,found,graphics/examples/output2_pdf.pdf,273,True
+arXiv-2405.15306v3,arXiv-2405.15306v3:graphics/architecture.tex:1,direct,,visual,includegraphics,examples/output3_pdf.pdf,path,found,graphics/examples/output3_pdf.pdf,276,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      0\\
+-2.5    0\\
+-3      0\\
+-3.5    0\\
+-4      0\\
+-4.5    0\\
+-5      0\\",inline_data,inline_data,,39,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      1\\
+-2.5    1\\
+-3      1\\
+-3.5    1\\
+-4      1\\
+-4.5    1\\
+-5      1\\",inline_data,inline_data,,49,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      2\\
+-2.5    2\\
+-3      2\\
+-3.5    2\\
+-4      2\\
+-4.5    2\\
+-5      2\\",inline_data,inline_data,,59,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      3\\
+-2.5    3\\
+-3      3\\
+-3.5    3\\
+-4      3\\
+-4.5    3\\
+-5      3\\",inline_data,inline_data,,69,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      4\\
+-2.5    4\\
+-3      4\\
+-3.5    4\\
+-4      4\\
+-4.5    4\\
+-5      4\\",inline_data,inline_data,,79,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      5\\
+-2.5    5\\
+-3      5\\
+-3.5    5\\
+-4      5\\
+-4.5    5\\
+-5      5\\",inline_data,inline_data,,89,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -1\\
+-2.5    -1\\
+-3      -1\\
+-3.5    -1\\
+-4      -1\\
+-4.5    -1\\
+-5      -1\\",inline_data,inline_data,,99,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -2\\
+-2.5    -2\\
+-3      -2\\
+-3.5    -2\\
+-4      -2\\
+-4.5    -2\\
+-5      -2\\",inline_data,inline_data,,109,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -3\\
+-2.5    -3\\
+-3      -3\\
+-3.5    -3\\
+-4      -3\\
+-4.5    -3\\
+-5      -3\\",inline_data,inline_data,,119,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -4\\
+-2.5    -4\\
+-3      -4\\
+-3.5    -4\\
+-4      -4\\
+-4.5    -4\\
+-5      -4\\",inline_data,inline_data,,129,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -5\\
+-2.5    -5\\
+-3      -5\\
+-3.5    -5\\
+-4      -5\\
+-4.5    -5\\
+-5      -5\\",inline_data,inline_data,,139,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      0.25\\
+-2.5    0.25\\
+-3      0.25\\
+-3.5    0.25\\
+-4      0.25\\
+-4.5    0.25\\
+-5      0.25\\",inline_data,inline_data,,149,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      1.25\\
+-2.5    1.25\\
+-3      1.25\\
+-3.5    1.25\\
+-4      1.25\\
+-4.5    1.25\\
+-5      1.25\\",inline_data,inline_data,,159,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      2.25\\
+-2.5    2.25\\
+-3      2.25\\
+-3.5    2.25\\
+-4      2.25\\
+-4.5    2.25\\
+-5      2.25\\",inline_data,inline_data,,169,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      3.25\\
+-2.5    3.25\\
+-3      3.25\\
+-3.5    3.25\\
+-4      3.25\\
+-4.5    3.25\\
+-5      3.25\\",inline_data,inline_data,,179,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      4.25\\
+-2.5    4.25\\
+-3      4.25\\
+-3.5    4.25\\
+-4      4.25\\
+-4.5    4.25\\
+-5      4.25\\",inline_data,inline_data,,189,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      5.25\\
+-2.5    5.25\\
+-3      5.25\\
+-3.5    5.25\\
+-4      5.25\\
+-4.5    5.25\\
+-5      5.25\\",inline_data,inline_data,,199,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -0.25\\
+-2.5    -0.25\\
+-3      -0.25\\
+-3.5    -0.25\\
+-4      -0.25\\
+-4.5    -0.25\\
+-5      -0.25\\",inline_data,inline_data,,209,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -1.25\\
+-2.5    -1.25\\
+-3      -1.25\\
+-3.5    -1.25\\
+-4      -1.25\\
+-4.5    -1.25\\
+-5      -1.25\\",inline_data,inline_data,,219,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -2.25\\
+-2.5    -2.25\\
+-3      -2.25\\
+-3.5    -2.25\\
+-4      -2.25\\
+-4.5    -2.25\\
+-5      -2.25\\",inline_data,inline_data,,229,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -3.25\\
+-2.5    -3.25\\
+-3      -3.25\\
+-3.5    -3.25\\
+-4      -3.25\\
+-4.5    -3.25\\
+-5      -3.25\\",inline_data,inline_data,,239,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -4.25\\
+-2.5    -4.25\\
+-3      -4.25\\
+-3.5    -4.25\\
+-4      -4.25\\
+-4.5    -4.25\\
+-5      -4.25\\",inline_data,inline_data,,249,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"-2      -5.25\\
+-2.5    -5.25\\
+-3      -5.25\\
+-3.5    -5.25\\
+-4      -5.25\\
+-4.5    -5.25\\
+-5      -5.25\\",inline_data,inline_data,,259,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"0       0\\
+0       1\\
+0       2\\
+0       3\\
+0       4\\
+0       5\\
+0       -1\\
+0       -2\\
+0       -3\\
+0       -4\\
+0       -5\\",inline_data,inline_data,,269,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"0.5     0\\
+0.5     1\\
+0.5     2\\
+0.5     3\\
+0.5     4\\
+0.5     5\\
+0.5     -1\\
+0.5     -2\\
+0.5     -3\\
+0.5     -4\\
+0.5     -5\\",inline_data,inline_data,,283,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"1       0\\
+1       1\\
+1       2\\
+1       3\\
+1       4\\
+1       5\\
+1       -1\\
+1       -2\\
+1       -3\\
+1       -4\\
+1       -5\\",inline_data,inline_data,,297,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"1.5     0\\
+1.5     1\\
+1.5     2\\
+1.5     3\\
+1.5     4\\
+1.5     5\\
+1.5     -1\\
+1.5     -2\\
+1.5     -3\\
+1.5     -4\\
+1.5     -5\\",inline_data,inline_data,,311,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"2       0\\
+2       1\\
+2       2\\
+2       3\\
+2       4\\
+2       5\\
+2       -1\\
+2       -2\\
+2       -3\\
+2       -4\\
+2       -5\\",inline_data,inline_data,,325,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"2.5     0\\
+2.5     1\\
+2.5     2\\
+2.5     3\\
+2.5     4\\
+2.5     5\\
+2.5     -1\\
+2.5     -2\\
+2.5     -3\\
+2.5     -4\\
+2.5     -5\\",inline_data,inline_data,,339,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"3       0\\
+3       1\\
+3       2\\
+3       3\\
+3       4\\
+3       5\\
+3       -1\\
+3       -2\\
+3       -3\\
+3       -4\\
+3       -5\\",inline_data,inline_data,,353,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"3.5     0\\
+3.5     1\\
+3.5     2\\
+3.5     3\\
+3.5     4\\
+3.5     5\\
+3.5     -1\\
+3.5     -2\\
+3.5     -3\\
+3.5     -4\\
+3.5     -5\\",inline_data,inline_data,,367,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"4       0\\
+4       1\\
+4       2\\
+4       3\\
+4       4\\
+4       5\\
+4       -1\\
+4       -2\\
+4       -3\\
+4       -4\\
+4       -5\\",inline_data,inline_data,,381,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"4.5     0\\
+4.5     1\\
+4.5     2\\
+4.5     3\\
+4.5     4\\
+4.5     5\\
+4.5     -1\\
+4.5     -2\\
+4.5     -3\\
+4.5     -4\\
+4.5     -5\\",inline_data,inline_data,,395,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/gauss/llama-e2e/0_tex.tex:0,direct,,data,addplot table,"5       0\\
+5       1\\
+5       2\\
+5       3\\
+5       4\\
+5       5\\
+5       -1\\
+5       -2\\
+5       -3\\
+5       -4\\
+5       -5\\",inline_data,inline_data,,409,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,direct,,data,addplot table,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,inline_data,,24,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,direct,,data,addplot table,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,inline_data,,48,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/qualitative/loss/llama-e2e/1_tex.tex:0,direct,,data,addplot table,"x y
+            0 0
+            1 0
+            2 0
+            3 0.025
+            4 0.045
+            5 0.065
+            6 0.085
+            7 0.105
+            8 0.125
+            9 0.145
+            10 0.165
+            11 0.185
+            12 0.205",inline_data,inline_data,,72,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/image/0/detikzify-text-adapter-cos-reset-captions-ft.tex:0,definition,llm,definitions,style,graphics/examples/image/0/gpt-4o.tex:7,local_definition,defined_in_archive,graphics/examples/image/0/gpt-4o.tex,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/image/0/gpt-4o.tex:0,definition,process,definitions,style,graphics/examples/image/0/gpt-4o.tex:5,local_definition,defined_in_archive,graphics/examples/image/0/gpt-4o.tex,5,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/image/0/gpt-4o.tex:0,definition,database,definitions,style,graphics/examples/image/0/gpt-4o.tex:6,local_definition,defined_in_archive,graphics/examples/image/0/gpt-4o.tex,6,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/image/0/gpt-4o.tex:0,definition,llm,definitions,style,graphics/examples/image/0/gpt-4o.tex:7,local_definition,defined_in_archive,graphics/examples/image/0/gpt-4o.tex,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/image/0/detikzify-text-adapter-cos.tex:0,definition,darkblue,definitions,colour,styles/tikzero.sty:22,local_definition,defined_in_archive,styles/tikzero.sty,22,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos.tex:0,definition,dot,definitions,style,graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos.tex:7,local_definition,defined_in_archive,graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos.tex,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos_tex.tex:0,definition,dot,definitions,style,graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos.tex:7,local_definition,defined_in_archive,graphics/examples/evaluation/caption/2/detikzify-text-adapter-cos.tex,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.902\\
+0.200 0.890\\
+0.300 0.892\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,inline_data,,28,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.903\\
+0.200 0.895\\
+0.300 0.896\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,inline_data,,44,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.904\\
+0.200 0.901\\
+0.300 0.903\\
+0.400 0.903\\
+0.500 0.908\\",inline_data,inline_data,,60,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/gpt-4o.tex:0,direct,,data,addplot table,"p     MSE    error
+        0.1   0.05   0.005
+        0.2   0.10   0.010
+        0.3   0.15   0.015
+        0.4   0.20   0.020
+        0.5   0.25   0.025
+        0.6   0.30   0.030
+        0.7   0.35   0.035
+        0.8   0.40   0.040
+        0.9   0.45   0.045
+        1.0   0.50   0.050",inline_data,inline_data,,27,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/gpt-4o_tex.tex:0,direct,,data,addplot table,"p     MSE    error
+        0.1   0.05   0.005
+        0.2   0.10   0.010
+        0.3   0.15   0.015
+        0.4   0.20   0.020
+        0.5   0.25   0.025
+        0.6   0.30   0.030
+        0.7   0.35   0.035
+        0.8   0.40   0.040
+        0.9   0.45   0.045
+        1.0   0.50   0.050",inline_data,inline_data,,27,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.902\\
+0.200 0.890\\
+0.300 0.892\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,inline_data,,28,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.903\\
+0.200 0.895\\
+0.300 0.896\\
+0.400 0.903\\
+0.500 0.910\\",inline_data,inline_data,,44,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/examples/evaluation/image/2/detikzify-text-adapter-cos-reset-captions-ft_tex.tex:0,direct,,data,addplot table,"0.000 0.95\\
+0.100 0.904\\
+0.200 0.901\\
+0.300 0.903\\
+0.400 0.903\\
+0.500 0.908\\",inline_data,inline_data,,60,False
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/architecture.tex:0,definition,nord0,definitions,colour,styles/colorschemes.sty:7,local_definition,defined_in_archive,styles/colorschemes.sty,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\automatikz,definitions,macro,styles/tikzero.sty:54,local_definition,defined_in_archive,styles/tikzero.sty,54,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\clip,definitions,macro,styles/tikzero.sty:135,local_definition,defined_in_archive,styles/tikzero.sty,135,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\cmark,definitions,macro,styles/tikzero.sty:257,local_definition,defined_in_archive,styles/tikzero.sty,257,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\detikzify,definitions,macro,styles/tikzero.sty:45,local_definition,defined_in_archive,styles/tikzero.sty,45,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\projectname,definitions,macro,styles/tikzero.sty:75,local_definition,defined_in_archive,styles/tikzero.sty,75,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,\xmark,definitions,macro,styles/tikzero.sty:258,local_definition,defined_in_archive,styles/tikzero.sty,258,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,nord0,definitions,colour,styles/colorschemes.sty:7,local_definition,defined_in_archive,styles/colorschemes.sty,7,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,nord11,definitions,colour,styles/colorschemes.sty:18,local_definition,defined_in_archive,styles/colorschemes.sty,18,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,nord14,definitions,colour,styles/colorschemes.sty:21,local_definition,defined_in_archive,styles/colorschemes.sty,21,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,nord3-dim,definitions,colour,styles/colorschemes.sty:25,local_definition,defined_in_archive,styles/colorschemes.sty,25,True
+arXiv-2503.11509v3,arXiv-2503.11509v3:graphics/data.tex:0,definition,titlewidth,definitions,style,graphics/data.tex:30,local_definition,defined_in_archive,graphics/data.tex,30,True

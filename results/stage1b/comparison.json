@@ -1,0 +1,161 @@
+{
+ "archives_attempted": 20,
+ "retrieval_status": {
+  "ok": 20
+ },
+ "ingest_status": {
+  "ok": 20
+ },
+ "figures_all": {
+  "figures": 178,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 79,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "figures_distinct": {
+  "figures": 176,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 77,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "container_distinct": {
+  "float": 104,
+  "math": 28,
+  "inline": 34,
+  "macro_body": 10
+ },
+ "float_only_distinct": {
+  "figures": 104,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 48,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "float_or_inline_distinct": {
+  "figures": 138,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 53,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "archives_with_float_tikz": 14,
+ "file_kind_occurrences": {
+  "author": 178
+ },
+ "file_kind_distinct": {
+  "author": 176
+ },
+ "author_only_distinct": {
+  "figures": 176,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 77,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "author_only_all": {
+  "figures": 178,
+  "baseline_with_direct_file_dep": 4,
+  "enhanced_with_direct_or_context_file_dep": 4,
+  "added_by_enhancement": 0,
+  "with_inline_data": 0,
+  "with_same_file_definition": 79,
+  "baseline_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "enhanced_category_figures": {
+   "visual": 3,
+   "data": 2,
+   "typeset": 0,
+   "tex_source": 0
+  },
+  "baseline_missing_refs": 0,
+  "dynamic_refs": 0
+ },
+ "context_dependency_counts": {
+  "definition_same_file/definitions": 314
+ },
+ "archives_with_any_tikz_env": 20,
+ "archives_with_author_figure_with_file_dep": 2,
+ "archives_with_author_figure_with_file_dep_baseline": 2,
+ "tiers": "direct = detector literal reference in the environment (heuristic); context = filename token elsewhere in the same file (possible); manual = only the figures in docs/phase6c_verification.json (assistant reading, not researcher-verified)"
+}

@@ -1,0 +1,11 @@
+--- reference/figure.tex
++++ controls/blue_markers/figure.tex
+@@ -1,7 +1,7 @@
+ \begin{tikzpicture}
+   \begin{axis}[width=8cm, height=6cm, xmin=0, xmax=7, ymin=0, ymax=100,
+       xtick={1,...,6}, ytick={0,20,...,100}, xlabel={Sample}, ylabel={Value},
+-      only marks, mark=*, mark options={fill=red, draw=red}, mark size=2.5pt,
++      only marks, mark=*, mark options={fill=blue, draw=blue}, mark size=2.5pt,
+       nodes near coords, every node near coord/.append style={font=\footnotesize, black}]
+     \addplot[red] table[col sep=comma, x=x, y=y] {data/values.csv};
+   \end{axis}

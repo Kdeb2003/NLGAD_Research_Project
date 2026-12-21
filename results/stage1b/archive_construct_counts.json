@@ -1,0 +1,178 @@
+{
+ "summary": {
+  "archives": 20,
+  "archives_with_includegraphics": 11,
+  "archives_with_tikz_environment": 20,
+  "archives_with_pgfplots_or_table_reading": 2,
+  "totals": {
+   "tikz_environments": 178,
+   "inline_tikz_command": 6,
+   "includegraphics_calls": 125,
+   "pgfplots_axis_environments": 25,
+   "table_reading_commands": 14,
+   "input_of_tikz_or_pgf_file": 0
+  }
+ },
+ "per_archive": {
+  "arXiv-2102.03665v1": {
+   "tikz_environments": 2,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2105.03005v2": {
+   "tikz_environments": 5,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2108.13394v2": {
+   "tikz_environments": 13,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2112.08246v3": {
+   "tikz_environments": 17,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 10,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2204.07485v3": {
+   "tikz_environments": 23,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 1,
+   "pgfplots_axis_environments": 23,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2207.09996v1": {
+   "tikz_environments": 8,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 5,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2211.08948v1": {
+   "tikz_environments": 10,
+   "inline_tikz_command": 1,
+   "includegraphics_calls": 31,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2212.07622v3": {
+   "tikz_environments": 3,
+   "inline_tikz_command": 5,
+   "includegraphics_calls": 15,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2306.14600v3": {
+   "tikz_environments": 17,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 19,
+   "pgfplots_axis_environments": 2,
+   "table_reading_commands": 14,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2307.05060v1": {
+   "tikz_environments": 9,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2308.05333v3": {
+   "tikz_environments": 1,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 18,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2309.00519v2": {
+   "tikz_environments": 4,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2407.05831v2": {
+   "tikz_environments": 7,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 2,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2409.05439v2": {
+   "tikz_environments": 3,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2412.12328v2": {
+   "tikz_environments": 8,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 16,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2412.19094v3": {
+   "tikz_environments": 9,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 7,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2502.05531v1": {
+   "tikz_environments": 26,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2504.16744v2": {
+   "tikz_environments": 5,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2505.19351v2": {
+   "tikz_environments": 3,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 0,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  },
+  "arXiv-2506.14019v1": {
+   "tikz_environments": 5,
+   "inline_tikz_command": 0,
+   "includegraphics_calls": 1,
+   "pgfplots_axis_environments": 0,
+   "table_reading_commands": 0,
+   "input_of_tikz_or_pgf_file": 0
+  }
+ }
+}

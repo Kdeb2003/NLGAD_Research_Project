@@ -1,0 +1,431 @@
+{
+  "case_study": {
+    "id": "maneage_real",
+    "paper": "Toward Long-Term and Archivable Reproducibility (Maneage)",
+    "arxiv_id": "2006.03018",
+    "version": "v3",
+    "archive_file": "arXiv-2006.03018v3.tar.gz",
+    "archive_sha256": "b45cd5bebdd5bb6cfd64226772f5561858967b2aecb6f91e687e5a06c43bf8d4",
+    "latex_executed_for_manifest": false,
+    "generated_by": "scripts/compile_maneage.py",
+    "evidence_levels": {
+      "source_verified": "read in the extracted source; cited line text asserted by the script",
+      "assumption": "needs TeX execution or outside knowledge; NOT verified",
+      "detector": "figdeps static heuristic output, comparison only"
+    }
+  },
+  "figure": {
+    "label": "fig:datalineage",
+    "environment": "figure* (two-column wide); left half = the plot we reconstruct, right half (data lineage boxes) is part of the same TikZ picture",
+    "location": {
+      "file": "paper.tex",
+      "begin_line": 349,
+      "includetikz_line": 351,
+      "caption_start_line": 355,
+      "end_line": 369
+    },
+    "caption_raw_latex": "\\caption{\\label{fig:datalineage} Left: an enhanced replica of Figure 1C in the work by Menke et al.\\cite{menke20}, shown here for demonstrating Maneage. It shows the fraction of the number of papers mentioning software tools (green line, left vertical axis) in each year (red bars, right vertical axis on a log scale). Right: Schematic representation of the data lineage, or workflow, to generate the plot on the left. Each colored box is a file in the project and arrows show the operation of various software: linking input file(s) to the output file(s). Green files/boxes are plain-text files that are under version control and in the project source directory. Blue files/boxes are output files in the build directory, shown within the Makefile (\\inlinecode{*.mk}) where they are defined as a \\emph{target}. For example, \\inlinecode{paper.pdf} is created by running \\LaTeX{} on \\inlinecode{project.tex} (in the build directory; generated automatically) and \\inlinecode{paper.tex} (in the source directory; written manually). Other software is used in other steps. The solid arrows and full-opacity built boxes correspond to the lineage of this paper. The dotted arrows and built boxes show the scalability of Maneage (ease of adding hypothetical steps to the project as it evolves). The underlying data of the left plot is available at \\href{https://zenodo.org/record/\\projectzenodoid/files/tools-per-year.txt}{zenodo.\\projectzenodoid/tools-per-year.txt}. }",
+    "default_paper_behaviour": {
+      "anchor": {
+        "file": "paper.tex",
+        "line": 26,
+        "text": "%\\newcommand{\\makepdf}{}"
+      },
+      "text": "\\makepdf is commented out, so the paper includes the pre-rendered EPS tex/tikz/figure-tools-per-year.eps through \\includetikz (preamble-pgfplots.tex L82-89)",
+      "evidence": "source_verified"
+    }
+  },
+  "source_files": [
+    {
+      "path": "paper.tex",
+      "role": "contains the figure float and the \\includetikz call",
+      "sha256": "8ba59c87a743d473f2d8704e2d2fd2f30335feb3b6f033e976cb41977c714eef",
+      "bytes": 66828
+    },
+    {
+      "path": "tex/src/figure-tools-per-year.tex",
+      "role": "TikZ/PGFPlots source of the figure (compiled by us, unmodified)",
+      "sha256": "087c71080bf2bbe427db179c39e560e65d599b7512acafade88393e802bb2c8e",
+      "bytes": 9152
+    },
+    {
+      "path": "tex/build/to-publish/tools-per-year.txt",
+      "role": "external data read twice by the figure (compiled by us, unmodified)",
+      "sha256": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+      "bytes": 1688
+    },
+    {
+      "path": "tex/src/preamble-pgfplots.tex",
+      "role": "PGFPlots/TikZ settings and node styles (lines copied into the wrapper), externalization (NOT used)",
+      "sha256": "1f466abab79e553700b4341cc7f3f55b0f84105a4f3fdeee178117228e0520e9",
+      "bytes": 6608
+    },
+    {
+      "path": "tex/src/preamble-project.tex",
+      "role": "font packages (inconsolata L70) used by the paper",
+      "sha256": "627ac666b1deb7a7afecfb768d88a4f564de5a3f62f070bcad1988dad3f709d1",
+      "bytes": 3072
+    },
+    {
+      "path": "tex/tikz/figure-tools-per-year.eps",
+      "role": "pre-rendered reference rendering; used ONLY for post-hoc comparison, never staged for compilation",
+      "sha256": "a759938aea5366e3d01625a9e2f2b83108e3ee455224fcb173bf4c2bf5377101",
+      "bytes": 198966
+    }
+  ],
+  "dependencies": {
+    "direct": [
+      {
+        "id": "D1",
+        "kind": "structured_data",
+        "reference": {
+          "file": "tex/src/figure-tools-per-year.tex",
+          "line": 44,
+          "text": "table [x index=0, y index=2] {tex/build/to-publish/tools-per-year.txt};"
+        },
+        "context": {
+          "file": "tex/src/figure-tools-per-year.tex",
+          "line": 43,
+          "text": "\\addplot+ [ybar, mark=none, fill=red!40!white, red!40!white]"
+        },
+        "target_as_written": "tex/build/to-publish/tools-per-year.txt",
+        "resolved_path": "tex/build/to-publish/tools-per-year.txt",
+        "exists": true,
+        "sha256": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+        "columns_used": "x index=0 (YEAR), y index=2 (NUM_PAPERS), red log-scale bars",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "D2",
+        "kind": "structured_data",
+        "reference": {
+          "file": "tex/src/figure-tools-per-year.tex",
+          "line": 64,
+          "text": "table {tex/build/to-publish/tools-per-year.txt};"
+        },
+        "context": {
+          "file": "tex/src/figure-tools-per-year.tex",
+          "line": 63,
+          "text": "\\addplot+ [mark=none, ultra thick, green!60!black]"
+        },
+        "target_as_written": "tex/build/to-publish/tools-per-year.txt",
+        "resolved_path": "tex/build/to-publish/tools-per-year.txt",
+        "exists": true,
+        "sha256": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+        "columns_used": "default (first two columns: YEAR, WITH_TOOLS), green line; `table` keyword is on the line after \\addplot+",
+        "evidence": "source_verified (default-column rule = assumption A2)"
+      }
+    ],
+    "indirect": [
+      {
+        "id": "I1",
+        "kind": "custom_macro_include",
+        "definition": [
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 82,
+            "text": "\\newcommand{\\includetikz}[2]{%"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 85,
+            "text": "\\input{tex/src/#1.tex}%"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 87,
+            "text": "\\includegraphics[#2]{tex/tikz/#1.eps}"
+          }
+        ],
+        "call": {
+          "file": "paper.tex",
+          "line": 351,
+          "text": "\\includetikz{figure-tools-per-year}{width=0.95\\linewidth}"
+        },
+        "note": "the figure file is reached only through a macro that builds the path from #1; with \\makepdf undefined (default) it includes tex/tikz/figure-tools-per-year.eps instead",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I2",
+        "kind": "style_definitions",
+        "styles_used_in_figure": {
+          "makefile": [
+            117,
+            119,
+            121,
+            123,
+            228
+          ],
+          "terminal": [
+            128,
+            142,
+            148,
+            156,
+            163,
+            169,
+            175,
+            189,
+            199,
+            215,
+            232,
+            237,
+            238,
+            245
+          ],
+          "nonterminal": [
+            133,
+            134,
+            181,
+            207,
+            253
+          ],
+          "point": [
+            135,
+            154,
+            155,
+            182,
+            190,
+            208,
+            239,
+            249,
+            251
+          ]
+        },
+        "definitions": [
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 132,
+            "text": "\\tikzset{node-makefile/.style={"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 142,
+            "text": "\\tikzset{node-nonterminal/.style={"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 154,
+            "text": "\\tikzset{node-terminal/.style={"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 180,
+            "text": "\\tikzset{node-point/.style={"
+          }
+        ],
+        "evidence": "source_verified",
+        "note": "definitions copied into the wrapper (L129-221)"
+      },
+      {
+        "id": "I3",
+        "kind": "pgfplots_settings",
+        "definition": [
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 113,
+            "text": "\\usepackage{pgfplots}"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 114,
+            "text": "\\pgfplotsset{compat=newest}"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 116,
+            "text": "\\pgfplotsset{"
+          }
+        ],
+        "evidence": "source_verified (copied into the wrapper); effect of compat=newest on TeX Live 2025 vs the 2022 build = assumption A3"
+      },
+      {
+        "id": "I4",
+        "kind": "macro_stubs_in_figure",
+        "definition": {
+          "file": "tex/src/figure-tools-per-year.tex",
+          "line": 2,
+          "text": "\\newcommand{\\paperpdf}{}              %  1"
+        },
+        "note": "14 empty \\newcommand lines at the top define \\paperpdf, \\papertex, ... so every \\ifdefined branch (all boxes) is drawn",
+        "evidence": "source_verified"
+      },
+      {
+        "id": "I5",
+        "kind": "fonts",
+        "definition": {
+          "file": "tex/src/preamble-project.tex",
+          "line": 70,
+          "text": "\\usepackage{inconsolata}"
+        },
+        "note": "\\ttfamily nodes use Inconsolata; body font comes from IEEEtran (assumed Times: the EPS lists NimbusRomNo9L)",
+        "evidence": "inconsolata source_verified; IEEEtran->Times = assumption A4"
+      }
+    ],
+    "not_needed_or_excluded": [
+      {
+        "what": "unused node styles dirbox, bbox, rbox, gbox, node-nonterminal-thin (defined in preamble, never used in the figure file)",
+        "evidence": "source_verified (text search of the figure file)",
+        "copied_into_wrapper": true
+      },
+      {
+        "what": "\\usetikzlibrary{external}, \\tikzexternalize, external prefix, external/system call (latex, dvips, ps2eps via shell escape)",
+        "anchors": [
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 68,
+            "text": "\\usetikzlibrary{external}"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 70,
+            "text": "\\tikzexternalize"
+          },
+          {
+            "file": "tex/src/preamble-pgfplots.tex",
+            "line": 99,
+            "text": "external/system call={"
+          }
+        ],
+        "evidence": "source_verified; deliberately NOT reproduced"
+      },
+      {
+        "what": "Makefile (`latex -shell-escape`), reproduce/ scripts",
+        "anchor": {
+          "file": "Makefile",
+          "line": 2,
+          "text": "latex -shell-escape -halt-on-error paper"
+        },
+        "evidence": "source_verified; never executed"
+      }
+    ]
+  },
+  "data_file": {
+    "path": "tex/build/to-publish/tools-per-year.txt",
+    "sha256": "9c00a33dcd2b3cca7a7bac5411db5368db9d0d4f557f6bfc6d3bd61e6bf93030",
+    "bytes": 1688,
+    "comment_lines": 18,
+    "data_rows": 31,
+    "columns": 3,
+    "header_comment_columns": [
+      "# Column 1: YEAR       [count, u16] Publication year of papers.",
+      "# Column 2: WITH_TOOLS [frac,  f32] Fraction of papers mentioning software tools.",
+      "# Column 3: NUM_PAPERS [count, u32] Total number of papers studied in that year."
+    ],
+    "license_header": [
+      "# Dataset is available under Creative Commons Attribution-ShareAlike (CC BY-SA).",
+      "# License URL: https://creativecommons.org/licenses/by-sa/4.0"
+    ],
+    "years_first_last": [
+      "1986",
+      "2019"
+    ],
+    "note": "genuine data, not synthetic; comment lines start with '#', whether pgfplots skips them is checked by the compile (A1)"
+  },
+  "wrapper": {
+    "sha256": "262e87aa14aaf8b032948583b8ee2cbcfeb5ec552b1a67e514c7bc53c62081a2",
+    "preamble_line_ranges_copied": [
+      [
+        66,
+        67,
+        "tikz + graphs library"
+      ],
+      [
+        69,
+        69,
+        "positioning library"
+      ],
+      [
+        113,
+        123,
+        "pgfplots + settings (groupplots library included)"
+      ],
+      [
+        129,
+        221,
+        "node styles"
+      ]
+    ],
+    "additions": [
+      "\\documentclass[journal]{IEEEtran}",
+      "\\usepackage{inconsolata}",
+      "\\pagestyle{empty}",
+      "\\noindent\\input{...}"
+    ],
+    "omitted": "externalization and system-call lines; paper.tex, project.tex macros, bibliography, other packages"
+  },
+  "detector_comparison": {
+    "evidence": "detector (static, heuristic)",
+    "references": [
+      {
+        "file": "tex/src/figure-tools-per-year.tex",
+        "line": 43,
+        "command": "addplot table",
+        "target": "tex/build/to-publish/tools-per-year.txt",
+        "kind": "path",
+        "status": "found",
+        "resolved": "tex/build/to-publish/tools-per-year.txt"
+      },
+      {
+        "file": "tex/src/figure-tools-per-year.tex",
+        "line": 63,
+        "command": "addplot table",
+        "target": "tex/build/to-publish/tools-per-year.txt",
+        "kind": "path",
+        "status": "found",
+        "resolved": "tex/build/to-publish/tools-per-year.txt"
+      },
+      {
+        "file": "tex/src/preamble-pgfplots.tex",
+        "line": 85,
+        "command": "input",
+        "target": "tex/src/#1.tex",
+        "kind": "dynamic",
+        "status": "dynamic",
+        "resolved": null
+      },
+      {
+        "file": "tex/src/preamble-pgfplots.tex",
+        "line": 87,
+        "command": "includegraphics",
+        "target": "tex/tikz/#1.eps",
+        "kind": "dynamic",
+        "status": "dynamic",
+        "resolved": null
+      }
+    ],
+    "expected_reading": "the two addplot table references are literal paths and should resolve; the \\includetikz-generated paths in the preamble are macro (#1) paths and are 'dynamic'; the \\includetikz call in paper.tex is not a command the detector knows"
+  },
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "pgfplots skips the '#' comment lines of the data file by default",
+      "verify": "compile succeeds and plots 31 points"
+    },
+    {
+      "id": "A2",
+      "text": "`table {file}` without options uses columns 1 and 2 as x and y",
+      "verify": "compile; green line values"
+    },
+    {
+      "id": "A3",
+      "text": "compat=newest on TeX Live 2025 renders like the 2022 build that produced the EPS",
+      "verify": "visual comparison with the EPS"
+    },
+    {
+      "id": "A4",
+      "text": "IEEEtran [journal] selects Times for text; fonts in the EPS (NimbusRomNo9L, CMR8/6, Inconsolata) are matched",
+      "verify": "recorder font files"
+    },
+    {
+      "id": "A5",
+      "text": "\\noindent\\input at natural size reproduces the figure geometry of the standalone external job",
+      "verify": "bounding boxes vs EPS"
+    }
+  ],
+  "unresolved_uncertainties": [
+    "The EPS was produced by dvips/ps2eps in 2022 from this source; its exact build inputs (menke20.xlsx -> txt) were not re-run.",
+    "The right half of the figure (data lineage) is drawn from the same TikZ file; it contains no external data.",
+    "Archive licence: code GPL (COPYING); data header states CC BY-SA 4.0. Paper text licence not checked."
+  ],
+  "not_done": "no figure-level ablation (asset removal / data modification) in this phase"
+}

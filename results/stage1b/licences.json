@@ -1,0 +1,21 @@
+{
+ "method": "Phase 6C: version-specific licence lookup for SHORTLISTED papers only, from the official arXiv abstract page of the exact version.",
+ "results": [
+  {
+   "arxiv_id": "2306.14600",
+   "version": "3",
+   "url": "https://arxiv.org/abs/2306.14600v3",
+   "utc": "2026-12-18T22:32:02Z",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "http_status": 200
+  },
+  {
+   "arxiv_id": "2309.00519",
+   "version": "2",
+   "url": "https://arxiv.org/abs/2309.00519v2",
+   "utc": "2026-12-18T22:32:14Z",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "http_status": 200
+  }
+ ]
+}

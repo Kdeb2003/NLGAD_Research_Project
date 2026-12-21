@@ -1,0 +1,85 @@
+<page>
+<span bbox="185 210 190 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="185 210 190 210" c="1"/>
+</span>
+<span bbox="203 210 208 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="203 210 208 210" c="2"/>
+</span>
+<span bbox="220 210 225 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="220 210 225 210" c="3"/>
+</span>
+<span bbox="238 210 243 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="238 210 243 210" c="4"/>
+</span>
+<span bbox="256 210 261 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="256 210 261 210" c="5"/>
+</span>
+<span bbox="274 210 279 210" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="274 210 279 210" c="6"/>
+</span>
+<span bbox="161 203 166 203" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="161 203 166 203" c="0"/>
+</span>
+<span bbox="156 189 166 189" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="156 189 161 189" c="2"/>
+<char bbox="161 189 166 189" c="0"/>
+</span>
+<span bbox="156 176 166 176" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="156 176 161 176" c="4"/>
+<char bbox="161 176 166 176" c="0"/>
+</span>
+<span bbox="156 162 166 162" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="156 162 161 162" c="6"/>
+<char bbox="161 162 166 162" c="0"/>
+</span>
+<span bbox="156 148 166 148" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="156 148 161 148" c="8"/>
+<char bbox="161 148 166 148" c="0"/>
+</span>
+<span bbox="151 135 166 135" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="151 135 156 135" c="1"/>
+<char bbox="156 135 161 135" c="0"/>
+<char bbox="161 135 166 135" c="0"/>
+</span>
+<span bbox="183 188 191 188" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="183 188 187 188" c="1"/>
+<char bbox="187 188 191 188" c="2"/>
+</span>
+<span bbox="201 172 209 172" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="201 172 205 172" c="3"/>
+<char bbox="205 172 209 172" c="5"/>
+</span>
+<span bbox="219 177 227 177" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="219 177 223 177" c="2"/>
+<char bbox="223 177 227 177" c="8"/>
+</span>
+<span bbox="237 155 245 155" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="237 155 241 155" c="6"/>
+<char bbox="241 155 245 155" c="1"/>
+</span>
+<span bbox="255 164 263 164" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="255 164 259 164" c="4"/>
+<char bbox="259 164 263 164" c="7"/>
+</span>
+<span bbox="272 139 281 139" font="MLDPOI+CMR8" size="7.9701">
+<char bbox="272 139 277 139" c="8"/>
+<char bbox="277 139 281 139" c="3"/>
+</span>
+<span bbox="216 224 248 224" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="216 224 222 224" c="S"/>
+<char bbox="222 224 227 224" c="a"/>
+<char bbox="227 224 235 224" c="m"/>
+<char bbox="235 224 241 224" c="p"/>
+<char bbox="241 224 243 224" c="l"/>
+<char bbox="243 224 248 224" c="e"/>
+</span>
+<span bbox="144 178 144 170" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="144 178 144 170" c="V"/>
+</span>
+<span bbox="144 171 144 153" font="TSBCRA+CMR10" size="9.9626">
+<char bbox="144 171 144 153" c="a"/>
+<char bbox="144 171 144 153" c="l"/>
+<char bbox="144 171 144 153" c="u"/>
+<char bbox="144 171 144 153" c="e"/>
+</span>
+</page>

@@ -1,0 +1,18 @@
+NLGAD research project: private working repository
+
+Benchmarking Scientific Figure Generation with External Data and Visual Assets
+UTN Nuremberg, course NLGAD. Researchers: Kushal Deb, Sidhartha Sankar Hazarika. Supervisor: Christian Greisinger.
+
+STATUS: private, internal, for the two researchers and the supervisor only. Do not publish, fork, mirror or share.
+No licence is granted to anyone by this repository.
+
+Own work (code in src/, scripts/, tests/, documents in docs/, generated tables and figures in results/report_materials/) is
+unreleased research material; a licence for it will be chosen only when the researchers decide to release it.
+
+Third-party material is NOT licensed by this repository. The repository refers to arXiv papers by identifier and quotes short
+error messages as metadata; it is not meant to contain third-party sources, figures, data, model outputs or private evaluation
+material. If any such item is found, remove it from the working tree and report it to the researchers. Paper-level licences were
+checked for the papers used (CC BY 4.0, CC BY-SA 4.0, or the arXiv non-exclusive licence); asset-level licences and the terms of the
+model providers used for the pilot are unresolved (see results/report_materials/licensing_flags.md; the more detailed local
+handoff is deliberately excluded from the Stage 1 collaboration snapshot). Frozen artifacts are identified by sha256 and must
+stay byte-identical.

@@ -1,0 +1,148 @@
+{
+ "_doc": "Phase 6C hand-written claims (assistant reading of extracted sources; NOT researcher-verified). evidence R = lines read and asserted by scripts/run_stage1_extract.py; nothing was compiled in Phase 6C.",
+ "figures": {
+  "arXiv-2602.22335v2:virasoro.tex:10": {
+   "evidence": "R",
+   "tier": "A external assets",
+   "verdict": "float figure (fig:veff-VMS): 3 PDF plots placed in TikZ nodes (visual) + style 'snake it' (definitions: tikzset + decorations.pathmorphing library in the preamble); source unit = whole figure float, preamble of virasoro.tex, local jheppub-nosort.sty",
+   "claims": [
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1772,
+     "contains": "\\begin{figure}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1775,
+     "contains": "{ReVeff.pdf}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1776,
+     "contains": "{ImVeff.pdf}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1777,
+     "contains": "{stokeslines.pdf}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1778,
+     "contains": "snake it,"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 16,
+     "contains": "snake it/.style"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 14,
+     "contains": "decorations.pathmorphing"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1782,
+     "contains": "\\label{fig:veff-VMS}"
+    }
+   ]
+  },
+  "arXiv-2602.22335v2:virasoro.tex:5": {
+   "evidence": "R",
+   "tier": "B definitions/context",
+   "verdict": "float figure, TikZ only, uses colour name LightBlue that exists only because the preamble loads xcolor with option svgnames (preamble-level context dependency)",
+   "claims": [
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 451,
+     "contains": "\\begin{figure}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 455,
+     "contains": "fill=LightBlue"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 9,
+     "contains": "svgnames"
+    }
+   ]
+  },
+  "arXiv-2602.22335v2:virasoro.tex:6": {
+   "evidence": "R",
+   "tier": "B definitions/context",
+   "verdict": "float figure, TikZ only, labels use the paper macro \\rmi (defined at line 187; weak definition dependency)",
+   "claims": [
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1506,
+     "contains": "\\begin{figure}"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 1534,
+     "contains": "\\rmi"
+    },
+    {
+     "archive": "arXiv-2602.22335v2",
+     "file": "virasoro.tex",
+     "line": 187,
+     "contains": "\\newcommand{\\rmi}"
+    }
+   ]
+  },
+  "arXiv-2611.11199v1:new-proof.tex:1": {
+   "evidence": "R",
+   "tier": "C self-contained control",
+   "verdict": "float figure with local node styles in its own options; no external file; no same-file or preamble definition detected",
+   "claims": [
+    {
+     "archive": "arXiv-2611.11199v1",
+     "file": "new-proof.tex",
+     "line": 287,
+     "contains": "\\begin{figure}"
+    },
+    {
+     "archive": "arXiv-2611.11199v1",
+     "file": "new-proof.tex",
+     "line": 293,
+     "contains": "world/.style"
+    }
+   ]
+  },
+  "arXiv-2611.11199v1:new-proof.tex:2": {
+   "evidence": "R",
+   "tier": "C self-contained control",
+   "verdict": "float figure with local styles in its own options; no external file",
+   "claims": [
+    {
+     "archive": "arXiv-2611.11199v1",
+     "file": "new-proof.tex",
+     "line": 632,
+     "contains": "\\begin{figure}"
+    },
+    {
+     "archive": "arXiv-2611.11199v1",
+     "file": "new-proof.tex",
+     "line": 637,
+     "contains": "gridworld/.style"
+    }
+   ]
+  }
+ }
+}

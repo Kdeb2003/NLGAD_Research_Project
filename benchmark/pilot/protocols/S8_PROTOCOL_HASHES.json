@@ -1,0 +1,20 @@
+{
+  "protocol": "synthetic_csv_S8_protocol_v1",
+  "status": "FROZEN",
+  "frozen_at_utc": "2026-12-18T18:51:30Z",
+  "frozen_before": "any candidate render, candidate source, private mapping or candidate-specific measurement was inspected for this protocol",
+  "files": {
+    "benchmark/pilot/protocols/synthetic_csv_S8_protocol_v1.md": "7ba0f7748b80d2fe10c5ca4805b868251622e0d484d59c0bacba75f69906dc0f",
+    "benchmark/pilot/protocols/synthetic_csv_S8_reference_calibration_v1.json": "1bce51102b59fa88fbf63e552e630d0aefaf7b10d348d4785b000e73c315c850",
+    "scripts/s8_reference_calibration.py": "2e51bb9b2225622fd070c6020589f5e1239c15ec37e9c9b443129fd748b3f045",
+    "benchmark/pilot/LIMITATIONS.md": "13d41aba4515b0010b43f47786c10b47a279e4347dd532704f206813c82e0ba5"
+  },
+  "reference_inputs_used": {
+    "benchmark/pilot/reference/synthetic_csv/reference.png": "0b19766dcb438850a96e873a6060e7aad455b73200e3c7be28d86f19d16f4352",
+    "benchmark/pilot/reference/synthetic_csv/reference.pdf": "96cf5f480a9b67fa018e4247d5900167d358bc966f29b73578e6f24534549595",
+    "benchmark/pilot/reference/synthetic_csv/figure.tex": "e9e4ecff8468966652c3da04219dd5e4e9d7244ebeff0fc714c2ceff5f43f87d",
+    "benchmark/pilot/cases/synthetic_csv/prompt.md": "bdb8149f4f82d9d0d41ae75a674ab2da45bd56da109ce9649ede867b1be7c5e2",
+    "benchmark/pilot/reference/synthetic_csv/evaluation.json": "54e1d5d4f2a271344e836aaa0218d756a3bb93cf23e8ad466f8024e97bf1fa5e"
+  },
+  "note": "The protocol file is authoritative; the calibration JSON/script are the reference-only measurements/implementation it quotes. Evaluator outputs must cite files[...protocol.md]."
+}
